@@ -1,6 +1,289 @@
 {
- "lastDate": "2026-11-28",
+ "lastDate": "2026-11-29",
  "items": [
+  {
+   "series": "agripark-yumesugito-flea",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-18",
+   "source": "http://www.pikaru.co.jp/event.html"
+  },
+  {
+   "series": "bashamichi-ekinaka-flea",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "https://recyclekanagawa.com/place/%E9%A6%AC%E8%BB%8A%E9%81%93/"
+  },
+  {
+   "series": "bia-tsurumiryokuchi",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-27",
+   "source": "https://b-i-a.jp/reserve/tsurumiryokuchi/"
+  },
+  {
+   "series": "chuorinkan-tezukuri-marche-2026-aw",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "https://www.craftmarche.com/guide/"
+  },
+  {
+   "series": "creatorsland-2026-sandome-fukui",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "https://creatorsland.studio.site/"
+  },
+  {
+   "series": "edogawa-recycle-world-in-tobu-2026",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "https://www.city.edogawa.tokyo.jp/e036/kurashi/chiikicommunity/johokyoku/tobu/event/recycleworld.html"
+  },
+  {
+   "series": "frma-koganei-park-flea",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "http://www.frma.jp/"
+  },
+  {
+   "series": "furimatairiku-aeontown-matsubara",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "http://furimatairiku.jp/AEON-m/index.html"
+  },
+  {
+   "series": "have-a-goood-market",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "https://haveagood.market/"
+  },
+  {
+   "series": "hikarigaoka-park-flea-tokyo-park",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-30",
+   "note": "主催団体：エコロジーネットワーク ラズベリー",
+   "source": "https://www.tokyo-park.or.jp/park/hikarigaoka/news/2026/event2026_10.html"
+  },
+  {
+   "series": "hikone-eco-market-yumehata",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-18",
+   "source": "https://www.fmhikone.jp/sumple/4367/"
+  },
+  {
+   "series": "ito-yokado-kawasaki-oda-flea",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-18",
+   "source": "https://r-kyokai.com/sp/pref.php?prefid=9"
+  },
+  {
+   "series": "jfma-minatomachi-river-place-flea",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-30",
+   "source": "http://freemarket-go.com/shousai_osaka_001.html"
+  },
+  {
+   "series": "kawasato-festival-flea",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "https://konosu-kanko.jp/event/kawasato-fes/"
+  },
+  {
+   "series": "kitte-stamp-bazaar",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "https://kitte-museum.jp/bazaar/"
+  },
+  {
+   "series": "kojima-sanpakuichi-flea",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-18",
+   "source": "https://kojima-sanpakuichi.com/"
+  },
+  {
+   "series": "lohas-park-higashisumiyoshi-nagai",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-30",
+   "source": "https://lohas-park.jp/event/kiji5594/"
+  },
+  {
+   "series": "maple-hall-flea",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "https://maplehall1990.storeinfo.jp/posts/59226165"
+  },
+  {
+   "series": "matsumoto-alps-park-flea-furimanet",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-18",
+   "source": "http://furimanet.com/"
+  },
+  {
+   "series": "nogata-bikkuri-ichi-flea",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-18",
+   "source": "https://wild1-isi.com/free.html"
+  },
+  {
+   "series": "ohigashisan-tedukuri-monzenichi",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-30",
+   "source": "https://kamigamo-tedukuriichi.com/publics/index/145/"
+  },
+  {
+   "series": "osaka-garagesale-minato",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-30",
+   "source": "https://www.city.osaka.lg.jp/kankyo/page/0000278038.html"
+  },
+  {
+   "series": "osaka-garagesale-miyakojima",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-30",
+   "source": "https://www.city.osaka.lg.jp/kankyo/page/0000278038.html"
+  },
+  {
+   "series": "osaka-garagesale-nishinari",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-30",
+   "source": "https://www.city.osaka.lg.jp/kankyo/page/0000278038.html"
+  },
+  {
+   "series": "otofuke-eco-recycle-ichi",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "https://www.city.obihiro.hokkaido.jp/kurashi/gomi/information/1002806.html"
+  },
+  {
+   "series": "rbf-hikarigaoka-park",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-30",
+   "source": "https://www.rbf.jp/nittei.html"
+  },
+  {
+   "series": "rbf-kazo-hanasaki-park",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-23",
+   "source": "https://www.rbf.jp/kazo.wakuwaku.html"
+  },
+  {
+   "series": "rbf-koshigaya-shirakobato-park",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-30",
+   "note": "オタカラ主催（開催日程ページに「オタカラ」と表記）",
+   "source": "https://www.rbf.jp/nittei.html"
+  },
+  {
+   "series": "rokkenmichi-detatoko-market",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-18",
+   "source": "https://www.kobe-frema.com/wordpress/rokkenmiti/"
+  },
+  {
+   "series": "setagaya-park-flea",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "note": "主催団体：一般社団法人ORS（問い合わせ先は区の一覧に掲載）",
+   "source": "https://www.city.setagaya.lg.jp/02241/375.html"
+  },
+  {
+   "series": "shirasasa-inari-kottoichi",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "https://shirasasa.or.jp/ja/"
+  },
+  {
+   "series": "south-village-okayama-flea",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-18",
+   "source": "https://www.southvillage.jp/"
+  },
+  {
+   "series": "tama-econico-market",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "https://www.tama-seisokojo.or.jp/econico/market"
+  },
+  {
+   "series": "tenoichi-kashiwa",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "https://tenoichi-kashiwa.com/news/20261129/"
+  },
+  {
+   "series": "tojinmachi-flea-fukuoka-city-market",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-30",
+   "source": "https://fukuokacitymarket.com/events/toujin-nigiwaiichi/"
+  },
+  {
+   "series": "tokushima-bikkuri-nichiyoichi-flea",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-18",
+   "source": "https://www.nichiyouichi.com/"
+  },
+  {
+   "series": "tozando-iouno-flea-starlight",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-18",
+   "source": "http://blog.livedoor.jp/starlight2000/"
+  },
+  {
+   "series": "trx-oi-keibajo-tokyo-city-flea",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-30",
+   "source": "https://trx.jp/schejule"
+  },
+  {
+   "series": "yokoyama-autumn-festa-2026",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-29",
+   "source": "https://www.kanagawaparks.com/yokoyama/news/202608100931405452.html"
+  },
+  {
+   "series": "yuyu-marche-ichinomiya-riverside-ono-gokurakuji",
+   "date": "2026-11-29",
+   "status": "confirmed",
+   "checkedAt": "2026-11-30",
+   "source": "https://rpa.flima.net/%e9%96%8b%e5%82%ac%e6%97%a5%e7%a8%8b/"
+  },
   {
    "series": "agripark-yumesugito-flea",
    "date": "2026-11-28",
