@@ -1,0 +1,71 @@
+{
+ "slug": "new-2026-12-01",
+ "date": "2026-12-01",
+ "cat": "new",
+ "tags": {
+  "en": [
+   "Tokyo",
+   "flea market"
+  ],
+  "ja": [
+   "東京",
+   "フリマ"
+  ]
+ },
+ "en": {
+  "title": "New on Flea Market JP (Dec 1): 5 new listings",
+  "summary": "Markets added to the site. Each page shows the official rule and its source.",
+  "points": [
+   "5 new listings",
+   "Dates, times and venues are shown on each page as stated officially"
+  ],
+  "blocks": [
+   {
+    "h2": "Newly listed markets"
+   },
+   {
+    "ul": [
+     "[Ferme de noel Vol.31](/e/ferme-de-noel-ibaraido/): Inashiki City, Comorebi Mori no Ibaraido (Dec 5 (Sat) and 6 (Sun), 2026)",
+     "[Yumeroad Chiyoda Shopping Street Flea Market](/e/yumeroad-chiyoda-flea/): Adachi Ward, Yumeroad Chiyoda Shopping Street (Dec 5 (Sat), Feb 6 and Mar 6 (Sat) 2027 per the annual schedule (closed in January; subject to change))",
+     "[Shinmeigu Garakuta-ichi (Asagaya Shinmeigu Shrine)](/e/asagaya-shinmeiguu-garakuta-ichi/): Suginami Ward, Asagaya Shinmeigu Shrine (Every 1st Saturday of the month)",
+     "[Ena Machinaka Market](/e/ena-machinaka-ichi/): Ena City, Around Ena Station (60th edition: Saturday, December 5, 2026)",
+     "[Tamageta Flea Market](/e/tamageta-flea-trialpark-kambara/): Shimizu Ward, Shizuoka City, Trial Park Kambara, West Parking Lot (Saturday, December 5, 2026, 9:00-12:00)"
+    ]
+   },
+   {
+    "h2": "Before you go"
+   },
+   {
+    "p": "Each listing links to its page with the official source. Rules for rain and cancellations differ from market to market: see [Rain and cancellations](/blog/rain-and-cancellations/) and the [guide](/guide/). “Scheduled” dates are calculated from an official recurring rule and have not been confirmed individually."
+   }
+  ]
+ },
+ "ja": {
+  "title": "新しく載せた開催（12月1日）：5件",
+  "summary": "新しく掲載したマーケットです。公式ページのきまりと出典は、各ページにあります。",
+  "points": [
+   "新しい掲載は5件",
+   "開催日・時間・会場は、各ページに公式の記載のまま載せています"
+  ],
+  "blocks": [
+   {
+    "h2": "新しく載せたマーケット"
+   },
+   {
+    "ul": [
+     "[Ferme de noel Vol.31](/e/ferme-de-noel-ibaraido/)：稲敷市・こもれび森のイバライド（2026年12月5日(土)、6日(日)）",
+     "[ゆめろーど千代田商店街 フリーマーケット](/e/yumeroad-chiyoda-flea/)：足立区・ゆめろーど千代田商店街（フリーマーケット年間予定（１月はお休み。都合により変更されるときもあります））",
+     "[神明宮我楽多市](/e/asagaya-shinmeiguu-garakuta-ichi/)：杉並区・阿佐ヶ谷神明宮（毎月第1土曜日（年中行事））",
+     "[恵那まちなか市](/e/ena-machinaka-ichi/)：恵那市・恵那駅前周辺エリア（第60回：令和8年12月5日（土曜日））",
+     "[たまげたフリーマーケット](/e/tamageta-flea-trialpark-kambara/)：静岡市清水区・トライアルパーク蒲原 西側駐車場（2026年12月5日（土）9時～12時）"
+    ]
+   },
+   {
+    "h2": "お出かけの前に"
+   },
+   {
+    "p": "各開催のページに、公式の出典があります。雨天・中止の扱いはマーケットごとに違います。[雨天・中止：公式ページの書き方](/blog/rain-and-cancellations/)と[使い方](/guide/)をご覧ください。「予定」の日は、公式のきまりから計算した日で、その回の個別の確認はありません。"
+   }
+  ]
+ }
+}

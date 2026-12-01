@@ -1,0 +1,69 @@
+{
+ "slug": "area-08-2026-12",
+ "date": "2026-12-01",
+ "cat": "area",
+ "tags": {
+  "ja": [
+   "08",
+   "フリマ"
+  ],
+  "en": [
+   "Ibaraki",
+   "flea market"
+  ]
+ },
+ "en": {
+  "title": "Flea markets and antique fairs in Ibaraki (next 120 days: 3 events)",
+  "summary": "Markets in Ibaraki over the next 120 days, in date order, built only from the listing data and its official sources.",
+  "points": [
+   "3 events in the next 120 days (confirmed on official sources: 3; from the regular schedule: 0)",
+   "Types: Marchés & Morning Markets 2, Flea Markets 1",
+   "Venue pages: none yet"
+  ],
+  "blocks": [
+   {
+    "h2": "Coming up"
+   },
+   {
+    "ul": [
+     "[Ferme de noel Vol.31](/e/ferme-de-noel-ibaraido/): Inashiki City, Comorebi Mori no Ibaraido / 10:00–16:30 — Confirmed (official)",
+     "[Ferme de noel Vol.31](/e/ferme-de-noel-ibaraido/): Inashiki City, Comorebi Mori no Ibaraido / 10:00–16:30 — Confirmed (official)",
+     "[Ushiku Gottaichi](/e/ushiku-gottaichi/): Ushiku City, Ushiku City Central Lifelong Learning Center parking lot / 9:00–14:00 — Confirmed (official)"
+    ]
+   },
+   {
+    "h2": "Before you go"
+   },
+   {
+    "p": "Each listing links to its page with the official source. Rules for rain and cancellations differ from market to market: see [Rain and cancellations](/blog/rain-and-cancellations/) and the [guide](/guide/). “Scheduled” dates are calculated from an official recurring rule and have not been confirmed individually."
+   }
+  ]
+ },
+ "ja": {
+  "title": "茨城県のフリマ・骨董市・マルシェ（今後120日：3件）",
+  "summary": "茨城県の今後120日の開催を、近い日程から並べました。掲載データの事実だけで作っています。",
+  "points": [
+   "今後120日に3件（公式で確認した回 3件、きまりから算出した回 0件）",
+   "種類：マルシェ・朝市 2件、フリーマーケット 1件",
+   "会場の案内（スポット）：まだありません"
+  ],
+  "blocks": [
+   {
+    "h2": "近い日程"
+   },
+   {
+    "ul": [
+     "[Ferme de noel Vol.31](/e/ferme-de-noel-ibaraido/)：稲敷市・こもれび森のイバライド／10:00 ～ 16:30（公式で確認）",
+     "[Ferme de noel Vol.31](/e/ferme-de-noel-ibaraido/)：稲敷市・こもれび森のイバライド／10:00 ～ 16:30（公式で確認）",
+     "[うしくゴッ多市](/e/ushiku-gottaichi/)：牛久市・牛久市中央生涯学習センター駐車場／9:00〜14:00（公式で確認）"
+    ]
+   },
+   {
+    "h2": "お出かけの前に"
+   },
+   {
+    "p": "各開催のページに、公式の出典があります。雨天・中止の扱いはマーケットごとに違います。[雨天・中止：公式ページの書き方](/blog/rain-and-cancellations/)と[使い方](/guide/)をご覧ください。「予定」の日は、公式のきまりから計算した日で、その回の個別の確認はありません。"
+   }
+  ]
+ }
+}
