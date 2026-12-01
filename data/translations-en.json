@@ -3267,6 +3267,44 @@
       "time": "9:00–12:00",
       "rain": "Cancelled in rain",
       "address": "5245-97 Kambara, Shimizu-ku, Shizuoka-shi, Shizuoka"
+    },
+    "shonan-chigasaki-craft-fair-ichinoichi": {
+      "name": "5th Shonan Chigasaki Craft Fair Ichi no Ichi",
+      "venue": "Chigasaki Central Park (Daiichi Cutter Kiiro Park)",
+      "rule": "Dec 5 (Sat) and Dec 6 (Sun), 2026",
+      "time": "Dec 5 10:00–16:00, Dec 6 9:00–15:00"
+    },
+    "the-gift-box-kyoto-2026": {
+      "name": "THE GIFT BOX 2026",
+      "venue": "Kyoto City KYOCERA Museum of Art, Hikari-no-Hiroma",
+      "rule": "Dec 5 (Sat) and Dec 6 (Sun), 2026",
+      "time": "11:00–17:00",
+      "address": "124 Okazaki Enshoji-cho, Sakyo-ku, Kyoto-shi, Kyoto"
+    },
+    "akasaka-biz-handmade-marche": {
+      "name": "Handmade Marche (Akasaka Biz Tower)",
+      "venue": "Akasaka Biz Tower SHOPS & DINING, Atrium 1F",
+      "rule": "Dec 4 (Fri), Dec 5 (Sat), Dec 27 (Sun), 2026",
+      "time": "11:00–18:00"
+    },
+    "kyoto-handmade-marche": {
+      "name": "Kyoto Handmade Marche 2026",
+      "venue": "Miyakomesse (Kyoto Municipal Kankokan), Hall 3",
+      "rule": "Dec 5 (Sat) and Dec 6 (Sun), 2026",
+      "time": "11:00–17:00 (day tickets until 16:40)",
+      "address": "9-1 Okazaki Seishoji-cho, Sakyo-ku, Kyoto-shi, Kyoto"
+    },
+    "mori-no-tedukuriichi-shimogamo": {
+      "name": "Mori no Tedukuri-ichi (Monozukuri Forest)",
+      "venue": "Tadasu no Mori, Shimogamo Shrine",
+      "rule": "Dec 5 (Sat) and 6 (Sun), 2026",
+      "time": "10:00–16:00"
+    },
+    "kiryu-kaiba-sayaichi": {
+      "name": "Kaiba Sayaichi",
+      "venue": "Yotsutsuji no Saika parking lot",
+      "rule": "First Saturday of each month (Jan 11 on Coming-of-Age Day), from 10:00",
+      "time": "From 10:00"
     }
   },
   "organizers": {
@@ -3501,7 +3539,13 @@
     "IKINAMARKET": "IKINAMARKET",
     "ゆめろーど千代田商店街": "Yumeroad Chiyoda Shopping Street",
     "阿佐ヶ谷神明宮": "Asagaya Shinmeigu Shrine",
-    "恵那市（商工課）": "Ena City (Commerce and Industry Division)"
+    "恵那市（商工課）": "Ena City (Commerce and Industry Division)",
+    "湘南茅ヶ崎クラフトフェアいちの市実行委員会": "Shonan Chigasaki Craft Fair Ichi no Ichi Executive Committee",
+    "京都市立芸術大学キャリアデザインセンター": "Kyoto City University of Arts Career Design Center",
+    "赤坂Bizタワー SHOPS&DINING（三井ショッピングパーク）": "Akasaka Biz Tower SHOPS & DINING (Mitsui Shopping Park)",
+    "京都ハンドメイドマルシェ実行委員会": "Kyoto Handmade Marche Executive Committee",
+    "ものづくりCrossroad": "Monozukuri Crossroad",
+    "買場紗綾市実行委員会": "Kaiba Sayaichi Executive Committee"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -3748,7 +3792,8 @@
     "鴻巣市": "Konosu City",
     "稲敷市": "Inashiki City",
     "恵那市": "Ena City",
-    "静岡市清水区": "Shimizu Ward, Shizuoka City"
+    "静岡市清水区": "Shimizu Ward, Shizuoka City",
+    "茅ヶ崎市": "Chigasaki City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",

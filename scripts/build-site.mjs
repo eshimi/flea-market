@@ -564,7 +564,10 @@ function kindSection(ctx, lang, k) {
   const ser = ctx.series.filter((s) => s.kinds.includes(k));
   const byPref = new Map();
   for (const o of act) byPref.set(o.series.venue.pref, (byPref.get(o.series.venue.pref) || 0) + 1);
-  const combos = [...byPref].filter(([, n]) => n >= COMBO_MIN).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  // ページに並ぶのはシリーズごとのカードなので、作る条件も、開催の件数ではなくシリーズ数（COMBO_MIN 以上）で決める
+  const serPref = new Map();
+  for (const o of act) { const pp = o.series.venue.pref; if (!serPref.has(pp)) serPref.set(pp, new Set()); serPref.get(pp).add(o.series.id); }
+  const combos = [...byPref].filter(([pp]) => (serPref.get(pp)?.size || 0) >= COMBO_MIN).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   const AF = { en: { label: 'Filter by prefecture', all: 'All' }, ja: { label: '都道府県で絞り込む', all: 'すべて' } }[lang];
   const nav = (cur) => {
     const chips = combos.map(([p, n]) => (p === cur ? `<span class="af-chip" aria-current="page">${esc(prefLabel(p, lang))}<sup>${n}</sup></span>` : `<a class="af-chip" data-pref="${esc(p)}" href="/kind/${k}/${p}/">${esc(prefLabel(p, lang))}<sup>${n}</sup></a>`)).join('');

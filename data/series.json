@@ -21934,5 +21934,291 @@
     "checkedAt": "2026-12-01"
    }
   ]
+ },
+ {
+  "id": "shonan-chigasaki-craft-fair-ichinoichi",
+  "name": "第5回 湘南茅ヶ崎クラフトフェア いちの市",
+  "kinds": [
+   "handmade"
+  ],
+  "organizer": {
+   "name": "湘南茅ヶ崎クラフトフェアいちの市実行委員会",
+   "url": "https://ichino-ichi.com/"
+  },
+  "venue": {
+   "name": "茅ヶ崎中央公園（第一カッターきいろ公園）",
+   "pref": "14",
+   "city": "茅ヶ崎市",
+   "cityCode": "14207"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "text": "2026年12月5日（土）・6日（日）"
+  },
+  "time": {
+   "text": "12/5 10:00〜16:00、12/6 9:00〜15:00"
+  },
+  "admission": "入場無料",
+  "rain": "雨天決行・荒天中止",
+  "scale": {
+   "stalls": 169,
+   "quote": "出展 169ブース"
+  },
+  "sources": [
+   {
+    "url": "https://ichino-ichi.com/",
+    "type": "organizer",
+    "evidence": [
+     "2026年12月5日（土）10:00〜16:00",
+     "12月6日（日）9:00〜15:00",
+     "会場 茅ヶ崎中央公園",
+     "出展 169ブース",
+     "入場 無料／雨天決行・荒天中止",
+     "主催 湘南茅ヶ崎クラフトフェアいちの市実行委員会"
+    ],
+    "checkedAt": "2026-12-01"
+   }
+  ],
+  "visitor": {
+   "notes": "出展 169ブース"
+  }
+ },
+ {
+  "id": "the-gift-box-kyoto-2026",
+  "name": "THE GIFT BOX 2026 アーティストが提案する特別なギフト。",
+  "kinds": [
+   "handmade"
+  ],
+  "organizer": {
+   "name": "京都市立芸術大学キャリアデザインセンター",
+   "url": "https://www.kcua.ac.jp/the-gift-box-2026"
+  },
+  "venue": {
+   "name": "京都市京セラ美術館 光の広間",
+   "pref": "26",
+   "city": "京都市左京区",
+   "address": "京都府京都市左京区岡崎円勝寺町124",
+   "cityCode": "26103"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "text": "2026年12月5日（土曜日）、6日（日曜日）"
+  },
+  "time": {
+   "text": "11:00〜17:00",
+   "start": "11:00",
+   "end": "17:00"
+  },
+  "admission": "入場無料",
+  "sources": [
+   {
+    "url": "https://www.kcua.ac.jp/the-gift-box-2026",
+    "type": "organizer",
+    "evidence": [
+     "2026年12月5日（土曜日）、6日（日曜日）11：00～17：00",
+     "京都市京セラ美術館 光の広間",
+     "京都府京都市左京区岡崎円勝寺町１２４",
+     "入場無料",
+     "京都市立芸術大学キャリアデザインセンター"
+    ],
+    "checkedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "akasaka-biz-handmade-marche",
+  "name": "ハンドメイドマルシェ",
+  "kinds": [
+   "handmade"
+  ],
+  "organizer": {
+   "name": "赤坂Bizタワー SHOPS&DINING（三井ショッピングパーク）",
+   "url": "https://mitsui-shopping-park.com/urban/akasakabiztower-sd/"
+  },
+  "venue": {
+   "name": "赤坂Bizタワー SHOPS&DINING アトリウム1F",
+   "pref": "13",
+   "city": "港区",
+   "address": "",
+   "cityCode": "13103"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-27"
+   ],
+   "text": "【12月開催】2026/12/4（金）・12/5（土）・12/27(日)"
+  },
+  "time": {
+   "text": "11:00～18:00",
+   "start": "11:00",
+   "end": "18:00"
+  },
+  "sources": [
+   {
+    "url": "https://mitsui-shopping-park.com/urban/akasakabiztower-sd/event/3264466.html",
+    "type": "organizer",
+    "evidence": [
+     "2026/12/4（金）",
+     "12/5（土）",
+     "12/27(日)",
+     "11:00～18:00",
+     "アトリウム1F"
+    ],
+    "checkedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "kyoto-handmade-marche",
+  "name": "京都ハンドメイドマルシェ2026",
+  "kinds": [
+   "handmade"
+  ],
+  "organizer": {
+   "name": "京都ハンドメイドマルシェ実行委員会",
+   "url": "https://kyoto.handmade-marche.jp/"
+  },
+  "venue": {
+   "name": "京都市勧業館みやこめっせ 第3展示場",
+   "pref": "26",
+   "city": "京都市左京区",
+   "address": "京都市左京区岡崎成勝寺町9-1",
+   "cityCode": "26103"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "text": "2026年12月5日(土)・6日(日) 開催"
+  },
+  "time": {
+   "text": "11:00〜17:00 ※当日券の販売は16:40まで",
+   "start": "11:00",
+   "end": "17:00"
+  },
+  "sources": [
+   {
+    "url": "https://kyoto.handmade-marche.jp/",
+    "type": "organizer",
+    "evidence": [
+     "2026年12月5日(土)・6日(日) 開催",
+     "11:00〜17:00",
+     "京都市勧業館みやこめっせ 第3展示場",
+     "1000ブース",
+     "前売券：600円 当日券：700円"
+    ],
+    "checkedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "mori-no-tedukuriichi-shimogamo",
+  "name": "森の手づくり市～ものづくりforest～",
+  "kinds": [
+   "handmade"
+  ],
+  "organizer": {
+   "name": "ものづくりCrossroad",
+   "url": "https://monocro.info/"
+  },
+  "venue": {
+   "name": "下鴨神社 糺の森",
+   "pref": "26",
+   "city": "京都市左京区",
+   "cityCode": "26103"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "text": "2026年12月5日(土)・6日(日)"
+  },
+  "time": {
+   "text": "10:00～16:00",
+   "start": "10:00",
+   "end": "16:00"
+  },
+  "admission": "無料",
+  "rain": "雨天決行（当日京都市に暴風警報が出た場合中止）",
+  "scale": {
+   "stalls": 370,
+   "quote": "370ブース(2日間合計)"
+  },
+  "sources": [
+   {
+    "url": "http://monocro.info/moritedu/index.html",
+    "type": "organizer",
+    "evidence": [
+     "第56回 森の手づくり市～ものづくりforest～",
+     "2026年12月5日(土)・6日(日)",
+     "下鴨神社 糺の森",
+     "雨天決行(当日京都市に暴風警報が出た場合中止)",
+     "370ブース(2日間合計)"
+    ],
+    "checkedAt": "2026-12-01"
+   }
+  ],
+  "visitor": {
+   "notes": "370ブース(2日間合計)"
+  }
+ },
+ {
+  "id": "kiryu-kaiba-sayaichi",
+  "name": "買場紗綾市",
+  "kinds": [
+   "engi"
+  ],
+  "organizer": {
+   "name": "買場紗綾市実行委員会",
+   "url": "https://www.city.kiryu.lg.jp/kankou/event/1010673/1001905.html"
+  },
+  "venue": {
+   "name": "四辻の斎嘉 駐車場",
+   "pref": "10",
+   "city": "桐生市",
+   "cityCode": "10203"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-05",
+    "2027-01-11",
+    "2027-02-06",
+    "2027-03-06"
+   ],
+   "text": "毎月第1土曜日（1月は成人の日）"
+  },
+  "time": {
+   "text": "午前10時から",
+   "start": "10:00"
+  },
+  "sources": [
+   {
+    "url": "https://www.city.kiryu.lg.jp/kankou/event/1010673/1001905.html",
+    "type": "municipality",
+    "evidence": [
+     "12月5日（土曜日）",
+     "毎月第1土曜日、午前10時から",
+     "四辻の斎嘉 駐車場",
+     "買場紗綾市実行委員会"
+    ],
+    "checkedAt": "2026-12-01"
+   }
+  ]
  }
 ]
