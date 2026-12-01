@@ -21717,5 +21717,222 @@
     ]
    }
   ]
+ },
+ {
+  "id": "ferme-de-noel-ibaraido",
+  "name": "Ferme de noel Vol.31",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "IKINAMARKET",
+   "url": "https://ikinamarket.com/"
+  },
+  "venue": {
+   "name": "こもれび森のイバライド",
+   "pref": "08",
+   "city": "稲敷市",
+   "address": "茨城県稲敷市上君山2060-1",
+   "cityCode": "08224"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-05",
+    "2026-12-06"
+   ],
+   "text": "2026年12月5日(土)、6日(日)"
+  },
+  "time": {
+   "text": "10:00 ～ 16:30",
+   "start": "10:00",
+   "end": "16:30"
+  },
+  "admission": "おとな（中学生～）当日窓口購入 1,500円（前売り1,000円）／こども（4歳～）当日800円（前売り400円）／ワンちゃん1頭600円／3歳以下無料",
+  "sources": [
+   {
+    "url": "https://www.ibaraido.co.jp/wp/27954",
+    "type": "organizer",
+    "evidence": [
+     "2026年12月5日(土)、6日(日)",
+     "10:00 ～ 16:30",
+     "当日窓口購入 1,500円",
+     "主催者：IKINAMARKET"
+    ],
+    "checkedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "yumeroad-chiyoda-flea",
+  "name": "ゆめろーど千代田商店街 フリーマーケット",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "ゆめろーど千代田商店街",
+   "url": "https://www.yume-road.com/"
+  },
+  "venue": {
+   "name": "ゆめろーど千代田商店街",
+   "pref": "13",
+   "city": "足立区",
+   "cityCode": "13121",
+   "address": "東京都足立区梅田１～2丁目"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-05",
+    "2027-02-06",
+    "2027-03-06"
+   ],
+   "text": "フリーマーケット年間予定（１月はお休み。都合により変更されるときもあります）"
+  },
+  "visitor": {
+   "rain": "朝から雨天の時は中止です、順延は有りません"
+  },
+  "exhibitor": {
+   "fee": "１区画（畳2枚ほど）８００円",
+   "apply": "出店希望者は必ず予約をして出店番号を確認する（お申し込みは一陽堂）"
+  },
+  "sources": [
+   {
+    "url": "https://www.yume-road.com/%E3%83%95%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88/",
+    "type": "organizer",
+    "evidence": [
+     "１２月 ５日（土）",
+     "２月 ６日（土）",
+     "３月 ６日（土）",
+     "東京都足立区梅田１～2丁目",
+     "出店料は１区画",
+     "８００円",
+     "朝から雨天の時は中止です、順延は有りません"
+    ],
+    "checkedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "asagaya-shinmeiguu-garakuta-ichi",
+  "name": "神明宮我楽多市",
+  "kinds": [
+   "kotto"
+  ],
+  "organizer": {
+   "name": "阿佐ヶ谷神明宮",
+   "url": "https://shinmeiguu.com/"
+  },
+  "venue": {
+   "name": "阿佐ヶ谷神明宮",
+   "pref": "13",
+   "city": "杉並区",
+   "cityCode": "13115",
+   "address": "東京都杉並区阿佐谷北1-25-5"
+  },
+  "recurrence": {
+   "type": "monthly-nth",
+   "byday": [
+    {
+     "n": 1,
+     "wd": 6
+    }
+   ],
+   "text": "毎月第1土曜日（年中行事）"
+  },
+  "sources": [
+   {
+    "url": "https://shinmeiguu.com/nenchu/",
+    "type": "organizer",
+    "evidence": [
+     "第1土曜日 我楽多市",
+     "東京都杉並区阿佐谷北1-25-5"
+    ],
+    "checkedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "ena-machinaka-ichi",
+  "name": "恵那まちなか市",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "恵那市（商工課）",
+   "url": "https://www.city.ena.lg.jp/soshikiichiran/shokokankobu/shokoka/annaiboshu/11438.html"
+  },
+  "venue": {
+   "name": "恵那駅前周辺エリア",
+   "pref": "21",
+   "city": "恵那市",
+   "cityCode": "21212"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-05"
+   ],
+   "text": "第60回：令和8年12月5日（土曜日）"
+  },
+  "sources": [
+   {
+    "url": "https://www.city.ena.lg.jp/soshikiichiran/shokokankobu/shokoka/annaiboshu/11438.html",
+    "type": "municipality",
+    "evidence": [
+     "第60回：令和8年12月5日（土曜日）",
+     "恵那駅前周辺エリア",
+     "西銀座通りが歩行者天国となり"
+    ],
+    "checkedAt": "2026-12-01"
+   }
+  ]
+ },
+ {
+  "id": "tamageta-flea-trialpark-kambara",
+  "name": "たまげたフリーマーケット",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "NPO法人静岡リサイクル協会",
+   "url": "https://trialpark-kambara.jp/events/event/4553/"
+  },
+  "venue": {
+   "name": "トライアルパーク蒲原 西側駐車場",
+   "pref": "22",
+   "city": "静岡市清水区",
+   "address": "静岡県静岡市清水区蒲原5245番97",
+   "cityCode": "22103"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-05"
+   ],
+   "text": "2026年12月5日（土）9時～12時"
+  },
+  "time": {
+   "text": "9:00〜12:00",
+   "start": "09:00",
+   "end": "12:00"
+  },
+  "visitor": {
+   "rain": "雨天中止"
+  },
+  "sources": [
+   {
+    "url": "https://trialpark-kambara.jp/events/event/4553/",
+    "type": "organizer",
+    "evidence": [
+     "2026/12/05(土)",
+     "09:00〜12:00",
+     "トライアルパーク西側駐車場",
+     "※雨天中止",
+     "NPO法人静岡リサイクル協会"
+    ],
+    "checkedAt": "2026-12-01"
+   }
+  ]
  }
 ]

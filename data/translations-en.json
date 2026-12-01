@@ -3232,6 +3232,41 @@
       "time": "10:00–15:00",
       "summary": "Food stalls by citizens’ groups, farm produce sales, stage shows, a mini steam train, an animal contact corner and a flea market",
       "address": "1800 Sekishinden, Konosu City, Saitama"
+    },
+    "ferme-de-noel-ibaraido": {
+      "name": "Ferme de noel Vol.31",
+      "venue": "Comorebi Mori no Ibaraido",
+      "rule": "Dec 5 (Sat) and 6 (Sun), 2026",
+      "time": "10:00–16:30",
+      "address": "2060-1 Kamikimiyama, Inashiki-shi, Ibaraki"
+    },
+    "yumeroad-chiyoda-flea": {
+      "name": "Yumeroad Chiyoda Shopping Street Flea Market",
+      "venue": "Yumeroad Chiyoda Shopping Street",
+      "rule": "Dec 5 (Sat), Feb 6 and Mar 6 (Sat) 2027 per the annual schedule (closed in January; subject to change)",
+      "rain": "Cancelled if it rains from the morning; there is no rain date",
+      "address": "Umeda 1–2-chome, Adachi-ku, Tokyo",
+      "fee": "800 yen per space (about two tatami mats)",
+      "apply": "Reserve in advance and confirm your stall number (applications are handled by Ichiyodo)"
+    },
+    "asagaya-shinmeiguu-garakuta-ichi": {
+      "name": "Shinmeigu Garakuta-ichi (Asagaya Shinmeigu Shrine)",
+      "venue": "Asagaya Shinmeigu Shrine",
+      "rule": "Every 1st Saturday of the month",
+      "address": "1-25-5 Asagayakita, Suginami-ku, Tokyo"
+    },
+    "ena-machinaka-ichi": {
+      "name": "Ena Machinaka Market",
+      "venue": "Around Ena Station",
+      "rule": "60th edition: Saturday, December 5, 2026"
+    },
+    "tamageta-flea-trialpark-kambara": {
+      "name": "Tamageta Flea Market",
+      "venue": "Trial Park Kambara, West Parking Lot",
+      "rule": "Saturday, December 5, 2026, 9:00-12:00",
+      "time": "9:00–12:00",
+      "rain": "Cancelled in rain",
+      "address": "5245-97 Kambara, Shimizu-ku, Shizuoka-shi, Shizuoka"
     }
   },
   "organizers": {
@@ -3462,7 +3497,11 @@
     "メイプルホール": "Maple Hall",
     "中央林間手づくりマルシェ実行委員会（後援：大和市・大和市観光協会）": "Chuo-Rinkan Handmade Marche Executive Committee (supported by Yamato City and the Yamato City Tourist Association)",
     "手づくりての市事務局": "Tezukuri Teno-ichi Office",
-    "かわさとフェスティバル実行委員会（鴻巣市観光協会の掲載）": "Kawasato Festival Executive Committee (listed by the Konosu City Tourism Association)"
+    "かわさとフェスティバル実行委員会（鴻巣市観光協会の掲載）": "Kawasato Festival Executive Committee (listed by the Konosu City Tourism Association)",
+    "IKINAMARKET": "IKINAMARKET",
+    "ゆめろーど千代田商店街": "Yumeroad Chiyoda Shopping Street",
+    "阿佐ヶ谷神明宮": "Asagaya Shinmeigu Shrine",
+    "恵那市（商工課）": "Ena City (Commerce and Industry Division)"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -3706,7 +3745,10 @@
     "横浜市中区": "Naka Ward, Yokohama",
     "相模原市中央区": "Chuo Ward, Sagamihara",
     "大和市": "Yamato City",
-    "鴻巣市": "Konosu City"
+    "鴻巣市": "Konosu City",
+    "稲敷市": "Inashiki City",
+    "恵那市": "Ena City",
+    "静岡市清水区": "Shimizu Ward, Shizuoka City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",
