@@ -3502,9 +3502,9 @@
    "tsurumi-ryokuchi"
   ],
   "terms": {
-   "ok": null,
+   "ok": true,
    "checkedAt": "2026-12-01",
-   "note": "robots.txt は許可だが、サイト運営方針のページ（sitepolicy）に接続できず規約未確認。対応するシリーズなし"
+   "note": "robots.txt は許可。サイトポリシー（/sitepolicy/）は「無断での複製、転送、改編…を禁止」だが自動取得そのものを禁じる文言はない（2026-12-01 確認）。掲載は事実の項目だけで、文章・画像は転載しない"
   }
  },
  {
@@ -3513,9 +3513,9 @@
    "tsurumi-ryokuchi"
   ],
   "terms": {
-   "ok": null,
+   "ok": true,
    "checkedAt": "2026-12-01",
-   "note": "robots.txt は許可だがページ取得で ECONNRESET（確認できず）"
+   "note": "robots.txt は許可。サイトポリシー（/sitepolicy/）は「無断での複製、転送、改編…を禁止」だが自動取得そのものを禁じる文言はない（2026-12-01 確認）。掲載は事実の項目だけで、文章・画像は転載しない"
   }
  },
  {
@@ -3524,9 +3524,9 @@
    "nagai-park"
   ],
   "terms": {
-   "ok": null,
+   "ok": true,
    "checkedAt": "2026-12-01",
-   "note": "robots.txt は許可だが、このページは終了済みの単発イベント（2026/11/21〜23）で、対応するシリーズなし。サイト運営方針は著作権の帰属のみ"
+   "note": "robots.txt は許可。サイトポリシー（/sitepolicy/）に取得を制限する記載は見当たらない（2026-12-01 確認）。掲載は事実の項目だけ"
   }
  },
  {
@@ -5558,9 +5558,9 @@
    "ushiku-gottaichi"
   ],
   "terms": {
-   "ok": null,
+   "ok": true,
    "checkedAt": "2026-12-01",
-   "note": "robots.txt に届かない（ECONNRESET）。取得しない"
+   "note": "robots.txt は許可。プライバシーポリシーのみで、利用規約のページは見つからない（2026-12-01 確認）。掲載は事実の項目だけ"
   }
  },
  {
