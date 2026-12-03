@@ -6802,5 +6802,38 @@
    "checkedAt": "2026-12-03",
    "note": "robots.txt は取得を禁じていない（2026-12-03 確認）。利用規約のページは確認できていない（要確認）。掲載は事実の項目（日付・時間・会場・料金）だけで、文章・画像は転載しない"
   }
+ },
+ {
+  "url": "https://www.kitemina.com/%e4%b8%96%e7%95%8c%e3%81%ab%e4%b8%80%e3%81%a4%e3%81%a0%e3%81%91%e3%81%ae%e5%87%ba%e4%bc%9a%e3%81%84%e3%81%8c%e3%81%93%e3%81%93%e3%81%ab%ef%bc%8d%e6%89%8b%e4%bd%9c%e3%82%8a%e3%82%af%e3%83%a9%e3%83%95/",
+  "series": [
+   "otenosato-teshigoto-bazaar-2026"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-03",
+   "note": "robots.txt は取得を禁じていない（担当が確認。岡山観光WEBは robots.txt なし＝404）。利用規約のページは確認できていない（要確認）。掲載は事実の項目（日付・時間・会場・料金）だけで、文章・画像は転載しない"
+  }
+ },
+ {
+  "url": "https://www.bellfarm.jp/event/5278/",
+  "series": [
+   "bellfarm-marche-de-noel"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-03",
+   "note": "robots.txt は取得を禁じていない（担当が確認。岡山観光WEBは robots.txt なし＝404）。利用規約のページは確認できていない（要確認）。掲載は事実の項目（日付・時間・会場・料金）だけで、文章・画像は転載しない"
+  }
+ },
+ {
+  "url": "https://www.okayama-kanko.jp/event/detail_1002343.html",
+  "series": [
+   "crair-marche-branch-okayama-kitanagase"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-03",
+   "note": "robots.txt は取得を禁じていない（担当が確認。岡山観光WEBは robots.txt なし＝404）。利用規約のページは確認できていない（要確認）。掲載は事実の項目（日付・時間・会場・料金）だけで、文章・画像は転載しない"
+  }
  }
 ]

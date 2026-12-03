@@ -3325,6 +3325,27 @@
       "venue": "Tokushima Textile Wholesale Complex",
       "rule": "Every Sunday, early morning to 14:00",
       "time": "early morning to 14:00"
+    },
+    "otenosato-teshigoto-bazaar-2026": {
+      "name": "Otenosato Teshigoto Bazaar 2026",
+      "venue": "Otenosato Kitemina gymnasium",
+      "rule": "Sunday, December 6, 2026, 10:00–15:00",
+      "time": "10:00–15:00",
+      "address": "10 Tateyama, Nukada, Tsukidate-machi, Date-shi, Fukushima"
+    },
+    "bellfarm-marche-de-noel": {
+      "name": "Marche de Noel (Craft & Zakka Marche at Bell Farm)",
+      "venue": "Matsusaka Agricultural Park Bell Farm, Lawn B Plaza",
+      "rule": "Sunday, December 6, 2026, 9:30–15:30",
+      "time": "9:30–15:30",
+      "address": "551-3 Iseji-cho, Matsusaka-shi, Mie"
+    },
+    "crair-marche-branch-okayama-kitanagase": {
+      "name": "Crair marche",
+      "venue": "Branch Okayama Kitanagase entrance and walkways",
+      "rule": "Sunday, Dec 6, 2026 (later: Jan 17, Feb 7, Mar 7, Mar 28, 2027)",
+      "time": "10:00–16:00",
+      "address": "2-17-18 Kitanagase-omotemachi, Kita-ku, Okayama-shi, Okayama"
     }
   },
   "organizers": {
@@ -3568,7 +3589,10 @@
     "買場紗綾市実行委員会": "Kaiba Sayaichi Executive Committee",
     "飯塚市穂波福祉総合センター": "Iizuka City Honami Welfare Center",
     "千葉ポートタワー": "Chiba Port Tower",
-    "徳島市（市の市場案内）": "Tokushima City (city market guide)"
+    "徳島市（市の市場案内）": "Tokushima City (city market guide)",
+    "おての里 きてみ〜な": "Otenosato Kitemina",
+    "クラフト雑貨マルシェ実行委員会": "Craft Zakka Marche Executive Committee",
+    "Crair marche": "Crair marche"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -3818,7 +3842,10 @@
     "静岡市清水区": "Shimizu Ward, Shizuoka City",
     "茅ヶ崎市": "Chigasaki City",
     "飯塚市": "Iizuka City",
-    "千葉市中央区": "Chuo Ward, Chiba City"
+    "千葉市中央区": "Chuo Ward, Chiba City",
+    "伊達市": "Date City",
+    "松阪市": "Matsusaka City",
+    "岡山市": "Okayama City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",

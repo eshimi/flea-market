@@ -22454,5 +22454,150 @@
     "checkedAt": "2026-12-03"
    }
   ]
+ },
+ {
+  "id": "otenosato-teshigoto-bazaar-2026",
+  "name": "おての里テシゴトバザール2026",
+  "kinds": [
+   "handmade"
+  ],
+  "organizer": {
+   "name": "おての里 きてみ〜な",
+   "url": "https://www.kitemina.com/"
+  },
+  "venue": {
+   "name": "おての里きてみ〜な 体育館",
+   "pref": "07",
+   "city": "伊達市",
+   "address": "福島県伊達市月舘町糠田字舘山10",
+   "cityCode": "07213"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-06"
+   ],
+   "text": "2026年12月6日（日）10:00〜15:00"
+  },
+  "time": {
+   "text": "10:00〜15:00",
+   "start": "10:00",
+   "end": "15:00"
+  },
+  "admission": "入場無料",
+  "scale": {
+   "stalls": 40,
+   "quote": "約40組の手作りクラフト作家"
+  },
+  "sources": [
+   {
+    "url": "https://www.kitemina.com/%e4%b8%96%e7%95%8c%e3%81%ab%e4%b8%80%e3%81%a4%e3%81%a0%e3%81%91%e3%81%ae%e5%87%ba%e4%bc%9a%e3%81%84%e3%81%8c%e3%81%93%e3%81%93%e3%81%ab%ef%bc%8d%e6%89%8b%e4%bd%9c%e3%82%8a%e3%82%af%e3%83%a9%e3%83%95/",
+    "type": "organizer",
+    "evidence": [
+     "2026年12月6日（日）10:00〜15:00",
+     "おての里きてみ〜な 体育館",
+     "福島県伊達市月舘町糠田字舘山10",
+     "入場無料"
+    ],
+    "checkedAt": "2026-12-03"
+   }
+  ],
+  "visitor": {
+   "notes": "約40組の手作りクラフト作家"
+  }
+ },
+ {
+  "id": "bellfarm-marche-de-noel",
+  "name": "マルシェ de Noel（クラフト＆雑貨マルシェinベルファーム）",
+  "kinds": [
+   "handmade"
+  ],
+  "organizer": {
+   "name": "クラフト雑貨マルシェ実行委員会",
+   "url": "https://craft-marche.com/"
+  },
+  "venue": {
+   "name": "松阪農業公園ベルファーム 芝生Ｂ広場",
+   "pref": "24",
+   "city": "松阪市",
+   "address": "三重県松阪市伊勢寺町551-3",
+   "cityCode": "24204"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-06"
+   ],
+   "text": "2026年12月6日（日）9:30～15:30"
+  },
+  "time": {
+   "text": "9:30～15:30",
+   "start": "09:30",
+   "end": "15:30"
+  },
+  "rain": "小雨決行・荒天中止",
+  "sources": [
+   {
+    "url": "https://www.bellfarm.jp/event/5278/",
+    "type": "municipality",
+    "evidence": [
+     "2026年12月6日（日）",
+     "9:30～15:30",
+     "芝生Ｂ広場",
+     "小雨決行・荒天中止",
+     "クラフト雑貨マルシェ実行委員会"
+    ],
+    "checkedAt": "2026-12-03"
+   }
+  ]
+ },
+ {
+  "id": "crair-marche-branch-okayama-kitanagase",
+  "name": "Crair marche",
+  "kinds": [
+   "handmade"
+  ],
+  "organizer": {
+   "name": "Crair marche",
+   "url": "https://www.okayama-kanko.jp/event/detail_1002343.html"
+  },
+  "venue": {
+   "name": "ブランチ岡山北長瀬 エントランス・通路一帯",
+   "pref": "33",
+   "city": "岡山市",
+   "address": "岡山県岡山市北区北長瀬表町2-17-18",
+   "cityCode": "33100"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-06",
+    "2027-01-17",
+    "2027-02-07",
+    "2027-03-07",
+    "2027-03-28"
+   ],
+   "text": "2026年12月6日（日）（今後の予定：2027年1月17日（日）、2月7日（日）、3月7日（日）、28日（日）…）"
+  },
+  "time": {
+   "text": "10:00～16:00",
+   "start": "10:00",
+   "end": "16:00"
+  },
+  "admission": "入場無料（実費）",
+  "sources": [
+   {
+    "url": "https://www.okayama-kanko.jp/event/detail_1002343.html",
+    "type": "municipality",
+    "evidence": [
+     "2026年12月6日（日）",
+     "10:00～16:00",
+     "ブランチ岡山北長瀬 エントランス・通路一帯",
+     "入場無料（実費）",
+     "2027年1月17日（日）、2月7日（日）、3月7日（日）、28日（日）"
+    ],
+    "checkedAt": "2026-12-03"
+   }
+  ]
  }
 ]
