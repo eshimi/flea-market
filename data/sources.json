@@ -6835,5 +6835,27 @@
    "checkedAt": "2026-12-03",
    "note": "robots.txt は取得を禁じていない（担当が確認。岡山観光WEBは robots.txt なし＝404）。利用規約のページは確認できていない（要確認）。掲載は事実の項目（日付・時間・会場・料金）だけで、文章・画像は転載しない"
   }
+ },
+ {
+  "url": "https://www.saitama-arena.co.jp/schedule/2026/12/",
+  "series": [
+   "saitama-shintoshin-keyaki-flea"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-03",
+   "note": "robots.txt は許可。利用規約に複製・改変・配布の禁止のみ（自動取得を禁じる文言なし）。事実の項目だけ掲載"
+  }
+ },
+ {
+  "url": "https://www.rbf.jp/",
+  "series": [
+   "rbf-koshigaya-laketown"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-03",
+   "note": "主催者（エコロジーネットワーク・ラズベリー）の公式サイト。利用規約のページはなく（kiyaku.html は出店者向けの出店規約）、robots.txt は 404（制限なし）。事実の項目だけ掲載し、文章は転載しない。電話番号・SNS・LINE は載せない。2026-10-20 確認"
+  }
  }
 ]
