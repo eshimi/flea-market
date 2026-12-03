@@ -5,7 +5,7 @@ S=json.load(open(R+'series.json')); D=json.load(open(R+'sources.json')); T=json.
 by={s['id']:s for s in S}; srcs={d['url']:d for d in D}; qid={q['id']:q for q in Q}
 import datetime
 TODAY=(datetime.datetime.utcnow()+datetime.timedelta(hours=9)).strftime('%Y-%m-%d')
-CITY={'港区':'13103','茅ヶ崎市':'14207','京都市左京区':'26103','桐生市':'10203','稲敷市':'08224','足立区':'13121','杉並区':'13115','恵那市':'21212','静岡市清水区':'22103','鳴門市':'36202','武蔵村山市':'13303','大阪市阿倍野区':'27109','中央区':'13102','渋谷区':'13113','越谷市':'11222','音更町':'01644'}
+CITY={'飯塚市':'40205','千葉市中央区':'12101','徳島市':'36201','富山市':'16201','港区':'13103','茅ヶ崎市':'14207','京都市左京区':'26103','桐生市':'10203','稲敷市':'08224','足立区':'13121','杉並区':'13115','恵那市':'21212','静岡市清水区':'22103','鳴門市':'36202','武蔵村山市':'13303','大阪市阿倍野区':'27109','中央区':'13102','渋谷区':'13113','越谷市':'11222','音更町':'01644'}
 ADDR_EN={'lohas-park-naruto-uchinoumi':'679 Takashima-kita, Naruto-cho, Naruto-shi, Tokushima','lohas-park-musashimurayama-aeon':'1-1-34 Enoki, Musashimurayama-shi, Tokyo'}
 RAIN_EN='Held in rain (may be cancelled in severe weather; there is no rain date)'
 tmpl=[d for d in D if 'lohas-park' in d['url']][0]

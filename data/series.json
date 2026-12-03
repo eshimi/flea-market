@@ -22320,5 +22320,139 @@
     "checkedAt": "2026-12-02"
    }
   ]
+ },
+ {
+  "id": "honami-fukushi-center-flea",
+  "name": "フリーマーケット（飯塚市穂波福祉総合センター）",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "飯塚市穂波福祉総合センター",
+   "url": "https://honami-f.com/"
+  },
+  "venue": {
+   "name": "飯塚市穂波福祉総合センター",
+   "pref": "40",
+   "city": "飯塚市",
+   "address": "福岡県飯塚市枝国402番地100",
+   "cityCode": "40205"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-06"
+   ],
+   "text": "フリーマーケット開催12月6日（日）9時30分～14時"
+  },
+  "time": {
+   "text": "9:30〜14:00",
+   "start": "09:30",
+   "end": "14:00"
+  },
+  "sources": [
+   {
+    "url": "https://honami-f.com/category/43/",
+    "type": "organizer",
+    "evidence": [
+     "フリーマーケット開催12月6日（日）9時30分～14時",
+     "フリーマーケット申込開始11月25日（水）9時30分～"
+    ],
+    "checkedAt": "2026-12-03"
+   }
+  ]
+ },
+ {
+  "id": "chiba-porttower-flea",
+  "name": "千葉ポートタワーのフリマ（千葉deフリマ）",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "千葉ポートタワー",
+   "url": "https://chiba-porttower.com/fleamarket_tower.php"
+  },
+  "venue": {
+   "name": "千葉ポートパーク 千葉ポートタワー前広場",
+   "pref": "12",
+   "city": "千葉市中央区",
+   "address": "千葉市中央区中央港1丁目",
+   "cityCode": "12101"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-06",
+    "2026-12-20"
+   ],
+   "text": "原則として毎月第1及び第3日曜日（1月・2月・7月・8月はお休み）"
+  },
+  "time": {
+   "text": "10時から15時",
+   "start": "10:00",
+   "end": "15:00"
+  },
+  "rain": "雨天・荒天の場合は中止。開催・中止は当日午前7時30分に千葉ポートタワーホームページ掲載",
+  "fee": "出店：1区画（3m×3m）3,000円。手持ち出店のみ（車出店不可）。各日60区画（先着申込順）",
+  "apply": "公式ページのお申し込みフォーム。募集は毎月1日（午前10時より）翌月分",
+  "sources": [
+   {
+    "url": "https://chiba-porttower.com/fleamarket_tower.php",
+    "type": "organizer",
+    "evidence": [
+     "2026年12月6日（日）",
+     "2026年12月20日（日）",
+     "原則として毎月第1及び第3日曜日",
+     "10時から15時",
+     "千葉ポートパーク【千葉ポートタワー前広場】",
+     "1区画（3m×3m）：3,000円",
+     "雨天・荒天の場合は中止になります"
+    ],
+    "checkedAt": "2026-12-03"
+   }
+  ]
+ },
+ {
+  "id": "tokushima-bikkuri-sunday-market",
+  "name": "Tokushima “Bikkuri” Sunday Market（徳島びっくり日曜市）",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "徳島市（市の市場案内）",
+   "url": "https://www.city.tokushima.tokushima.jp/multilingual/english_portal/tourism_culture/city_markets/citymarkets.html"
+  },
+  "venue": {
+   "name": "徳島繊維卸団地（Tokushima Textile Wholesale Complex）",
+   "pref": "36",
+   "city": "徳島市",
+   "cityCode": "36201"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-06",
+    "2026-12-13",
+    "2026-12-20",
+    "2026-12-27"
+   ],
+   "text": "Every Sunday, early morning~14:00"
+  },
+  "time": {
+   "text": "early morning~14:00"
+  },
+  "rain": "Rain or shine（雨天でも開催）",
+  "sources": [
+   {
+    "url": "https://www.city.tokushima.tokushima.jp/multilingual/english_portal/tourism_culture/city_markets/citymarkets.html",
+    "type": "municipality",
+    "evidence": [
+     "Date and time : Every Sunday, early morning~14:00.",
+     "Tokushima “Bikkuri” Sunday Market",
+     "Rain or shine"
+    ],
+    "checkedAt": "2026-12-03"
+   }
+  ]
  }
 ]

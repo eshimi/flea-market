@@ -3305,6 +3305,26 @@
       "venue": "Yotsutsuji no Saika parking lot",
       "rule": "First Saturday of each month (Jan 11 on Coming-of-Age Day), from 10:00",
       "time": "From 10:00"
+    },
+    "honami-fukushi-center-flea": {
+      "name": "Flea Market (Honami Welfare Center, Iizuka)",
+      "venue": "Iizuka City Honami Welfare Center",
+      "rule": "Held on Sunday, December 6, 9:30-14:00",
+      "time": "9:30–14:00",
+      "address": "402-100 Edakuni, Iizuka-shi, Fukuoka"
+    },
+    "chiba-porttower-flea": {
+      "name": "Chiba Port Tower Flea Market",
+      "venue": "Chiba Port Park, Chiba Port Tower Plaza",
+      "rule": "Basically the 1st and 3rd Sundays of each month (closed Jan, Feb, Jul, Aug)",
+      "time": "10:00–15:00",
+      "address": "1-chome Chuo-minato, Chuo-ku, Chiba-shi"
+    },
+    "tokushima-bikkuri-sunday-market": {
+      "name": "Tokushima Bikkuri Sunday Market",
+      "venue": "Tokushima Textile Wholesale Complex",
+      "rule": "Every Sunday, early morning to 14:00",
+      "time": "early morning to 14:00"
     }
   },
   "organizers": {
@@ -3545,7 +3565,10 @@
     "赤坂Bizタワー SHOPS&DINING（三井ショッピングパーク）": "Akasaka Biz Tower SHOPS & DINING (Mitsui Shopping Park)",
     "京都ハンドメイドマルシェ実行委員会": "Kyoto Handmade Marche Executive Committee",
     "ものづくりCrossroad": "Monozukuri Crossroad",
-    "買場紗綾市実行委員会": "Kaiba Sayaichi Executive Committee"
+    "買場紗綾市実行委員会": "Kaiba Sayaichi Executive Committee",
+    "飯塚市穂波福祉総合センター": "Iizuka City Honami Welfare Center",
+    "千葉ポートタワー": "Chiba Port Tower",
+    "徳島市（市の市場案内）": "Tokushima City (city market guide)"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -3793,7 +3816,9 @@
     "稲敷市": "Inashiki City",
     "恵那市": "Ena City",
     "静岡市清水区": "Shimizu Ward, Shizuoka City",
-    "茅ヶ崎市": "Chigasaki City"
+    "茅ヶ崎市": "Chigasaki City",
+    "飯塚市": "Iizuka City",
+    "千葉市中央区": "Chuo Ward, Chiba City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",
