@@ -1,0 +1,67 @@
+{
+ "slug": "new-2026-12-03",
+ "date": "2026-12-03",
+ "cat": "new",
+ "tags": {
+  "en": [
+   "Tokyo",
+   "flea market"
+  ],
+  "ja": [
+   "東京",
+   "フリマ"
+  ]
+ },
+ "en": {
+  "title": "New on Flea Market JP (Dec 3): 3 new listings",
+  "summary": "Markets added to the site. Each page shows the official rule and its source.",
+  "points": [
+   "3 new listings",
+   "Dates, times and venues are shown on each page as stated officially"
+  ],
+  "blocks": [
+   {
+    "h2": "Newly listed markets"
+   },
+   {
+    "ul": [
+     "[Flea Market (Honami Welfare Center, Iizuka)](/e/honami-fukushi-center-flea/): Iizuka City, Iizuka City Honami Welfare Center (Held on Sunday, December 6, 9:30-14:00)",
+     "[Chiba Port Tower Flea Market](/e/chiba-porttower-flea/): Chuo Ward, Chiba City, Chiba Port Park, Chiba Port Tower Plaza (Basically the 1st and 3rd Sundays of each month (closed Jan, Feb, Jul, Aug))",
+     "[Tokushima Bikkuri Sunday Market](/e/tokushima-bikkuri-sunday-market/): Tokushima City, Tokushima Textile Wholesale Complex (Every Sunday, early morning to 14:00)"
+    ]
+   },
+   {
+    "h2": "Before you go"
+   },
+   {
+    "p": "Each listing links to its page with the official source. Rules for rain and cancellations differ from market to market: see [Rain and cancellations](/blog/rain-and-cancellations/) and the [guide](/guide/). “Scheduled” dates are calculated from an official recurring rule and have not been confirmed individually."
+   }
+  ]
+ },
+ "ja": {
+  "title": "新しく載せた開催（12月3日）：3件",
+  "summary": "新しく掲載したマーケットです。公式ページのきまりと出典は、各ページにあります。",
+  "points": [
+   "新しい掲載は3件",
+   "開催日・時間・会場は、各ページに公式の記載のまま載せています"
+  ],
+  "blocks": [
+   {
+    "h2": "新しく載せたマーケット"
+   },
+   {
+    "ul": [
+     "[フリーマーケット（飯塚市穂波福祉総合センター）](/e/honami-fukushi-center-flea/)：飯塚市・飯塚市穂波福祉総合センター（フリーマーケット開催12月6日（日）9時30分～14時）",
+     "[千葉ポートタワーのフリマ（千葉deフリマ）](/e/chiba-porttower-flea/)：千葉市中央区・千葉ポートパーク 千葉ポートタワー前広場（原則として毎月第1及び第3日曜日（1月・2月・7月・8月はお休み））",
+     "[Tokushima “Bikkuri” Sunday Market（徳島びっくり日曜市）](/e/tokushima-bikkuri-sunday-market/)：徳島市・徳島繊維卸団地（Every Sunday, early morning~14:00）"
+    ]
+   },
+   {
+    "h2": "お出かけの前に"
+   },
+   {
+    "p": "各開催のページに、公式の出典があります。雨天・中止の扱いはマーケットごとに違います。[雨天・中止：公式ページの書き方](/blog/rain-and-cancellations/)と[使い方](/guide/)をご覧ください。「予定」の日は、公式のきまりから計算した日で、その回の個別の確認はありません。"
+   }
+  ]
+ }
+}
