@@ -1,6 +1,175 @@
 {
- "lastDate": "2026-12-04",
+ "lastDate": "2026-12-05",
  "items": [
+  {
+   "series": "akasaka-biz-handmade-marche",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-05",
+   "source": "https://mitsui-shopping-park.com/urban/akasakabiztower-sd/event/3264466.html"
+  },
+  {
+   "series": "bia-sunshine",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-04",
+   "source": "https://b-i-a.jp/reserve/sunshine/"
+  },
+  {
+   "series": "ecopa-coco-flea",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-06",
+   "source": "https://www.ecopa.jp/event2/fleamarket"
+  },
+  {
+   "series": "ena-machinaka-ichi",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-05",
+   "source": "https://www.city.ena.lg.jp/soshikiichiran/shokokankobu/shokoka/annaiboshu/11438.html"
+  },
+  {
+   "series": "ferme-de-noel-ibaraido",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-06",
+   "source": "https://www.ibaraido.co.jp/wp/27954"
+  },
+  {
+   "series": "fmj-suzuka-sakura-no-mori",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-06",
+   "note": "にぎわい祭り",
+   "source": "https://www.fmfm-king.com/suzuka12-5-6/"
+  },
+  {
+   "series": "fmj-yamato-saidaiji-ekimae",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-06",
+   "source": "https://www.fmfm-king.com/saidaiji10-25/"
+  },
+  {
+   "series": "fmpn-kameari-lilio-park",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-05",
+   "source": "https://recycle-man.or.jp/"
+  },
+  {
+   "series": "frma-komatsugawa-park-flea",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-05",
+   "source": "http://www.frma.jp/"
+  },
+  {
+   "series": "fujikawa-rakuza-fuji-style-flea",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-05",
+   "source": "https://fujikawarakuza.co.jp/event"
+  },
+  {
+   "series": "higashiginza-xmas-gift-market-2026",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-05",
+   "source": "https://www.higashiginza-area.com/event/%e3%80%8e%e6%9d%b1%e9%8a%80%e5%ba%a7xmas-gift-market%e3%80%8f%e9%96%8b%e5%82%ac%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/"
+  },
+  {
+   "series": "kiryu-kaiba-sayaichi",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-05",
+   "source": "https://www.city.kiryu.lg.jp/kankou/event/1010673/1001905.html"
+  },
+  {
+   "series": "kiryu-tenmangu-kottou",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-05",
+   "source": "https://www.city.kiryu.lg.jp/kankou/event/1010673/1001903.html"
+  },
+  {
+   "series": "kyoto-handmade-marche",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-06",
+   "source": "https://kyoto.handmade-marche.jp/"
+  },
+  {
+   "series": "lohas-park-naruto-uchinoumi",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-06",
+   "source": "https://lohas-park.jp/event/kiji5947/"
+  },
+  {
+   "series": "lohas-park-sakai-oizumi",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-06",
+   "source": "https://lohas-park.jp/event/kiji5467/"
+  },
+  {
+   "series": "mojiko-car-boot",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-06",
+   "source": "https://www.city.kitakyushu.lg.jp/contents/924_12034.html"
+  },
+  {
+   "series": "mori-no-tedukuriichi-shimogamo",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-06",
+   "source": "http://monocro.info/moritedu/index.html"
+  },
+  {
+   "series": "osaka-garagesale-higashisumiyoshi",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-06",
+   "source": "https://www.city.osaka.lg.jp/kankyo/page/0000278038.html"
+  },
+  {
+   "series": "shonan-chigasaki-craft-fair-ichinoichi",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-06",
+   "source": "https://ichino-ichi.com/"
+  },
+  {
+   "series": "tamageta-flea-trialpark-kambara",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-05",
+   "source": "https://trialpark-kambara.jp/events/event/4553/"
+  },
+  {
+   "series": "the-gift-box-kyoto-2026",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-06",
+   "source": "https://www.kcua.ac.jp/the-gift-box-2026"
+  },
+  {
+   "series": "trx-oi-keibajo-tokyo-city-flea",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-06",
+   "source": "https://trx.jp/schejule"
+  },
+  {
+   "series": "yumeroad-chiyoda-flea",
+   "date": "2026-12-05",
+   "status": "confirmed",
+   "checkedAt": "2026-12-05",
+   "source": "https://www.yume-road.com/%E3%83%95%E3%83%AA%E3%83%BC%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88/"
+  },
   {
    "series": "akasaka-biz-handmade-marche",
    "date": "2026-12-04",
