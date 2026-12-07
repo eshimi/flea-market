@@ -89,7 +89,7 @@
   "hash": "467025b9a547119f"
  },
  "recycler-jp-schedule": {
-  "fetchedAt": "2026-12-07",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 4006,
@@ -115,7 +115,7 @@
   "changedAt": "2026-12-04"
  },
  "nihon-freemarket-kyokai-schedule": {
-  "fetchedAt": "2026-12-07",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 3673,
@@ -149,7 +149,7 @@
   "changedAt": "2026-10-31"
  },
  "antique-market-58fc6b": {
-  "fetchedAt": "2026-12-05",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 3173,
@@ -157,7 +157,7 @@
   "changedAt": "2026-11-28"
  },
  "antique-market-a5e2ab": {
-  "fetchedAt": "2026-12-05",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 11341,
@@ -215,7 +215,7 @@
   "hash": "dd364c55a9a16b1d"
  },
  "city-0cd911": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"639e-6608e445ce934\"",
@@ -225,7 +225,7 @@
   "changedAt": "2026-11-24"
  },
  "city-3c2617": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"6552-65da5f72b6b42\"",
@@ -264,17 +264,17 @@
   "changedAt": "2026-12-07"
  },
  "city-47908e": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "etag": "\"6d7b-6617bc3afaee6\"",
   "lastModified": "Mon, 30 Nov 2026 10:20:52 GMT",
-  "len": 6343,
+  "len": 5466,
   "hash": "5185507fed31b438",
   "changedAt": "2026-12-01"
  },
  "city-7ad233": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"6addc194-12894\"",
@@ -283,8 +283,8 @@
   "hash": "b584e89ff701b8d7"
  },
  "town-d396dc": {
-  "fetchedAt": "2026-12-01",
-  "httpStatus": 200,
+  "fetchedAt": "2026-12-08",
+  "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"37f9f6-d539-66175efc98c3c\"",
   "lastModified": "Mon, 30 Nov 2026 03:23:42 GMT",
@@ -292,8 +292,8 @@
   "hash": "c87a58246d8894ab"
  },
  "town-8f27c9": {
-  "fetchedAt": "2026-12-01",
-  "httpStatus": 200,
+  "fetchedAt": "2026-12-08",
+  "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"37f2f3-16c67-66175efc820f0\"",
   "lastModified": "Mon, 30 Nov 2026 03:23:42 GMT",
@@ -302,17 +302,17 @@
   "changedAt": "2026-12-01"
  },
  "city-3cbcce": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 404,
-  "failCount": 4,
+  "failCount": 5,
   "etag": "W/\"4239-65cb49841f892\"",
   "lastModified": "Wed, 30 Sep 2026 15:02:58 GMT",
   "len": 2560,
   "hash": "4a5d318b6a8d47da"
  },
  "city-1c208f": {
-  "fetchedAt": "2026-12-01",
-  "httpStatus": 200,
+  "fetchedAt": "2026-12-08",
+  "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"4134-66106f9a3868c\"",
   "lastModified": "Tue, 24 Nov 2026 15:00:46 GMT",
@@ -321,17 +321,17 @@
   "changedAt": "2026-12-01"
  },
  "city-a3e2fa": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Mon, 30 Nov 2026 01:01:21 GMT",
-  "len": 9530,
-  "hash": "e76e405edf259df5",
-  "changedAt": "2026-12-01"
+  "lastModified": "Mon, 07 Dec 2026 01:01:36 GMT",
+  "len": 9531,
+  "hash": "b7549269fce25387",
+  "changedAt": "2026-12-08"
  },
  "city-6c0322": {
-  "fetchedAt": "2026-12-01",
-  "httpStatus": 200,
+  "fetchedAt": "2026-12-08",
+  "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"4974-66173ee4db3f6\"",
   "lastModified": "Mon, 30 Nov 2026 01:00:07 GMT",
@@ -340,7 +340,7 @@
   "changedAt": "2026-12-01"
  },
  "city-ddbbcd": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"3c2f-65a609af607ef\"",
@@ -349,16 +349,16 @@
   "hash": "6c32b048f63fb1e9"
  },
  "city-ec5f68": {
-  "fetchedAt": "2026-12-01",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-08",
+  "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Fri, 20 Nov 2026 00:35:00 GMT",
-  "len": 2037,
-  "hash": "7fa88afbe016325b",
-  "changedAt": "2026-11-24"
+  "lastModified": "Tue, 01 Dec 2026 05:35:00 GMT",
+  "len": 2030,
+  "hash": "c5e35233257bed4b",
+  "changedAt": "2026-12-08"
  },
  "city-86b579": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"4bff-65eb733ee09c5\"",
@@ -368,7 +368,7 @@
   "changedAt": "2026-10-27"
  },
  "city-c09c44": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 4106,
@@ -376,17 +376,17 @@
   "changedAt": "2026-11-24"
  },
  "city-068c5e": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"8571-6617fc3836fd8\"",
-  "lastModified": "Mon, 30 Nov 2026 15:07:09 GMT",
+  "etag": "W/\"8571-6620c946add0e\"",
+  "lastModified": "Mon, 07 Dec 2026 15:07:09 GMT",
   "len": 4990,
   "hash": "903bbaeed748d793",
   "changedAt": "2026-11-24"
  },
  "city-ab4a07": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"6d60-660843d0e45d5\"",
@@ -396,7 +396,7 @@
   "changedAt": "2026-11-24"
  },
  "city-4a0464": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"564d-65fedc18d00c5\"",
@@ -406,9 +406,9 @@
   "changedAt": "2026-11-17"
  },
  "city-00f60d": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 404,
-  "failCount": 5,
+  "failCount": 6,
   "etag": "W/\"66b0-65e975d37a3dc\"",
   "lastModified": "Sat, 24 Oct 2026 15:00:57 GMT",
   "len": 4766,
@@ -416,7 +416,7 @@
   "changedAt": "2026-10-27"
  },
  "city-270b3c": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"5672-65dee3f37992d\"",
@@ -425,7 +425,7 @@
   "hash": "c1f96eed9b35913a"
  },
  "city-990b09": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"5ba2-65d3a3eecdf7a\"",
@@ -434,9 +434,9 @@
   "hash": "2eb4ee1f612450f3"
  },
  "city-30e337": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 404,
-  "failCount": 5,
+  "failCount": 6,
   "etag": "W/\"55bc-65d192565959d\"",
   "lastModified": "Mon, 05 Oct 2026 15:00:43 GMT",
   "len": 3464,
@@ -574,14 +574,14 @@
   "changedAt": "2026-11-07"
  },
  "tama-seisokojo-57128b": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 11335,
   "hash": "6698b43f86b12bf9"
  },
  "tama-seisokojo-e1c0e5": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 5835,
@@ -613,43 +613,43 @@
   "changedAt": "2026-10-23"
  },
  "city-67004d": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Mon, 30 Nov 2026 15:00:32 GMT",
-  "len": 5476,
-  "hash": "a6130f0d6ef77066",
-  "changedAt": "2026-12-01"
+  "lastModified": "Mon, 07 Dec 2026 03:00:29 GMT",
+  "len": 5437,
+  "hash": "0ebbfc4fc84cd9c6",
+  "changedAt": "2026-12-08"
  },
  "city-904ad0": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 404,
-  "failCount": 6,
+  "failCount": 7,
   "etag": "W/\"41f2-65dce3b27bd4b\"",
   "lastModified": "Wed, 14 Oct 2026 15:03:17 GMT",
   "len": 2548,
   "hash": "48fcb4d8f2d21f67"
  },
  "city-f554b8": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 404,
-  "failCount": 3,
+  "failCount": 4,
   "etag": "W/\"3c2f-65a609ae352e5\"",
   "lastModified": "Tue, 01 Sep 2026 00:00:22 GMT",
   "len": 2276,
   "hash": "41c673e1b9881c62"
  },
  "city-5a7655": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 404,
-  "failCount": 5,
+  "failCount": 6,
   "etag": "W/\"c0be-65ec65e832492\"",
   "lastModified": "Mon, 26 Oct 2026 23:05:42 GMT",
   "len": 5684,
   "hash": "04827169e2320350"
  },
  "city-e6868f": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"4af2-65f066994b33f\"",
@@ -659,16 +659,16 @@
   "changedAt": "2026-11-03"
  },
  "city-d59b68": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Mon, 30 Nov 2026 15:02:11 GMT",
-  "len": 5483,
-  "hash": "e880094f8a04bba1",
-  "changedAt": "2026-12-01"
+  "lastModified": "Mon, 07 Dec 2026 15:01:57 GMT",
+  "len": 5469,
+  "hash": "f111a2cf4ec81f0d",
+  "changedAt": "2026-12-08"
  },
  "city-f0c8cf": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Tue, 29 Sep 2026 08:09:44 GMT",
@@ -676,11 +676,11 @@
   "hash": "5837568610de5848"
  },
  "city-a18059": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"9238-6618589b8cdba\"",
-  "lastModified": "Mon, 30 Nov 2026 22:00:29 GMT",
+  "etag": "W/\"9238-662125ab4cd85\"",
+  "lastModified": "Mon, 07 Dec 2026 22:00:30 GMT",
   "len": 4445,
   "hash": "1df3f27c1ffa312b",
   "changedAt": "2026-12-01"
@@ -695,11 +695,11 @@
   "changedAt": "2026-12-04"
  },
  "city-057a60": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"481d-6617fdb1b3c40\"",
-  "lastModified": "Mon, 30 Nov 2026 15:13:45 GMT",
+  "etag": "W/\"481d-6620cabc1d340\"",
+  "lastModified": "Mon, 07 Dec 2026 15:13:41 GMT",
   "len": 2137,
   "hash": "36241ea05d49deae",
   "changedAt": "2026-10-27"
@@ -1258,9 +1258,9 @@
   "hash": "60fffdfe752c1e6b"
  },
  "sunshinecity-51057c": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 404,
-  "failCount": 4,
+  "failCount": 5,
   "len": 26934,
   "hash": "f10663e24d7c87ce",
   "changedAt": "2026-11-03"
@@ -1324,12 +1324,12 @@
   "changedAt": "2026-10-29"
  },
  "sunshinecity-b5086b": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 25137,
-  "hash": "8c843e7713ad37ec",
-  "changedAt": "2026-12-01"
+  "len": 25194,
+  "hash": "a1fb77a998c27dc9",
+  "changedAt": "2026-12-08"
  },
  "tokyo-park-316038": {
   "fetchedAt": "2026-12-07",
@@ -1352,7 +1352,7 @@
   "changedAt": "2026-12-07"
  },
  "t-i-forum-e350a3": {
-  "fetchedAt": "2026-12-05",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 28131,
@@ -1360,15 +1360,15 @@
   "changedAt": "2026-11-05"
  },
  "showakinen-koen-3bf349": {
-  "fetchedAt": "2026-12-05",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 18033,
-  "hash": "d5d3d98f4a4e106e",
-  "changedAt": "2026-12-05"
+  "len": 16649,
+  "hash": "335385e3d4ce8389",
+  "changedAt": "2026-12-08"
  },
  "showakinen-koen-b793c0": {
-  "fetchedAt": "2026-12-05",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 6702,
@@ -1392,7 +1392,7 @@
   "hash": "e5e0df8b953b0edb"
  },
  "city-0cd618": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"8786-6605f53ad7a21\"",
@@ -1412,48 +1412,48 @@
   "changedAt": "2026-12-07"
  },
  "ajinomotostadium-e8889b": {
-  "fetchedAt": "2026-12-05",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 12056,
   "hash": "48be94006fe74c68"
  },
  "ajinomotostadium-b6c6bc": {
-  "fetchedAt": "2026-12-05",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 2951,
   "hash": "aa25c9f6b62d0584"
  },
  "city-00b220": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"5e07-6617fc6202440\"",
-  "lastModified": "Mon, 30 Nov 2026 15:07:53 GMT",
+  "etag": "W/\"5e07-6620c972248c0\"",
+  "lastModified": "Mon, 07 Dec 2026 15:07:55 GMT",
   "len": 2027,
   "hash": "4322d45f8c62705d"
  },
  "city-795bb0": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"b9d4-66184cd1a771b\"",
-  "lastModified": "Mon, 30 Nov 2026 21:07:44 GMT",
+  "etag": "W/\"b9d4-662119e1dc84d\"",
+  "lastModified": "Mon, 07 Dec 2026 21:07:46 GMT",
   "len": 5273,
   "hash": "b0d368743ec56e7e"
  },
  "city-1630e9": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Mon, 30 Nov 2026 15:04:12 GMT",
-  "len": 16088,
-  "hash": "328c158906832167",
-  "changedAt": "2026-12-01"
+  "lastModified": "Mon, 07 Dec 2026 15:04:03 GMT",
+  "len": 16138,
+  "hash": "50a83928f1835e9a",
+  "changedAt": "2026-12-08"
  },
  "city-dcef54": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"43ec-651957f9bb123\"",
@@ -1462,17 +1462,17 @@
   "hash": "700cc4a4e4dd9d5c"
  },
  "city-063bf8": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"65d3-6617fafbb06b5\"",
-  "lastModified": "Mon, 30 Nov 2026 15:01:37 GMT",
-  "len": 3780,
-  "hash": "8213036359a036e2",
-  "changedAt": "2026-12-01"
+  "etag": "W/\"65c5-6620c8086689d\"",
+  "lastModified": "Mon, 07 Dec 2026 15:01:35 GMT",
+  "len": 3778,
+  "hash": "2fb098922c4d904a",
+  "changedAt": "2026-12-08"
  },
  "city-9a223d": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"679f-63b4859e1f4e9\"",
@@ -1481,11 +1481,11 @@
   "hash": "7a0d97f4eae656d9"
  },
  "city-0a3614": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"c297-66184c9ff0938\"",
-  "lastModified": "Mon, 30 Nov 2026 21:06:52 GMT",
+  "etag": "W/\"c297-662119b03352b\"",
+  "lastModified": "Mon, 07 Dec 2026 21:06:54 GMT",
   "len": 5594,
   "hash": "956c95c78423439c"
  },
@@ -1508,7 +1508,7 @@
   "changedAt": "2026-12-04"
  },
  "city-6ca764": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"6af18459-13fa7\"",
@@ -1526,7 +1526,7 @@
   "changedAt": "2026-11-28"
  },
  "city-edbe8e": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"4438-651958d848b01\"",
@@ -1554,7 +1554,7 @@
   "hash": "e222f4105fb8e765"
  },
  "city-cd10ad": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"52bd-642c20909a494\"",
@@ -1788,9 +1788,9 @@
   "changedAt": "2026-10-26"
  },
  "rbf-47d7d3": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 404,
-  "failCount": 6,
+  "failCount": 7,
   "etag": "\"3bdd-65d4b39ce0f80\"",
   "lastModified": "Thu, 08 Oct 2026 02:45:34 GMT",
   "len": 5203,
@@ -1815,18 +1815,18 @@
   "hash": "c38708765bfa3cf2"
  },
  "city-42c339": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Mon, 30 Nov 2026 15:18:49 GMT",
-  "len": 5989,
-  "hash": "e2d6d130dfab2268",
-  "changedAt": "2026-12-01"
+  "lastModified": "Mon, 07 Dec 2026 15:16:36 GMT",
+  "len": 6037,
+  "hash": "e3fda8cebefbd36e",
+  "changedAt": "2026-12-08"
  },
  "city-68ee17": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 404,
-  "failCount": 5,
+  "failCount": 6,
   "etag": "\"710d-65ec651a48517\"",
   "lastModified": "Mon, 26 Oct 2026 23:02:06 GMT",
   "len": 5404,
@@ -1834,17 +1834,17 @@
   "changedAt": "2026-10-27"
  },
  "city-81f0bf": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Mon, 30 Nov 2026 15:21:35 GMT",
+  "lastModified": "Mon, 07 Dec 2026 15:21:19 GMT",
   "len": 11446,
   "hash": "f3d28e4710756095",
   "changedAt": "2026-11-17"
  },
  "city-b488ba": {
-  "fetchedAt": "2026-12-01",
-  "httpStatus": 200,
+  "fetchedAt": "2026-12-08",
+  "httpStatus": 304,
   "failCount": 0,
   "etag": "\"6b0642a8-5c69\"",
   "lastModified": "Wed, 25 Nov 2026 02:06:32 GMT",
@@ -1853,7 +1853,7 @@
   "changedAt": "2026-12-01"
  },
  "city-fa31b1": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"6b002e9e-c46b\"",
@@ -1894,18 +1894,18 @@
   "changedAt": "2026-12-01"
  },
  "city-8e2612": {
-  "fetchedAt": "2026-12-01",
-  "httpStatus": 200,
-  "failCount": 0,
+  "fetchedAt": "2026-12-08",
+  "httpStatus": 404,
+  "failCount": 1,
   "lastModified": "Mon, 30 Nov 2026 15:03:50 GMT",
   "len": 15406,
   "hash": "e01a8ef537652a27",
   "changedAt": "2026-11-03"
  },
  "city-721d84": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 404,
-  "failCount": 6,
+  "failCount": 7,
   "etag": "\"6e90-65e3d009a69bf\"",
   "lastModified": "Tue, 20 Oct 2026 03:12:36 GMT",
   "len": 3488,
@@ -1952,9 +1952,9 @@
   "changedAt": "2026-12-07"
  },
  "city-0443eb": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 404,
-  "failCount": 4,
+  "failCount": 5,
   "etag": "\"6ae8a598-12161\"",
   "lastModified": "Mon, 02 Nov 2026 15:00:40 GMT",
   "len": 18409,
@@ -1970,8 +1970,8 @@
   "changedAt": "2026-12-07"
  },
  "pref-67fc34": {
-  "fetchedAt": "2026-12-01",
-  "httpStatus": 200,
+  "fetchedAt": "2026-12-08",
+  "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Thu, 26 Nov 2026 06:45:03 GMT",
   "len": 3744,
@@ -1979,11 +1979,11 @@
   "changedAt": "2026-12-01"
  },
  "city-fa5b3c": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"875d-6618048844e3d\"",
-  "lastModified": "Mon, 30 Nov 2026 15:44:20 GMT",
+  "etag": "\"875d-66212f4a1446d\"",
+  "lastModified": "Mon, 07 Dec 2026 22:43:33 GMT",
   "len": 3612,
   "hash": "14a5b1894ffcea03",
   "changedAt": "2026-12-01"
@@ -2126,12 +2126,12 @@
   "changedAt": "2026-11-28"
  },
  "aichinow-ab6826": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 31122,
-  "hash": "dc939d4363f8e414",
-  "changedAt": "2026-12-01"
+  "len": 31157,
+  "hash": "0ada12bf14b7ba2e",
+  "changedAt": "2026-12-08"
  },
  "nagoya-info-de5af8": {
   "fetchedAt": "2026-12-07",
@@ -2149,33 +2149,34 @@
   "hash": "ca615d2381ce4aa7"
  },
  "city-4f7c4f": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"a20c-6618594bf10e3\"",
-  "lastModified": "Mon, 30 Nov 2026 22:03:34 GMT",
-  "len": 5772,
-  "hash": "03a7f68f9e158451",
-  "changedAt": "2026-11-10"
+  "etag": "\"a002-662126606d27f\"",
+  "lastModified": "Mon, 07 Dec 2026 22:03:40 GMT",
+  "len": 5798,
+  "hash": "28fcf4d7c58578f0",
+  "changedAt": "2026-12-08"
  },
  "city-760c3a": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 8199,
-  "hash": "d8645c28ee67340d",
-  "changedAt": "2026-12-01"
+  "len": 8716,
+  "hash": "cef455648b610d54",
+  "changedAt": "2026-12-08"
  },
  "city-8f76ba": {
-  "fetchedAt": "2026-12-01",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-08",
+  "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Sat, 24 Oct 2026 03:02:28 GMT",
-  "len": 3269,
-  "hash": "6b865a5df6b9b5f3"
+  "lastModified": "Wed, 02 Dec 2026 06:16:02 GMT",
+  "len": 3278,
+  "hash": "2ac21bfbd4f76509",
+  "changedAt": "2026-12-08"
  },
  "city-62ccf1": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "etag": "\"c60a-6606dd803c3c7-gzip\"",
@@ -2193,14 +2194,14 @@
   "changedAt": "2026-12-07"
  },
  "cgi-d93ee9": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 1655,
   "hash": "8f91639c97e19b3b"
  },
  "city-fb032b": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"d101-65f0baa8ee477-gzip\"",
@@ -2210,15 +2211,15 @@
   "changedAt": "2026-11-03"
  },
  "city-d9a6fd": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Mon, 30 Nov 2026 15:34:56 GMT",
+  "lastModified": "Mon, 07 Dec 2026 15:42:45 GMT",
   "len": 7701,
   "hash": "117a7452da172bb5"
  },
  "midori-48b0c4": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 8190,
@@ -2250,21 +2251,21 @@
   "changedAt": "2026-11-25"
  },
  "city-e2de0d": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"545e-66180f9ac1003\"",
-  "lastModified": "Mon, 30 Nov 2026 16:33:52 GMT",
-  "len": 2148,
+  "etag": "\"545e-6620dcab783ee\"",
+  "lastModified": "Mon, 07 Dec 2026 16:33:55 GMT",
+  "len": 2149,
   "hash": "ac9f6e4182a27e00",
   "changedAt": "2026-11-24"
  },
  "city-cb43ec": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"d175-6617fc0d5f0fe\"",
-  "lastModified": "Mon, 30 Nov 2026 15:06:24 GMT",
+  "etag": "\"d175-6620c91fa903d\"",
+  "lastModified": "Mon, 07 Dec 2026 15:06:28 GMT",
   "len": 5987,
   "hash": "8985273c22a2d704",
   "changedAt": "2026-11-10"
@@ -2296,14 +2297,14 @@
   "changedAt": "2026-11-28"
  },
  "town-2c25d3": {
-  "fetchedAt": "2026-12-01",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-08",
+  "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"6af541db-12087\"",
-  "lastModified": "Thu, 12 Nov 2026 04:34:35 GMT",
-  "len": 8647,
-  "hash": "315f7970a855e556",
-  "changedAt": "2026-11-17"
+  "etag": "\"6b0e5eb6-11fea\"",
+  "lastModified": "Tue, 01 Dec 2026 05:44:22 GMT",
+  "len": 8618,
+  "hash": "832c9e4350c639c3",
+  "changedAt": "2026-12-08"
  },
  "minatonichiyouasaichikai-86109c": {
   "fetchedAt": "2026-12-07",
@@ -2321,17 +2322,17 @@
   "hash": "db29d2e389471770"
  },
  "city-1cea9c": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"6b0d3098-e299\"",
-  "lastModified": "Mon, 30 Nov 2026 08:15:20 GMT",
+  "etag": "\"6b10ccdb-e299\"",
+  "lastModified": "Thu, 03 Dec 2026 01:58:51 GMT",
   "len": 11259,
   "hash": "3e4cc2377a0de61d",
   "changedAt": "2026-11-03"
  },
  "city-9f64c6": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"5a15-65f246d8d0e0b\"",
@@ -2341,38 +2342,38 @@
   "changedAt": "2026-11-03"
  },
  "city-912d4f": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"7136-6617fc0ffe2c0\"",
-  "lastModified": "Mon, 30 Nov 2026 15:06:27 GMT",
+  "etag": "\"7136-6620c92114980\"",
+  "lastModified": "Mon, 07 Dec 2026 15:06:30 GMT",
   "len": 4161,
   "hash": "751bbf40a3320efb",
   "changedAt": "2026-11-17"
  },
  "city-9a663e": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Mon, 30 Nov 2026 22:02:29 GMT",
+  "lastModified": "Mon, 07 Dec 2026 22:02:27 GMT",
   "len": 3417,
   "hash": "f4a87ca22450815d"
  },
  "city-72be40": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Mon, 30 Nov 2026 22:02:47 GMT",
+  "lastModified": "Mon, 07 Dec 2026 22:02:45 GMT",
   "len": 3230,
   "hash": "dedb6a81f35e1826",
   "changedAt": "2026-10-27"
  },
  "city-7c8fef": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"96a4-66181657e8c75\"",
-  "lastModified": "Mon, 30 Nov 2026 17:04:01 GMT",
+  "etag": "\"96a4-6620e35a909ed\"",
+  "lastModified": "Mon, 07 Dec 2026 17:03:49 GMT",
   "len": 5766,
   "hash": "110f3ba192b967c5"
  },
@@ -2405,28 +2406,28 @@
   "hash": "23b15cfd39b930bd"
  },
  "city-4df75c": {
-  "fetchedAt": "2026-12-01",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-08",
+  "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"6b00ec4b-e845\"",
-  "lastModified": "Sat, 21 Nov 2026 00:56:43 GMT",
+  "etag": "\"6b121058-e845\"",
+  "lastModified": "Fri, 04 Dec 2026 00:59:04 GMT",
   "len": 13680,
   "hash": "bb3e4c6bbd8a8d9e"
  },
  "city-8a06e4": {
-  "fetchedAt": "2026-12-01",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-08",
+  "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"6b00ea80-d0e9\"",
-  "lastModified": "Sat, 21 Nov 2026 00:49:04 GMT",
+  "etag": "\"6b120e92-d0e9\"",
+  "lastModified": "Fri, 04 Dec 2026 00:51:30 GMT",
   "len": 11675,
   "hash": "c6fd9b6b1242135a"
  },
  "city-c40d46": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Mon, 30 Nov 2026 15:01:19 GMT",
+  "lastModified": "Mon, 07 Dec 2026 15:01:01 GMT",
   "len": 3923,
   "hash": "3b7cf2eddbbd7f5d"
  },
@@ -2439,15 +2440,15 @@
   "changedAt": "2026-12-04"
  },
  "lohasfesta-tokyo-1": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 14023,
-  "hash": "14bf11735d67819f",
-  "changedAt": "2026-12-01"
+  "len": 15699,
+  "hash": "7eb29c5535b28332",
+  "changedAt": "2026-12-08"
  },
  "miyakosai-1": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 2370,
@@ -2455,7 +2456,7 @@
   "changedAt": "2026-11-03"
  },
  "umitakasai-1": {
-  "fetchedAt": "2026-12-01",
+  "fetchedAt": "2026-12-08",
   "httpStatus": 200,
   "failCount": 0,
   "len": 4396,
