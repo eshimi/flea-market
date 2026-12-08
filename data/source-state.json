@@ -708,7 +708,7 @@
   "fetchedAt": "2026-12-09",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"sfr:computation:v2:621df0aaa3ff7f17436a42f55aa5f8457750d3ba2b98d6b682b68a4dd7c0bd28:77559def9ac682c0db0ddef080ff6dda\"",
+  "etag": "\"sfr:computation:v2:621df0aaa3ff7f17436a42f55aa5f8457750d3ba2b98d6b682b68a4dd7c0bd28:639f978c54ca17c95e45e69305a74ec9\"",
   "mismatch": {},
   "evidenceOk": {
    "nihonbashi-bettara-ichi": true
@@ -2299,7 +2299,7 @@
   "fetchedAt": "2026-12-09",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"2bd210c4a8cf193ebd6be4cafe5373ac\"",
+  "etag": "W/\"9d5f8cb666dfaaac3d48cec6a00543f2\"",
   "lastModified": "Sun, 25 Oct 2026 13:10:49 GMT",
   "mismatch": {
    "rbf-koshigaya-shirakobato-park": [
@@ -3054,7 +3054,7 @@
   "fetchedAt": "2026-12-09",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Tue, 08 Dec 2026 21:18:24 GMT",
+  "lastModified": "Tue, 08 Dec 2026 22:00:39 GMT",
   "mismatch": {},
   "evidenceOk": {
    "nagano-zenkoji-binzuru-ichi": true
@@ -4198,7 +4198,7 @@
   "fetchedAt": "2026-12-09",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Tue, 08 Dec 2026 21:19:32 GMT",
+  "lastModified": "Tue, 08 Dec 2026 22:01:47 GMT",
   "mismatch": {},
   "evidenceOk": {
    "f2525-moriyama-moriive": true,
@@ -4730,8 +4730,8 @@
  },
  "http://www.poppo.jp/event_poppo/": {
   "fetchedAt": "2026-12-09",
-  "httpStatus": 0,
-  "failCount": 1,
+  "httpStatus": 200,
+  "failCount": 0,
   "mismatch": {
    "poppo-machida-nominoichi": [
     "開催日:2026年11月14日（土）・15日（日）"
@@ -5123,7 +5123,8 @@
   "mismatch": {},
   "evidenceOk": {
    "venue:nagai-park": true
-  }
+  },
+  "lastModified": "Tue, 08 Dec 2026 22:01:22 GMT"
  },
  "https://www.ikea.com/jp/ja/stores/tsuruhama/": {
   "fetchedAt": "2026-12-09",
@@ -5288,7 +5289,7 @@
   }
  },
  "https://www.zushitrip.com/spot/detail_115.html": {
-  "fetchedAt": "2026-12-08",
+  "fetchedAt": "2026-12-09",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -5356,7 +5357,7 @@
   }
  },
  "https://www.zushitrip.com/feature/detail_30.html": {
-  "fetchedAt": "2026-12-08",
+  "fetchedAt": "2026-12-09",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {

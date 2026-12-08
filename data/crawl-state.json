@@ -29,7 +29,7 @@
   "httpStatus": 200,
   "failCount": 0,
   "len": 7222,
-  "hash": "7d663e817866bcac",
+  "hash": "fc3c16bb8c04846d",
   "changedAt": "2026-12-09"
  },
  "tezukuriichi": {
@@ -93,7 +93,7 @@
   "httpStatus": 200,
   "failCount": 0,
   "len": 4402,
-  "hash": "f50b2e8c09dffc25",
+  "hash": "53a77abe4f8d1bb9",
   "changedAt": "2026-12-09"
  },
  "bia-furima-go": {
@@ -2282,7 +2282,7 @@
   "fetchedAt": "2026-12-09",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Tue, 08 Dec 2026 21:23:49 GMT",
+  "lastModified": "Tue, 08 Dec 2026 22:05:30 GMT",
   "len": 7567,
   "hash": "086c4e7786bc7a5f",
   "changedAt": "2026-11-15"
