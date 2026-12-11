@@ -3346,6 +3346,18 @@
       "rule": "Sunday, Dec 6, 2026 (later: Jan 17, Feb 7, Mar 7, Mar 28, 2027)",
       "time": "10:00–16:00",
       "address": "2-17-18 Kitanagase-omotemachi, Kita-ku, Okayama-shi, Okayama"
+    },
+    "ogushi-shrine-flea": {
+      "name": "Ogushi Shrine Flea Market (Shizuoka Antique Aoi-ichi)",
+      "venue": "Ogushi Shrine grounds",
+      "rule": "Dates in the 2026 schedule on the official site (held on the 2nd Sunday of each month and the Saturday before; the 2027 schedule is not yet on the official site)",
+      "time": "Saturday: sunrise–15:30 / Sunday: 8:00–15:30 (until 15:00 in winter)",
+      "rain": "Held in rain",
+      "notes": "There is no parking. Use a nearby paid car park. Sellers of antiques need an antique dealer’s licence; stall reservations are taken by phone up to one week before",
+      "fee": "4,000 yen per booth (about 3.5 m) for both days",
+      "summary": "A flea market of antiques, folk tools, old cloth and miscellaneous goods, running for over 35 years",
+      "address": "7-13 Konyacho, Aoi-ku, Shizuoka City",
+      "access": "About 5 minutes on foot from JR Shizuoka Station"
     }
   },
   "organizers": {
@@ -3592,7 +3604,8 @@
     "徳島市（市の市場案内）": "Tokushima City (city market guide)",
     "おての里 きてみ〜な": "Otenosato Kitemina",
     "クラフト雑貨マルシェ実行委員会": "Craft Zakka Marche Executive Committee",
-    "Crair marche": "Crair marche"
+    "Crair marche": "Crair marche",
+    "静岡古美術品のみの市会（静岡アンティーク葵市）": "Shizuoka Antique Flea Market Association (Shizuoka Antique Aoi-ichi)"
   },
   "labels": {
     "問い合わせ先": "Contact",
