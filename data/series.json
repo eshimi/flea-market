@@ -22515,5 +22515,223 @@
     ]
    }
   ]
+ },
+ {
+  "id": "sainokuni-marche-koedo-terrace",
+  "name": "SAINOKUNI MARCHE ～りそなコエドテラスStyle～",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "NPO法人彩の国地域活性化協会（彩の国マルシェ）",
+   "url": "https://sainokunimarche.com/event/"
+  },
+  "venue": {
+   "name": "りそなコエドテラス",
+   "pref": "11",
+   "city": "川越市",
+   "cityCode": "11201"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "text": "彩の国マルシェの公式サイトにある開催日"
+  },
+  "time": {
+   "text": "10:00〜17:00",
+   "start": "10:00",
+   "end": "17:00"
+  },
+  "sources": [
+   {
+    "url": "https://sainokunimarche.com/event/152",
+    "type": "organizer",
+    "checkedAt": "2026-12-11",
+    "evidence": [
+     "2026年12月19日(土)、20日(日) 10:00~17:00",
+     "会場 りそなコエドテラス",
+     "NPO法人彩の国地域活性化協会"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "kayamachi-marche",
+  "name": "かやまちマルシェ／Xmas Jam! in Kaya-Machi（南与野）",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "株式会社ジェイアール東日本都市開発（協力：NPO法人彩の国地域活性化協会）",
+   "url": "https://sainokunimarche.com/event/"
+  },
+  "venue": {
+   "name": "Kaya-Machi",
+   "pref": "11",
+   "city": "さいたま市"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2027-04-10",
+    "2027-04-11",
+    "2027-05-22",
+    "2027-05-23"
+   ],
+   "text": "彩の国マルシェの公式サイトにある開催日（定期開催。主催はJR東日本都市開発、協力は彩の国地域活性化協会）"
+  },
+  "time": {
+   "text": "12/19・20：12:00〜18:00（2027年の回は要確認）"
+  },
+  "sources": [
+   {
+    "url": "https://sainokunimarche.com/event/153",
+    "type": "organizer",
+    "checkedAt": "2026-12-11",
+    "evidence": [
+     "2026年12月19日(土)、20日(日) 12:00~18:00",
+     "会場 Kaya-Machi",
+     "株式会社ジェイアール東日本都市開発"
+    ]
+   },
+   {
+    "url": "https://sainokunimarche.com/event/",
+    "type": "organizer",
+    "checkedAt": "2026-12-11",
+    "evidence": [
+     "2027 4.10 (土)- 11 (日)",
+     "2027 5.22 (土)- 23 (日)"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sainokuni-marche-wakabawalk",
+  "name": "彩の国マルシェ ～Wakabawalk Christmas Style～",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "NPO法人彩の国地域活性化協会（彩の国マルシェ）",
+   "url": "https://sainokunimarche.com/event/"
+  },
+  "venue": {
+   "name": "ワカバウォーク",
+   "pref": "11",
+   "city": "鶴ヶ島市",
+   "cityCode": "11241"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-12",
+    "2026-12-13"
+   ],
+   "text": "彩の国マルシェの公式サイトにある開催日"
+  },
+  "time": {
+   "text": "10:00〜16:00",
+   "start": "10:00",
+   "end": "16:00"
+  },
+  "sources": [
+   {
+    "url": "https://sainokunimarche.com/event/147",
+    "type": "organizer",
+    "checkedAt": "2026-12-11",
+    "evidence": [
+     "2026年12月12日(土)、13日(日) 10:00-16:00",
+     "会場 ワカバウォーク",
+     "NPO法人彩の国地域活性化協会"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sainokuni-marche-saitama-stadium-1220",
+  "name": "彩の国マルシェ ～埼玉スタジアム2002 高円宮杯 Style～",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "NPO法人彩の国地域活性化協会（彩の国マルシェ）",
+   "url": "https://sainokunimarche.com/event/"
+  },
+  "venue": {
+   "name": "埼玉スタジアム2002",
+   "pref": "11",
+   "city": "さいたま市緑区",
+   "cityCode": "11109"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-20"
+   ],
+   "text": "彩の国マルシェの公式サイトにある開催日"
+  },
+  "time": {
+   "text": "10:00〜15:00",
+   "start": "10:00",
+   "end": "15:00"
+  },
+  "sources": [
+   {
+    "url": "https://sainokunimarche.com/event/149",
+    "type": "organizer",
+    "checkedAt": "2026-12-11",
+    "evidence": [
+     "2026年12月20日(日) 10:00-15:00",
+     "会場 埼玉スタジアム2002"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "saya-irodori-marche",
+  "name": "SAYA彩りマルシェ ～Produced by SAINOKUNI MARCHE～",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "狭山まちづくり共同事業体（協力：スカイテラス商業施設棟管理組合）",
+   "url": "https://sainokunimarche.com/event/"
+  },
+  "venue": {
+   "name": "狭山市産業労働センター",
+   "pref": "11",
+   "city": "狭山市",
+   "cityCode": "11215"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "text": "彩の国マルシェの公式サイトにある開催日"
+  },
+  "time": {
+   "text": "11:00〜17:00",
+   "start": "11:00",
+   "end": "17:00"
+  },
+  "sources": [
+   {
+    "url": "https://sainokunimarche.com/event/154",
+    "type": "organizer",
+    "checkedAt": "2026-12-11",
+    "evidence": [
+     "2027年1月30日(土)、31日(日) 11:00-17:00",
+     "会場 狭山市産業労働センター",
+     "狭山まちづくり共同事業体"
+    ]
+   }
+  ]
  }
 ]
