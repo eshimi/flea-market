@@ -3404,6 +3404,33 @@
       "time": "11:30–17:00",
       "admission": "Free (no advance registration needed)",
       "address": "1-5-1 Kanaike-minami, Oita City, Oita"
+    },
+    "tenjyuen-nominoichi-niigata": {
+      "name": "Tenjuen Flea Market “Winter Campaign”",
+      "venue": "Tenjuen Hall",
+      "rule": "The four winter dates in the official notice (all Sundays: 13 December, 10 January, 14 February and 14 March)",
+      "time": "10:00–15:00 (planned; it may end earlier)",
+      "notes": "Entry is limited when the hall is crowded",
+      "summary": "A flea market held in winter in the hall of Tenjuen, a facility in Niigata City, with rare goods and finds",
+      "address": "633-8 Seigoro, Chuo-ku, Niigata City"
+    },
+    "setouchi-minato-marche-imabari": {
+      "name": "Setouchi Minato Marche (Imabari)",
+      "venue": "Near the “Umi no Concourse”, Imabari Port Minato Koryu Center Harbary",
+      "rule": "The 13 December (Sunday) notice on the official site (a Christmas marche; normally held on the 2nd and 4th Sunday)",
+      "time": "15:00–20:00 (Christmas marche on 13 December; regular sessions are 9:00–14:00)",
+      "rain": "Planned to be held in rain; cancelled in severe weather, strong wind or when a warning is issued (announced on the official site and social media)",
+      "summary": "A seaside marche around Imabari Port. 13 December is the Christmas marche"
+    },
+    "nagasaki-nichiyoichi": {
+      "name": "Nagasaki Sunday Market",
+      "venue": "Former Prefectural Government Building Site",
+      "rule": "Planned every Sunday (per the prefecture’s notice; whether it continues in 2027 is to be confirmed)",
+      "time": "9:00–16:00 on 18 October (whether the hours are the same every week is to be confirmed)",
+      "rain": "Plans may change or the event may be cancelled depending on the weather",
+      "notes": "There is no visitor parking. Cars, motorbikes and bicycles cannot be parked on the site",
+      "summary": "A new market on the former Nagasaki prefectural government site: used clothes, miscellaneous goods, furniture, books and more",
+      "address": "Edomachi, Nagasaki City"
     }
   },
   "organizers": {
@@ -3656,7 +3683,10 @@
     "株式会社ジェイアール東日本都市開発（協力：NPO法人彩の国地域活性化協会）": "JR East Urban Development Co., Ltd. (in cooperation with the Saitama Regional Revitalization NPO)",
     "狭山まちづくり共同事業体（協力：スカイテラス商業施設棟管理組合）": "Sayama Town Development Joint Venture (in cooperation with the Sky Terrace commercial facility management association)",
     "道の駅あらエッサ": "Michi-no-Eki Araessa",
-    "J:COM ホルトホール大分（会場の公式イベント情報に掲載）": "J:COM Horuto Hall Oita (listed in the venue’s official event information)"
+    "J:COM ホルトホール大分（会場の公式イベント情報に掲載）": "J:COM Horuto Hall Oita (listed in the venue’s official event information)",
+    "新潟市 天寿園": "Niigata City Tenjuen",
+    "せとうちみなとマルシェ": "Setouchi Minato Marche",
+    "avoid avoid club（長崎県県庁舎跡地活用室の掲載）": "avoid avoid club (listed by the Nagasaki Prefecture Site Utilization Office)"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -3913,7 +3943,10 @@
     "さいたま市": "Saitama City",
     "鶴ヶ島市": "Tsurugashima City",
     "さいたま市緑区": "Midori Ward, Saitama",
-    "安来市": "Yasugi City"
+    "安来市": "Yasugi City",
+    "新潟市中央区": "Chuo Ward, Niigata",
+    "今治市": "Imabari City",
+    "長崎市": "Nagasaki City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",

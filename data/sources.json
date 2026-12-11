@@ -6967,5 +6967,38 @@
    "checkedAt": "2026-12-11",
    "note": "同上（所在地の事実だけを掲載）"
   }
+ },
+ {
+  "url": "https://tenjyuen.com/2026/11/08/%e5%a4%a9%e5%af%bf%e5%9c%92%e3%80%80%e3%81%ae%e3%81%bf%e3%81%ae%e5%b8%82%e3%80%8c%e5%86%ac%e3%81%ae%e9%99%a3%e3%80%8d/",
+  "series": [
+   "tenjyuen-nominoichi-niigata"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-11",
+   "note": "robots.txt は許可（200）。利用規約・著作権のページは見つからず（プライバシーポリシーのみ）。日付・時間・会場の事実だけを掲載し、文章は転載しない"
+  }
+ },
+ {
+  "url": "https://setouchi-mm.com/2026/1213/",
+  "series": [
+   "setouchi-minato-marche-imabari"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-11",
+   "note": "robots.txt は許可（200）。利用規約のページは見つからず（フッターに著作表記のみ）。日付・時間・会場・雨天の事実だけを掲載し、文章は転載しない"
+  }
+ },
+ {
+  "url": "https://www.pref.nagasaki.jp/events/53714.html",
+  "series": [
+   "nagasaki-nichiyoichi"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-11",
+   "note": "robots.txt は許可（200）。県サイトの掲載ページ。利用規約・著作権のページは未確認。日付・時間・会場・注意事項の事実だけを掲載し、文章・チラシ画像は転載しない。問い合わせ先の電話番号は載せない"
+  }
  }
 ]
