@@ -5849,5 +5849,69 @@
   "evidenceOk": {
    "bellfarm-marche-de-noel": true
   }
+ },
+ "http://www.aoinet.org/ichi04.html": {
+  "fetchedAt": "2026-12-11",
+  "httpStatus": 200,
+  "failCount": 0,
+  "lastModified": "Mon, 05 Jan 2026 00:20:06 GMT",
+  "mismatch": {},
+  "evidenceOk": {
+   "ogushi-shrine-flea": true
+  }
+ },
+ "https://sainokunimarche.com/event/152": {
+  "fetchedAt": "2026-12-11",
+  "httpStatus": 200,
+  "failCount": 0,
+  "mismatch": {},
+  "evidenceOk": {
+   "sainokuni-marche-koedo-terrace": true
+  }
+ },
+ "https://sainokunimarche.com/event/153": {
+  "fetchedAt": "2026-12-11",
+  "httpStatus": 200,
+  "failCount": 0,
+  "mismatch": {},
+  "evidenceOk": {
+   "kayamachi-marche": true
+  }
+ },
+ "https://sainokunimarche.com/event/": {
+  "fetchedAt": "2026-12-11",
+  "httpStatus": 200,
+  "failCount": 0,
+  "mismatch": {},
+  "evidenceOk": {
+   "kayamachi-marche": true
+  }
+ },
+ "https://sainokunimarche.com/event/147": {
+  "fetchedAt": "2026-12-11",
+  "httpStatus": 200,
+  "failCount": 0,
+  "mismatch": {},
+  "evidenceOk": {
+   "sainokuni-marche-wakabawalk": true
+  }
+ },
+ "https://sainokunimarche.com/event/149": {
+  "fetchedAt": "2026-12-11",
+  "httpStatus": 200,
+  "failCount": 0,
+  "mismatch": {},
+  "evidenceOk": {
+   "sainokuni-marche-saitama-stadium-1220": true
+  }
+ },
+ "https://sainokunimarche.com/event/154": {
+  "fetchedAt": "2026-12-11",
+  "httpStatus": 200,
+  "failCount": 0,
+  "mismatch": {},
+  "evidenceOk": {
+   "saya-irodori-marche": true
+  }
  }
 }
