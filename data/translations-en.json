@@ -3388,6 +3388,22 @@
       "venue": "Sayama City Industrial and Labor Center",
       "rule": "Dates on the official site of Sainokuni Marche",
       "time": "11:00–17:00"
+    },
+    "yasugi-kottou-garakuta-ichi": {
+      "name": "Yasugi Antiques & Junk Market",
+      "venue": "Michi-no-Eki Araessa, Nakaumi Koryukan",
+      "rule": "Dates for December on the roadside station’s official blog (this month on the 2nd and 3rd Saturdays; the usual dates are not on the blog – to be confirmed)",
+      "time": "From 9:00 (planned; no closing time on the official page)",
+      "summary": "An antiques and junk market held at the Nakaumi Koryukan hall",
+      "address": "118-1 Nakaumi-cho, Yasugi City, Shimane"
+    },
+    "ukiuki-flea-horuto-oita": {
+      "name": "Ukiuki Flea Market (J:COM Horuto Hall Oita, entrance hall)",
+      "venue": "J:COM Horuto Hall Oita, entrance hall",
+      "rule": "Dates in the official event information of J:COM Horuto Hall Oita (no regular rule on the official page)",
+      "time": "11:30–17:00",
+      "admission": "Free (no advance registration needed)",
+      "address": "1-5-1 Kanaike-minami, Oita City, Oita"
     }
   },
   "organizers": {
@@ -3638,7 +3654,9 @@
     "静岡古美術品のみの市会（静岡アンティーク葵市）": "Shizuoka Antique Flea Market Association (Shizuoka Antique Aoi-ichi)",
     "NPO法人彩の国地域活性化協会（彩の国マルシェ）": "Saitama Regional Revitalization NPO (Sainokuni Marche)",
     "株式会社ジェイアール東日本都市開発（協力：NPO法人彩の国地域活性化協会）": "JR East Urban Development Co., Ltd. (in cooperation with the Saitama Regional Revitalization NPO)",
-    "狭山まちづくり共同事業体（協力：スカイテラス商業施設棟管理組合）": "Sayama Town Development Joint Venture (in cooperation with the Sky Terrace commercial facility management association)"
+    "狭山まちづくり共同事業体（協力：スカイテラス商業施設棟管理組合）": "Sayama Town Development Joint Venture (in cooperation with the Sky Terrace commercial facility management association)",
+    "道の駅あらエッサ": "Michi-no-Eki Araessa",
+    "J:COM ホルトホール大分（会場の公式イベント情報に掲載）": "J:COM Horuto Hall Oita (listed in the venue’s official event information)"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -3894,7 +3912,8 @@
     "岡山市": "Okayama City",
     "さいたま市": "Saitama City",
     "鶴ヶ島市": "Tsurugashima City",
-    "さいたま市緑区": "Midori Ward, Saitama"
+    "さいたま市緑区": "Midori Ward, Saitama",
+    "安来市": "Yasugi City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",

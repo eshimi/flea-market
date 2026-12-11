@@ -6934,5 +6934,38 @@
    "checkedAt": "2026-12-11",
    "note": "利用規約のページは見つからず。robots.txt は 404（制限なし）。日付・時間・会場・主催者名の事実だけを掲載し、文章・出店者の一覧・画像は転載しない"
   }
+ },
+ {
+  "url": "https://michinoeki-araessa.jp/8135",
+  "series": [
+   "yasugi-kottou-garakuta-ichi"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-11",
+   "note": "利用規約のページは見つからず。robots.txt は許可（200）。日付・時間・会場の事実だけを掲載し、文章・画像は転載しない。道の駅の電話番号・コメント欄は載せない。住所は公式ページの本文になく、全国「道の駅」連絡会のページ（検索）で補った"
+  }
+ },
+ {
+  "url": "https://www.horutohall-oita.jp/event/8391/",
+  "series": [
+   "ukiuki-flea-horuto-oita"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-11",
+   "note": "フッターに「当サイトの内容一切の無断転載、使用を禁じます」とあるため、日付・時間・料金・申込み方法の事実だけを掲載（ユーザー決定の方針）。robots.txt は許可（200）。問い合わせの電話番号は載せない"
+  }
+ },
+ {
+  "url": "https://www.horutohall-oita.jp/access/",
+  "series": [
+   "ukiuki-flea-horuto-oita"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-11",
+   "note": "同上（所在地の事実だけを掲載）"
+  }
  }
 ]

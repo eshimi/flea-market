@@ -22733,5 +22733,109 @@
     ]
    }
   ]
+ },
+ {
+  "id": "yasugi-kottou-garakuta-ichi",
+  "name": "やすぎ骨董とガラクタ市",
+  "kinds": [
+   "kotto"
+  ],
+  "organizer": {
+   "name": "道の駅あらエッサ",
+   "url": "https://michinoeki-araessa.jp/8135"
+  },
+  "venue": {
+   "name": "道の駅あらエッサ なかうみ交流館",
+   "pref": "32",
+   "city": "安来市",
+   "cityCode": "32205",
+   "address": "島根県安来市中海町118-1",
+   "addressFrom": "search",
+   "addressSeenAt": "https://www.michi-no-eki.jp/stations/views/19554"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-12",
+    "2026-12-19"
+   ],
+   "text": "道の駅あらエッサの公式ブログにある12月の開催日（今月は第2・第3土曜日）。通常の開催日は、公式ブログに記載なし（要確認）"
+  },
+  "time": {
+   "text": "9:00〜（予定。終了時刻は公式に記載なし）",
+   "start": "09:00"
+  },
+  "summary": "骨董・ガラクタ市。なかうみ交流館で開催",
+  "sources": [
+   {
+    "url": "https://michinoeki-araessa.jp/8135",
+    "type": "organizer",
+    "checkedAt": "2026-12-11",
+    "evidence": [
+     "12/12(土) やすぎ骨董とガラクタ市",
+     "１２／１２(土)・１９(土)",
+     "９時～（予定）",
+     "今月は第２・３土曜日になかうみ交流館にて開催です"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ukiuki-flea-horuto-oita",
+  "name": "うきうきフリーマーケット（J:COM ホルトホール大分 エントランスホール）",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "J:COM ホルトホール大分（会場の公式イベント情報に掲載）",
+   "label": "掲載元",
+   "url": "https://www.horutohall-oita.jp/event/8391/"
+  },
+  "venue": {
+   "name": "J:COM ホルトホール大分 エントランスホール",
+   "pref": "44",
+   "city": "大分市",
+   "cityCode": "44201",
+   "address": "大分県大分市金池南一丁目5番1号"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-12",
+    "2026-12-20"
+   ],
+   "text": "J:COM ホルトホール大分の公式イベント情報にある開催日（定期のきまりは公式に記載なし）"
+  },
+  "time": {
+   "text": "11:30〜17:00",
+   "start": "11:30",
+   "end": "17:00"
+  },
+  "visitor": {
+   "admission": "無料（事前申込 不要）"
+  },
+  "sources": [
+   {
+    "url": "https://www.horutohall-oita.jp/event/8391/",
+    "type": "organizer",
+    "checkedAt": "2026-12-11",
+    "evidence": [
+     "うきうきフリーマーケット【エントランスホール】",
+     "2026年12月12日 開場：11時30分 開演：11時30分 終演：17時00分",
+     "2026年12月20日 開場：11時30分 開演：11時30分 終演：17時00分",
+     "事前申込：不要",
+     "入場料・参加料：無"
+    ]
+   },
+   {
+    "url": "https://www.horutohall-oita.jp/access/",
+    "type": "organizer",
+    "checkedAt": "2026-12-11",
+    "scope": "venue",
+    "evidence": [
+     "〒870-0839 大分県大分市金池南一丁目5番1号"
+    ]
+   }
+  ]
  }
 ]
