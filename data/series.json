@@ -22982,5 +22982,61 @@
     ]
    }
   ]
+ },
+ {
+  "id": "furumachi-nominoichi-kumamoto",
+  "name": "古町蚤の市（熊本）",
+  "kinds": [
+   "nomi"
+  ],
+  "organizer": {
+   "name": "古町蚤の市 実行委員会",
+   "url": "https://furumachi-nominoichi.jp/"
+  },
+  "venue": {
+   "name": "カリーノMSビル（旧三井住友銀行熊本支店）",
+   "pref": "43",
+   "city": "熊本市中央区",
+   "cityCode": "43101",
+   "address": "熊本市中央区魚屋町2丁目1",
+   "access": "市電「呉服町」電停から徒歩1分"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "text": "公式の開催情報にある VOL.26 の2日間（次回の日程は決まり次第公式でお知らせ）"
+  },
+  "time": {
+   "text": "10:00〜16:00",
+   "start": "10:00",
+   "end": "16:00"
+  },
+  "visitor": {
+   "admission": "入場無料"
+  },
+  "summary": "熊本・古町の旧銀行ビルで開かれる、アンティーク・古物・グロサリーの蚤の市",
+  "sources": [
+   {
+    "url": "https://furumachi-nominoichi.jp/event/",
+    "type": "organizer",
+    "checkedAt": "2026-12-11",
+    "evidence": [
+     "12月19日(土)・20日(日)",
+     "10:00–16:00入場無料",
+     "カリーノMSビル熊本市中央区魚屋町2丁目1"
+    ]
+   },
+   {
+    "url": "https://furumachi-nominoichi.jp/access/",
+    "type": "organizer",
+    "checkedAt": "2026-12-11",
+    "evidence": [
+     "市電「呉服町」電停から徒歩1分"
+    ]
+   }
+  ]
  }
 ]

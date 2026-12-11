@@ -7000,5 +7000,27 @@
    "checkedAt": "2026-12-11",
    "note": "robots.txt は許可（200）。県サイトの掲載ページ。利用規約・著作権のページは未確認。日付・時間・会場・注意事項の事実だけを掲載し、文章・チラシ画像は転載しない。問い合わせ先の電話番号は載せない"
   }
+ },
+ {
+  "url": "https://furumachi-nominoichi.jp/event/",
+  "series": [
+   "furumachi-nominoichi-kumamoto"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-11",
+   "note": "robots.txt は許可（200）。利用規約のページは見つからず。日付・時間・会場・入場料の事実だけを掲載し、文章・写真は転載しない。問い合わせ先の電話番号は載せない"
+  }
+ },
+ {
+  "url": "https://furumachi-nominoichi.jp/access/",
+  "series": [
+   "furumachi-nominoichi-kumamoto"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-11",
+   "note": "robots.txt は許可（200）。利用規約のページは見つからず。日付・時間・会場・入場料の事実だけを掲載し、文章・写真は転載しない。問い合わせ先の電話番号は載せない"
+  }
  }
 ]

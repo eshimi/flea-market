@@ -3431,6 +3431,16 @@
       "notes": "There is no visitor parking. Cars, motorbikes and bicycles cannot be parked on the site",
       "summary": "A new market on the former Nagasaki prefectural government site: used clothes, miscellaneous goods, furniture, books and more",
       "address": "Edomachi, Nagasaki City"
+    },
+    "furumachi-nominoichi-kumamoto": {
+      "name": "Furumachi Flea Market (Kumamoto)",
+      "venue": "Carino MS Building (former Sumitomo Mitsui Banking Corporation Kumamoto Branch)",
+      "rule": "The two days of VOL.26 on the official event page (the next dates will be announced by the organizer)",
+      "time": "10:00–16:00",
+      "admission": "Free admission",
+      "summary": "A market of antiques, second-hand goods and groceries held in an old bank building in Furumachi, Kumamoto",
+      "address": "2-1 Uoyamachi, Chuo-ku, Kumamoto City",
+      "access": "1 minute on foot from Gofukumachi tram stop"
     }
   },
   "organizers": {
@@ -3686,7 +3696,8 @@
     "J:COM ホルトホール大分（会場の公式イベント情報に掲載）": "J:COM Horuto Hall Oita (listed in the venue’s official event information)",
     "新潟市 天寿園": "Niigata City Tenjuen",
     "せとうちみなとマルシェ": "Setouchi Minato Marche",
-    "avoid avoid club（長崎県県庁舎跡地活用室の掲載）": "avoid avoid club (listed by the Nagasaki Prefecture Site Utilization Office)"
+    "avoid avoid club（長崎県県庁舎跡地活用室の掲載）": "avoid avoid club (listed by the Nagasaki Prefecture Site Utilization Office)",
+    "古町蚤の市 実行委員会": "Furumachi Flea Market Executive Committee"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -3946,7 +3957,8 @@
     "安来市": "Yasugi City",
     "新潟市中央区": "Chuo Ward, Niigata",
     "今治市": "Imabari City",
-    "長崎市": "Nagasaki City"
+    "長崎市": "Nagasaki City",
+    "熊本市中央区": "Chuo Ward, Kumamoto"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",
