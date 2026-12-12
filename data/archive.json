@@ -1,6 +1,154 @@
 {
- "lastDate": "2026-12-11",
+ "lastDate": "2026-12-12",
  "items": [
+  {
+   "series": "bia-izumiyayao",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-11",
+   "source": "https://b-i-a.jp/reserve/izumiyayao/"
+  },
+  {
+   "series": "fmj-amagasaki-chuo-park",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://www.fmfm-king.com/ama12-12/"
+  },
+  {
+   "series": "fmj-yamato-saidaiji-ekimae",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://www.fmfm-king.com/saidaiji10-25/"
+  },
+  {
+   "series": "fmj-yokkaichi-shimin-park",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://www.fmfm-king.com/yoxtukaichi10-24/"
+  },
+  {
+   "series": "fmpn-tokorozawa-aviation-park",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://recycle-man.or.jp/"
+  },
+  {
+   "series": "furimatairiku-hanahaku-tsurumi",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "http://furimatairiku.jp/Hanahaku/index.html"
+  },
+  {
+   "series": "ibaraki-ekimae-marche",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://ficbase.jp/news/oX2WMwom"
+  },
+  {
+   "series": "lohas-park-himeji-otemae",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://lohas-park.jp/event/kiji5931/"
+  },
+  {
+   "series": "lohas-park-musashimurayama-aeon",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://lohas-park.jp/event/kiji6048/"
+  },
+  {
+   "series": "mojiko-car-boot",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://www.city.kitakyushu.lg.jp/contents/924_12034.html"
+  },
+  {
+   "series": "nishiwaseda-recycle-center-flea",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "http://www.shinjuku-rc.org/nishiwaseda/furima.htm"
+  },
+  {
+   "series": "oedo-antique-market-tokyo-international-forum",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://www.antique-market.jp/"
+  },
+  {
+   "series": "ogushi-shrine-flea",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "http://www.aoinet.org/ichi04.html"
+  },
+  {
+   "series": "osc-shonan-city-flea",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://recyclekanagawa.com/place/osc/"
+  },
+  {
+   "series": "recycler-sumida-live-fes-2026-winter-flea",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "note": "すみだライブフェス（一般社団法人ピースライブ主催・墨田区後援）とのコラボ企画。定例の錦糸公園のフリマとは別",
+   "source": "https://www2.recycler.jp/sm/hall_detail.php?eventkbncode=040"
+  },
+  {
+   "series": "sainokuni-marche-wakabawalk",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://sainokunimarche.com/event/147"
+  },
+  {
+   "series": "shibuya-vintage-artisan-market",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-11-28",
+   "source": "https://vintage-artisan-market.com/en"
+  },
+  {
+   "series": "trx-oi-keibajo-tokyo-city-flea",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://trx.jp/schejule"
+  },
+  {
+   "series": "ukiuki-flea-horuto-oita",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://www.horutohall-oita.jp/event/8391/"
+  },
+  {
+   "series": "yasugi-kottou-garakuta-ichi",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://michinoeki-araessa.jp/8135"
+  },
+  {
+   "series": "yuyu-marche-sobue-ryokuchi",
+   "date": "2026-12-12",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://rpa.flima.net/%e9%96%8b%e5%82%ac%e6%97%a5%e7%a8%8b/"
+  },
   {
    "series": "zushi-fureai-flea-kameoka-hachiman",
    "date": "2026-12-11",
