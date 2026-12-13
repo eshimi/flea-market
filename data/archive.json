@@ -1,6 +1,288 @@
 {
- "lastDate": "2026-12-12",
+ "lastDate": "2026-12-13",
  "items": [
+  {
+   "series": "akishima-recycle-center-flea",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www.city.akishima.lg.jp/kurashi/gomi/1008272/1001598.html"
+  },
+  {
+   "series": "bia-hirakiiwaoka",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://b-i-a.jp/reserve/hirakiiwaoka/"
+  },
+  {
+   "series": "bia-iwashikincyaku",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-12",
+   "source": "https://b-i-a.jp/reserve/iwashikincyaku/"
+  },
+  {
+   "series": "f2525-hikone-bunka-plaza",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://2525furima.hp.peraichi.com/"
+  },
+  {
+   "series": "fmj-minoh-cues-mall",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www.fmfm-king.com/enmino10-25/"
+  },
+  {
+   "series": "fmpn-hanyu-aeon-noniwa",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://recycle-man.or.jp/"
+  },
+  {
+   "series": "frma-ukima-park-flea",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "http://www.frma.jp/"
+  },
+  {
+   "series": "fugenji-konjakuichi",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-03",
+   "source": "https://www.city.hikari.lg.jp/soshiki/3/kankyo_jigyo/recycle/threer/2325.html"
+  },
+  {
+   "series": "furimatairiku-hanahaku-tsurumi",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "http://furimatairiku.jp/Hanahaku/index.html"
+  },
+  {
+   "series": "jfma-wanwan-marche-kobe-port-island-vol53",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "http://freemarket-go.com/shousai_hyogo_006.html"
+  },
+  {
+   "series": "kitty-mashis-aeon-matepia-flea",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www.hm.aitai.ne.jp/~ma-shi-s/profile4048.html"
+  },
+  {
+   "series": "kokura-ogane-flea",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-11-30",
+   "source": "https://www.city.kitakyushu.lg.jp/contents/924_12034.html"
+  },
+  {
+   "series": "lohas-park-himeji-otemae",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://lohas-park.jp/event/kiji5931/"
+  },
+  {
+   "series": "lohas-park-musashimurayama-aeon",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://lohas-park.jp/event/kiji6048/"
+  },
+  {
+   "series": "maizuru-park-flea-fukuoka-city-market",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://fukuokacitymarket.com/events/3900/"
+  },
+  {
+   "series": "mojiko-car-boot",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www.city.kitakyushu.lg.jp/contents/924_12034.html"
+  },
+  {
+   "series": "ogushi-shrine-flea",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "http://www.aoinet.org/ichi04.html"
+  },
+  {
+   "series": "otofuke-eco-recycle-ichi",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-07",
+   "source": "https://www.city.obihiro.hokkaido.jp/kurashi/gomi/information/1002806.html"
+  },
+  {
+   "series": "rbf-aeon-chiba-newtown",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www.rbf.jp/newtown.html"
+  },
+  {
+   "series": "rbf-koganei-park",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www.rbf.jp/nittei.html"
+  },
+  {
+   "series": "recyclefmd-sapporo-plaza-flea",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www.recyclefmd.gr.jp/"
+  },
+  {
+   "series": "recycler-ajinomoto-stadium-flea",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www2.recycler.jp/sm/hall_detail.php?eventkbncode=004"
+  },
+  {
+   "series": "recycler-sumida-live-fes-2026-winter-flea",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www2.recycler.jp/sm/hall_detail.php?eventkbncode=040"
+  },
+  {
+   "series": "saidaiji-asaichi-okayama",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www.city.okayama.jp/higashiku/0000011850.html"
+  },
+  {
+   "series": "sainokuni-marche-wakabawalk",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://sainokunimarche.com/event/147"
+  },
+  {
+   "series": "setagaya-park-flea",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "note": "主催団体：フリーマーケット推進ネットワーク（問い合わせ先は区の一覧に掲載）",
+   "source": "https://www.city.setagaya.lg.jp/02241/375.html"
+  },
+  {
+   "series": "setouchi-minato-marche-imabari",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://setouchi-mm.com/2026/1213/"
+  },
+  {
+   "series": "sumida-yokojikkawa-kinshicho-flea",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "note": "雨天予備日：12月20日（日）",
+   "source": "https://www.city.sumida.lg.jp/kurashi/gomi_recycle/3r_torikumi/3r_jissen/20220125.html"
+  },
+  {
+   "series": "tenjyuen-nominoichi-niigata",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://tenjyuen.com/2026/11/08/%e5%a4%a9%e5%af%bf%e5%9c%92%e3%80%80%e3%81%ae%e3%81%bf%e3%81%ae%e5%b8%82%e3%80%8c%e5%86%ac%e3%81%ae%e9%99%a3%e3%80%8d/"
+  },
+  {
+   "series": "tojinmachi-flea-fukuoka-city-market",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://fukuokacitymarket.com/events/toujin-nigiwaiichi/"
+  },
+  {
+   "series": "tokushima-bikkuri-sunday-market",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www.city.tokushima.tokushima.jp/multilingual/english_portal/tourism_culture/city_markets/citymarkets.html"
+  },
+  {
+   "series": "tokyo-romantic-shibuya",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://tokyo-romantic.com/"
+  },
+  {
+   "series": "tomioka-hachimangu-kottoichi",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-03",
+   "source": "https://kottou-rakuichi.com/about.html"
+  },
+  {
+   "series": "trx-ike-sunpark-flea",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://trx.jp/schejule"
+  },
+  {
+   "series": "trx-oi-keibajo-tokyo-city-flea",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://trx.jp/schejule"
+  },
+  {
+   "series": "ube-city-flea-mucc",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www.city.ube.yamaguchi.jp/kurashi/gomi/genryou_recycle/1002098/1002105.html"
+  },
+  {
+   "series": "ushiku-gottaichi",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www.ushikukankou.com/うしくゴッ多市/"
+  },
+  {
+   "series": "wakayama-kitabura-remember-market",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://www.city.wakayama.wakayama.jp/kankou/event/1003232/1049848.html"
+  },
+  {
+   "series": "york-benimaru-ishibashi-flea",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://sites.google.com/view/holidayplanning"
+  },
+  {
+   "series": "yuyu-marche-plant6",
+   "date": "2026-12-13",
+   "status": "confirmed",
+   "checkedAt": "2026-12-13",
+   "source": "https://rpa.flima.net/%e9%96%8b%e5%82%ac%e6%97%a5%e7%a8%8b/"
+  },
   {
    "series": "bia-izumiyayao",
    "date": "2026-12-12",
