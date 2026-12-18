@@ -1155,3 +1155,19 @@ test('季節特集：抽出は季節の語がある開催だけ。両言語の�
   const home = pages.find((p) => p.path === '/ja/');
   assert.ok(home.body.includes('/seasonal/'));
 });
+
+test('滞在日程プランナー：両言語のページとデータ、トップ・県ページからのリンク（日本語は /ja/ 付き）', () => {
+  const real = loadData();
+  const { pages, files } = buildPages(real, '2026-12-18');
+  for (const path of ['/planner/', '/ja/planner/']) assert.ok(pages.some((p) => p.path === path), path);
+  for (const path of ['/planner-data.json', '/ja/planner-data.json']) {
+    const f = files.find((x) => x.path === path);
+    assert.ok(f, path);
+    const j = JSON.parse(f.content);
+    assert.ok(j.items.length > 0 && j.days[j.today]);
+    // 日本語のカードのリンクは /ja/ 付き
+    if (path.startsWith('/ja/')) assert.ok(j.items.every(([, , h]) => !/href="\/e\//.test(h)));
+  }
+  assert.ok(pages.find((p) => p.path === '/ja/').body.includes('/planner/'));
+  assert.ok(pages.find((p) => p.path === '/area/13/').body.includes('/planner/?pref=13'));
+});

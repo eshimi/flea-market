@@ -28,6 +28,7 @@ import { hubText } from './lib/hub.mjs';
 import { icsDates, icsFor, icsPath } from './lib/ics.mjs';
 import { SV } from './lib/saved-txt.mjs';
 import { icon } from './lib/icons.mjs';
+import { PLANNER, plannerPage, plannerData } from './lib/planner.mjs';
 import { SEASON, seasonalLists } from './lib/seasonal.mjs';
 import { endedSeries, MAX_RULES, redirectRules } from './lib/redirects.mjs';
 import { mapQuery, mapUrls, weatherTarget } from './lib/weather.mjs';
@@ -446,7 +447,7 @@ function prefOverview(p, ctx, lang) {
     ? `${pn}の掲載は${ser.length}件（主催者・自治体の公式情報から）。今後30日の開催は${days30}日、今週末は${wk}件です。`
     : `Flea Market JP lists ${ser.length} market${ser.length === 1 ? '' : 's'} in ${pn}, all from official organizer and municipal pages. In the next 30 days there are markets on ${days30} day${days30 === 1 ? '' : 's'}; ${wk} this weekend.`;
   return { lead, html: `<section class="pov" aria-label="${ja ? `${pn}の概要` : `${pn} at a glance`}">
-<p class="pov-links"><a href="${WEEKEND_PREFS.includes(p) ? `/weekend/${p}/` : `/weekend/#pref=${p}`}">${ja ? `今週末の${pn}の開催` : `This weekend in ${pn}`} →</a> <a href="/calendar/">${ja ? 'カレンダーで見る' : 'Calendar'} →</a></p>
+<p class="pov-links"><a href="${WEEKEND_PREFS.includes(p) ? `/weekend/${p}/` : `/weekend/#pref=${p}`}">${ja ? `今週末の${pn}の開催` : `This weekend in ${pn}`} →</a> <a href="/calendar/">${ja ? 'カレンダーで見る' : 'Calendar'} →</a> <a href="/planner/?pref=${p}">${ja ? `${pn}の滞在日程プランナー` : `Plan a stay in ${pn}`} →</a></p>
 <div class="pov-grid">
 <div class="pov-box"><h3>${ja ? '種類別の掲載数' : 'Markets by type'}</h3><ul class="pov-kinds">${kindTxt}</ul></div>
 ${regular ? `<div class="pov-box"><h3>${ja ? '毎月・毎週の市' : 'Regular markets'}</h3><ul class="pov-reg">${regular}</ul></div>` : ''}
@@ -1176,10 +1177,11 @@ export function buildPages({ series, occurrences, credits = [], translations = {
   ALL_POSTS = [...BLOG.map((b) => cleanLinks(resolvePost(b, ctx), ids)), ...autoPosts.map((a) => cleanLinks(a, ids))];
   ctx.latestPosts = posts().slice(0, 3);
   // 英語が既定（/）。日本語は /ja/
-  const pages = LANGS_ORDER.flatMap((lang) => [home(ctx, lang), weekendPage(ctx, lang), weekendPage(ctx, lang, 'next'), seasonalPage(ctx, lang), ...weekendPrefPages(ctx, lang), calendarPage(ctx, lang), ...datePages(ctx, lang), mapPageFor(ctx, lang), ...areaPages(ctx, lang), ...kindPages(ctx, lang), ...series.filter((s) => !endedIds.has(s.id)).map((s) => seriesPage(s, ctx, lang)), ...(spots.length ? [spotIndex(ctx, lang), ...spots.map((sp) => spotPage(sp, ctx, lang))] : []), shutenPage(ctx, lang), searchPage(lang), savedPage(lang), aboutPage(ctx, lang), guidePage(lang), tipsPage(lang), ...TIPS.map((x) => columnPage(x, lang, '/tips/')), contactPage(lang), privacyPage(lang), pressPage(lang), faqPage(lang), blogIndex(lang), ...ALL_POSTS.map((b) => blogPost(b, lang)), notFound(lang)].map((pg_) => withSide(pg_, ctx, lang)));
+  const pages = LANGS_ORDER.flatMap((lang) => [home(ctx, lang), weekendPage(ctx, lang), weekendPage(ctx, lang, 'next'), seasonalPage(ctx, lang), plannerPage(ctx, lang, pg), ...weekendPrefPages(ctx, lang), calendarPage(ctx, lang), ...datePages(ctx, lang), mapPageFor(ctx, lang), ...areaPages(ctx, lang), ...kindPages(ctx, lang), ...series.filter((s) => !endedIds.has(s.id)).map((s) => seriesPage(s, ctx, lang)), ...(spots.length ? [spotIndex(ctx, lang), ...spots.map((sp) => spotPage(sp, ctx, lang))] : []), shutenPage(ctx, lang), searchPage(lang), savedPage(lang), aboutPage(ctx, lang), guidePage(lang), tipsPage(lang), ...TIPS.map((x) => columnPage(x, lang, '/tips/')), contactPage(lang), privacyPage(lang), pressPage(lang), faqPage(lang), blogIndex(lang), ...ALL_POSTS.map((b) => blogPost(b, lang)), notFound(lang)].map((pg_) => withSide(pg_, ctx, lang)));
   // ページではないファイル（RSS）
   const files = LANGS_ORDER.map((lang) => ({ path: langPath('/blog/feed.xml', lang), content: feedXml(lang) }));
   files.push({ path: '/map-data.json', content: JSON.stringify(MAP_DATA.items) });
+  for (const lang of LANGS_ORDER) files.push({ path: langPath('/planner-data.json', lang), content: JSON.stringify(plannerData(ctx, lang)) });
   for (const lang of LANGS_ORDER) {
     for (const s of series) {
       if (endedIds.has(s.id)) continue;

@@ -323,6 +323,10 @@ ${rows ? `<nav class="wk-chips" aria-label="${esc(t.filter)}">${chips}</nav><ul 
 }
 
 import { SEASON } from './seasonal.mjs';
+function renderPlannerLink(lang) {
+  const ja = lang === 'ja';
+  return `<section class="in seasonal-band"><a href="/planner/"><b>${ja ? '滞在日程プランナー' : 'Stay planner'}</b> <span>${ja ? '都市と日付で、その期間の開催を日別に見る →' : 'Pick a prefecture and dates to see markets day by day →'}</span></a></section>`;
+}
 function renderSeasonal(ctx, lang) {
   const c = SEASON[lang];
   return `<section class="in seasonal-band"><a href="/seasonal/"><b>${esc(c.link)}</b> <span>${esc(c.linkSub(ctx.seasonalCount || 0))} →</span></a></section>`;
@@ -335,6 +339,7 @@ export function renderHomeBody(ctx, lang = 'ja', disclaimer = '') {
     renderCategories(lang),
     renderWeekendCols(ctx, lang),
     renderSeasonal(ctx, lang),
+    renderPlannerLink(lang),
     renderGuideBand(lang),
     renderNews(ctx, lang),
     en ? '' : renderVendors(ctx, lang),
