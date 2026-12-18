@@ -1,14 +1,18 @@
 {
  "/": {
-  "hash": "v1:b5d46c3f12642ac3",
+  "hash": "v1:1ea991c0e84b5d74",
   "lastmod": "2026-12-18"
  },
  "/weekend/": {
-  "hash": "v1:802ad08d1da955f3",
+  "hash": "v1:ccb28c7688f3e283",
   "lastmod": "2026-12-18"
  },
  "/weekend/next/": {
-  "hash": "v1:73f0a62c89b310c1",
+  "hash": "v1:c2d6a163ec3edb4b",
+  "lastmod": "2026-12-18"
+ },
+ "/seasonal/": {
+  "hash": "v1:bbf6d0635abf0d53",
   "lastmod": "2026-12-18"
  },
  "/weekend/13/": {
@@ -2444,15 +2448,19 @@
   "lastmod": "2026-12-15"
  },
  "/ja/": {
-  "hash": "v1:f1bf58f7b0445197",
+  "hash": "v1:724a1019753c5bae",
   "lastmod": "2026-12-18"
  },
  "/ja/weekend/": {
-  "hash": "v1:da1f3761047d0a53",
+  "hash": "v1:ad1af41b51217dfb",
   "lastmod": "2026-12-18"
  },
  "/ja/weekend/next/": {
-  "hash": "v1:ff17a9df07ce33cf",
+  "hash": "v1:12ce21bdbf09d01f",
+  "lastmod": "2026-12-18"
+ },
+ "/ja/seasonal/": {
+  "hash": "v1:9d3260e144b47e22",
   "lastmod": "2026-12-18"
  },
  "/ja/weekend/13/": {
