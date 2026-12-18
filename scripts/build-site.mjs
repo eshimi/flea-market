@@ -28,6 +28,7 @@ import { hubText } from './lib/hub.mjs';
 import { icsDates, icsFor, icsPath } from './lib/ics.mjs';
 import { SV } from './lib/saved-txt.mjs';
 import { icon } from './lib/icons.mjs';
+import { SEASON, seasonalLists } from './lib/seasonal.mjs';
 import { endedSeries, MAX_RULES, redirectRules } from './lib/redirects.mjs';
 import { mapQuery, mapUrls, weatherTarget } from './lib/weather.mjs';
 import { spotL, venueTrEn, cityEn, cityL, fieldEn, labelEn, nameEn, nameL, noteL, orgEn, setTranslations, timeEn, venueEn, venueL } from './lib/tr-en.mjs';
@@ -285,6 +286,10 @@ function nextWeekendDays(today) {
   while (weekday(d) !== 6) d = addDays(d, 1);
   return upcomingWeekend(d);
 }
+function seasonalLink(ctx, lang) {
+  const c = SEASON[lang];
+  return `<p class="pov-links seasonal-link"><a href="/seasonal/">${esc(c.link)}（${esc(c.linkSub(ctx.seasonalCount))}） →</a></p>`;
+}
 function weekendPage(ctx, lang, which = 'this') {
   const days = which === 'next' ? nextWeekendDays(ctx.today) : upcomingWeekend(ctx.today);
   const p = P[lang].weekend;
@@ -301,7 +306,17 @@ function weekendPage(ctx, lang, which = 'this') {
   const lead = next ? t.lead.replace(lang === 'ja' ? '今週末' : 'this weekend', lang === 'ja' ? '来週末' : 'next weekend') : t.lead;
   const faqLabel = lang === 'ja' ? `${next ? '来週末' : '今週末'}（${label}）` : `${next ? 'next weekend' : 'this weekend'} (${label})`;
   const crumbs = next ? [{ href: '/weekend/', label: p.crumb }, { label: lang === 'ja' ? '来週末' : 'Next weekend' }] : [{ label: p.crumb }];
-  return listPage(lang, next ? '/weekend/next/' : '/weekend/', crumbs, title, lead, list, weekendSwitch(next ? 'next' : 'this', lang) + (next ? '' : weekendLinks(ctx, 'weekend', lang)), true, { title, description, head: listLd(title, list, lang), after: weekendFaq(list, faqLabel, lang) + weekendPrefLinks(lang, '') });
+  return listPage(lang, next ? '/weekend/next/' : '/weekend/', crumbs, title, lead, list, weekendSwitch(next ? 'next' : 'this', lang) + (next ? '' : weekendLinks(ctx, 'weekend', lang)) + seasonalLink(ctx, lang), true, { title, description, head: listLd(title, list, lang), after: weekendFaq(list, faqLabel, lang) + weekendPrefLinks(lang, '') });
+}
+
+// ---- 季節特集：/seasonal/（設定は scripts/lib/seasonal.mjs の SEASON） ----
+function seasonalPage(ctx, lang) {
+  const c = SEASON[lang];
+  const { all, wk, rest } = seasonalLists(ctx.occ, ctx.today, upcomingWeekend(ctx.today), addDays, isActive);
+  const sec = (h, l) => (l.length ? `<section class="seasonal-sec"><h2 class="sec-h">${esc(h)}</h2>${eventList(l, lang)}</section>` : '');
+  const crumbs = [{ label: c.crumb }];
+  const body = `<div class="in page">${breadcrumb(crumbs, lang)}<h1>${esc(c.h1)}</h1><p class="lead">${esc(c.lead(all.length))}</p>${all.length ? sec(c.thisWeekend, wk) + sec(c.later, rest) : `<p class="empty">${esc(c.empty)}</p>`}<p class="note"><small>${esc(c.termsNote(SEASON.terms))}</small></p></div>`;
+  return pg(lang, '/seasonal/', { title: c.title, description: c.description(all.length), body, head: (all.length ? listLd(c.h1, all, lang) : NOINDEX), keywords: c.keywords });
 }
 
 // ---- 主要都市（都道府県）の週末ページ：/weekend/13/・/weekend/13/next/ ----
@@ -1157,11 +1172,11 @@ export function buildPages({ series, occurrences, credits = [], translations = {
   const spotMapImg = (id) => Boolean(GEO[`spot-${id}`]) && existsSync(join(ROOT, 'static', 'img', 'maps', `spot-${id}.webp`));
   const ctx0 = { series, occ };
   MAP_DATA = mapData(ctx0, geo, endedIds);
-  const ctx = { hub, series, occ, past, spots, spotMapImg, spotGeo: (id) => GEO[`spot-${id}`], guideSlugs: new Set(BLOG.map((b) => b.slug)), siteUpdates: [...siteUpdates].sort((a, b) => b.date.localeCompare(a.date)), weekend: upcomingWeekend(today), today, days, credits };
+  const ctx = { seasonalCount: seasonalLists(occ, today, upcomingWeekend(today), addDays, isActive).all.length, hub, series, occ, past, spots, spotMapImg, spotGeo: (id) => GEO[`spot-${id}`], guideSlugs: new Set(BLOG.map((b) => b.slug)), siteUpdates: [...siteUpdates].sort((a, b) => b.date.localeCompare(a.date)), weekend: upcomingWeekend(today), today, days, credits };
   ALL_POSTS = [...BLOG.map((b) => cleanLinks(resolvePost(b, ctx), ids)), ...autoPosts.map((a) => cleanLinks(a, ids))];
   ctx.latestPosts = posts().slice(0, 3);
   // 英語が既定（/）。日本語は /ja/
-  const pages = LANGS_ORDER.flatMap((lang) => [home(ctx, lang), weekendPage(ctx, lang), weekendPage(ctx, lang, 'next'), ...weekendPrefPages(ctx, lang), calendarPage(ctx, lang), ...datePages(ctx, lang), mapPageFor(ctx, lang), ...areaPages(ctx, lang), ...kindPages(ctx, lang), ...series.filter((s) => !endedIds.has(s.id)).map((s) => seriesPage(s, ctx, lang)), ...(spots.length ? [spotIndex(ctx, lang), ...spots.map((sp) => spotPage(sp, ctx, lang))] : []), shutenPage(ctx, lang), searchPage(lang), savedPage(lang), aboutPage(ctx, lang), guidePage(lang), tipsPage(lang), ...TIPS.map((x) => columnPage(x, lang, '/tips/')), contactPage(lang), privacyPage(lang), pressPage(lang), faqPage(lang), blogIndex(lang), ...ALL_POSTS.map((b) => blogPost(b, lang)), notFound(lang)].map((pg_) => withSide(pg_, ctx, lang)));
+  const pages = LANGS_ORDER.flatMap((lang) => [home(ctx, lang), weekendPage(ctx, lang), weekendPage(ctx, lang, 'next'), seasonalPage(ctx, lang), ...weekendPrefPages(ctx, lang), calendarPage(ctx, lang), ...datePages(ctx, lang), mapPageFor(ctx, lang), ...areaPages(ctx, lang), ...kindPages(ctx, lang), ...series.filter((s) => !endedIds.has(s.id)).map((s) => seriesPage(s, ctx, lang)), ...(spots.length ? [spotIndex(ctx, lang), ...spots.map((sp) => spotPage(sp, ctx, lang))] : []), shutenPage(ctx, lang), searchPage(lang), savedPage(lang), aboutPage(ctx, lang), guidePage(lang), tipsPage(lang), ...TIPS.map((x) => columnPage(x, lang, '/tips/')), contactPage(lang), privacyPage(lang), pressPage(lang), faqPage(lang), blogIndex(lang), ...ALL_POSTS.map((b) => blogPost(b, lang)), notFound(lang)].map((pg_) => withSide(pg_, ctx, lang)));
   // ページではないファイル（RSS）
   const files = LANGS_ORDER.map((lang) => ({ path: langPath('/blog/feed.xml', lang), content: feedXml(lang) }));
   files.push({ path: '/map-data.json', content: JSON.stringify(MAP_DATA.items) });

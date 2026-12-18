@@ -322,6 +322,11 @@ ${rows ? `<nav class="wk-chips" aria-label="${esc(t.filter)}">${chips}</nav><ul 
 </div></div></section>`;
 }
 
+import { SEASON } from './seasonal.mjs';
+function renderSeasonal(ctx, lang) {
+  const c = SEASON[lang];
+  return `<section class="in seasonal-band"><a href="/seasonal/"><b>${esc(c.link)}</b> <span>${esc(c.linkSub(ctx.seasonalCount || 0))} →</span></a></section>`;
+}
 export function renderHomeBody(ctx, lang = 'ja', disclaimer = '') {
   const en = lang === 'en';
   return [
@@ -329,6 +334,7 @@ export function renderHomeBody(ctx, lang = 'ja', disclaimer = '') {
     renderCalendar(ctx, lang),
     renderCategories(lang),
     renderWeekendCols(ctx, lang),
+    renderSeasonal(ctx, lang),
     renderGuideBand(lang),
     renderNews(ctx, lang),
     en ? '' : renderVendors(ctx, lang),

@@ -1140,3 +1140,18 @@ test('hreflang の双方向と、動的な noindex：両言語の組が揃い、
   // 通常の記事・トップは index
   assert.ok(!robots(byPath.get('/')) && !robots(byPath.get('/ja/')) && !robots(byPath.get('/blog/')));
 });
+
+test('季節特集：抽出は季節の語がある開催だけ。両言語のページがあり、設定が差し替え可能', async () => {
+  const { matchesSeason, SEASON } = await import('../scripts/lib/seasonal.mjs');
+  const mk = (name, summary = '', note = '') => ({ series: { name, summary, recurrence: { text: '' } }, note });
+  assert.ok(matchesSeason(mk('○○ クリスマスマルシェ')));
+  assert.ok(matchesSeason(mk('XMAS蚤の市')));
+  assert.ok(matchesSeason(mk('骨董市', '', '年末特別開催')));
+  assert.ok(!matchesSeason(mk('桜まつりフリマ')));
+  assert.ok(matchesSeason(mk('桜まつりフリマ'), { ...SEASON, terms: ['桜'] }));
+  const real = loadData();
+  const { pages } = buildPages(real, '2026-12-18');
+  for (const path of ['/seasonal/', '/ja/seasonal/']) assert.ok(pages.some((p) => p.path === path), path);
+  const home = pages.find((p) => p.path === '/ja/');
+  assert.ok(home.body.includes('/seasonal/'));
+});
