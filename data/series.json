@@ -2199,7 +2199,8 @@
   "recurrence": {
    "type": "dates",
    "dates": [
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-20"
    ],
    "text": "主催団体の開催日程（トップページの日程）"
   },
@@ -2220,8 +2221,10 @@
    {
     "url": "http://www.frma.jp/",
     "type": "organizer",
-    "checkedAt": "2026-10-19",
-    "evidence": []
+    "checkedAt": "2026-12-19",
+    "evidence": [
+     "12/20(日)中目黒駅5分船入場"
+    ]
    },
    {
     "url": "http://www.frma.jp/hunairiba.html",
