@@ -502,7 +502,7 @@
   }
  },
  "http://www.frma.jp/hunairiba.html": {
-  "fetchedAt": "2026-12-13",
+  "fetchedAt": "2026-12-19",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Fri, 04 Dec 2026 09:24:27 GMT",
@@ -982,7 +982,7 @@
   }
  },
  "https://www.tedukuri-ichi.com/access_umekoji/": {
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-19",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3968,7 +3968,7 @@
   }
  },
  "https://www.tedukuri-ichi.com/entry_index_umekoji": {
-  "fetchedAt": "2026-12-12",
+  "fetchedAt": "2026-12-19",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
