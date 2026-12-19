@@ -7155,5 +7155,27 @@
    "checkedAt": "2026-12-19",
    "note": "運営会社の公式サイト。この作業環境から robots.txt に届かず、自動取得しない。日付は、ユーザーが公式サイトの開催スケジュールを確認して貼ったもの（日付・会場名の事実だけ）。時間・料金は未確認"
   }
+ },
+ {
+  "url": "https://804.jp/",
+  "series": [
+   "earthday-minamiosawa"
+  ],
+  "terms": {
+   "ok": null,
+   "checkedAt": "2026-12-19",
+   "note": "robots.txt・規約は未確認のため自動取得しない。日付は、サイト運営者が tmc-dx.org の開催スケジュール（公式）を確認して貼ったもの（日付・会場名の事実だけ）。時間・料金は未確認"
+  }
+ },
+ {
+  "url": "https://www.keyaki-marche.com/",
+  "series": [
+   "keyaki-no-shita-marche"
+  ],
+  "terms": {
+   "ok": null,
+   "checkedAt": "2026-12-19",
+   "note": "robots.txt・規約は未確認のため自動取得しない。日付は、サイト運営者が tmc-dx.org の開催スケジュール（公式）を確認して貼ったもの（日付・会場名の事実だけ）。時間・料金は未確認"
+  }
  }
 ]

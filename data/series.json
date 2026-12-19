@@ -23508,5 +23508,77 @@
     "evidence": []
    }
   ]
+ },
+ {
+  "id": "earthday-minamiosawa",
+  "name": "アースデイ南大沢",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "アースデイ南大沢（804.jp）",
+   "url": "https://804.jp/"
+  },
+  "venue": {
+   "name": "南大沢駅前歩道",
+   "pref": "13",
+   "city": "八王子市",
+   "cityCode": "13201"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-01-16",
+    "2027-01-17"
+   ],
+   "text": "主催者の開催スケジュールにある日（サイト運営者が公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://804.jp/",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "id": "keyaki-no-shita-marche",
+  "name": "けやきの下のマルシェ（たまアリ△タウン）",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "けやきの下のマルシェ",
+   "url": "https://www.keyaki-marche.com/"
+  },
+  "venue": {
+   "name": "たまアリ△タウン",
+   "pref": "11",
+   "city": "さいたま市"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-01-31"
+   ],
+   "text": "主催者の開催スケジュールにある日（サイト運営者が公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://www.keyaki-marche.com/",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   }
+  ]
  }
 ]

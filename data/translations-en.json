@@ -3525,6 +3525,20 @@
       "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
       "time": "To be confirmed (see the official venue page)",
       "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "earthday-minamiosawa": {
+      "name": "Earth Day Minami-Osawa",
+      "venue": "Sidewalk in front of Minami-Osawa Station",
+      "rule": "Dates in the organizer’s event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "keyaki-no-shita-marche": {
+      "name": "Keyaki no Shita Marche (Tama Arena Town)",
+      "venue": "Tama Ari Town",
+      "rule": "Dates in the organizer’s event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
     }
   },
   "organizers": {
@@ -3781,7 +3795,9 @@
     "新潟市 天寿園": "Niigata City Tenjuen",
     "せとうちみなとマルシェ": "Setouchi Minato Marche",
     "avoid avoid club（長崎県県庁舎跡地活用室の掲載）": "avoid avoid club (listed by the Nagasaki Prefecture Site Utilization Office)",
-    "古町蚤の市 実行委員会": "Furumachi Flea Market Executive Committee"
+    "古町蚤の市 実行委員会": "Furumachi Flea Market Executive Committee",
+    "アースデイ南大沢（804.jp）": "Earth Day Minami-Osawa (804.jp)",
+    "けやきの下のマルシェ": "Keyaki no Shita Marche"
   },
   "labels": {
     "問い合わせ先": "Contact",
