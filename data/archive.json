@@ -1,6 +1,156 @@
 {
- "lastDate": "2026-12-18",
+ "lastDate": "2026-12-19",
  "items": [
+  {
+   "series": "bon-dimanche-chofu-parco",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://bon.haleinc.co.jp/event/"
+  },
+  {
+   "series": "cpm-rakuraku-ichi-tajimi",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://www.cpm-gifu.jp/rakuraku/schedule/"
+  },
+  {
+   "series": "fmj-fukakita-ryokuchi",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "note": "10:00〜15:30・【にぎわい祭り】フリマ＆マルシェイベント＆グルメキッチンカー",
+   "source": "https://www.fmfm-king.com/fukakitamaturi12-19-20/"
+  },
+  {
+   "series": "fmj-yamada-ike-park",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "note": "にぎわい祭り（フリマ＆マルシェ＆キッチンカ―イベント）",
+   "source": "https://www.fmfm-king.com/yamada12-19-20/"
+  },
+  {
+   "series": "fmj-yasugawa-shinsui-park",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "note": "親水公園・にぎわいまつり",
+   "source": "https://www.fmfm-king.com/shinsui12-19-20/"
+  },
+  {
+   "series": "frma-koshigaya-shirakobato-flea",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "http://www.frma.jp/"
+  },
+  {
+   "series": "furumachi-nominoichi-kumamoto",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://furumachi-nominoichi.jp/event/"
+  },
+  {
+   "series": "kayamachi-marche",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://sainokunimarche.com/event/153"
+  },
+  {
+   "series": "lohas-park-daito-suehiro",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://lohas-park.jp/event/kiji6066/"
+  },
+  {
+   "series": "mojiko-car-boot",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://www.city.kitakyushu.lg.jp/contents/924_12034.html"
+  },
+  {
+   "series": "rbf-mem-kashiwa-apie",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://www.rbf.jp/apie.html"
+  },
+  {
+   "series": "recycler-hikarigaoka-pageant-festa-flea",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://www2.recycler.jp/sm/hall_detail.php?eventkbncode=050"
+  },
+  {
+   "series": "recycler-tokyo-international-forum-flea",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://www2.recycler.jp/sm/hall_detail.php?eventkbncode=904"
+  },
+  {
+   "series": "sainokuni-marche-koedo-terrace",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://sainokunimarche.com/event/152"
+  },
+  {
+   "series": "tama-econico-market",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://www.tama-seisokojo.or.jp/econico/market"
+  },
+  {
+   "series": "tmc-parthenon-oodoori-marche",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://tmc-dx.org/area/tamacenter_cnm.html"
+  },
+  {
+   "series": "tmc-shinjuku-chuo-park",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://tmc-dx.org/area/shinjuku.html"
+  },
+  {
+   "series": "tmc-tachikawa-keirin",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://tmc-dx.org/area/tachikawakeirin.html"
+  },
+  {
+   "series": "tmc-tamacenter-christmas-night-market",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://tmc-dx.org/area/tamacenter_cnm.html"
+  },
+  {
+   "series": "trx-oi-keibajo-tokyo-city-flea",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://trx.jp/schejule"
+  },
+  {
+   "series": "yasugi-kottou-garakuta-ichi",
+   "date": "2026-12-19",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://michinoeki-araessa.jp/8135"
+  },
   {
    "series": "ohigashisan-tedukuri-monzenichi",
    "date": "2026-12-18",
