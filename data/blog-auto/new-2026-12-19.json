@@ -1,0 +1,75 @@
+{
+ "slug": "new-2026-12-19",
+ "date": "2026-12-19",
+ "cat": "new",
+ "tags": {
+  "en": [
+   "Tokyo",
+   "flea market"
+  ],
+  "ja": [
+   "東京",
+   "フリマ"
+  ]
+ },
+ "en": {
+  "title": "New on Flea Market JP (Dec 19): 7 new listings",
+  "summary": "Markets added to the site. Each page shows the official rule and its source.",
+  "points": [
+   "7 new listings",
+   "Dates, times and venues are shown on each page as stated officially"
+  ],
+  "blocks": [
+   {
+    "h2": "Newly listed markets"
+   },
+   {
+    "ul": [
+     "[Shinjuku Central Park (Time Machine Company)](/e/tmc-shinjuku-chuo-park/): Shinjuku Ward, Shinjuku Central Park (Dates in the organizer’s (Time Machine Company) event schedule)",
+     "[Tachikawa Keirin Stadium (Time Machine Company)](/e/tmc-tachikawa-keirin/): Tachikawa City, Tachikawa Keirin Stadium (Dates in the organizer’s (Time Machine Company) event schedule)",
+     "[Parthenon Oodori Marche (Tama Center)](/e/tmc-parthenon-oodoori-marche/): Tama City, In front of Tama Center Station (Dates in the organizer’s (Time Machine Company) event schedule)",
+     "[Christmas Night Market (Tama Center)](/e/tmc-tamacenter-christmas-night-market/): Tama City, In front of Tama Center Station (Dates in the organizer’s (Time Machine Company) event schedule)",
+     "[Mama Marche (Karasuyama Ward Center Plaza)](/e/tmc-karasuyama-mama-marche/): Setagaya City, Plaza in front of Karasuyama Ward Center (Dates in the organizer’s (Time Machine Company) event schedule)",
+     "[Mama Marche (Chofu Station Event Plaza)](/e/tmc-chofu-mama-marche/): Chofu City, Event plaza in front of Chofu Station (Dates in the organizer’s (Time Machine Company) event schedule)",
+     "[Mama Marche (Soto no Mori)](/e/tmc-sotonomori-mama-marche/): Hachioji City, Soto no Mori (Dates in the organizer’s (Time Machine Company) event schedule)"
+    ]
+   },
+   {
+    "h2": "Before you go"
+   },
+   {
+    "p": "Each listing links to its page with the official source. Rules for rain and cancellations differ from market to market: see [Rain and cancellations](/blog/rain-and-cancellations/) and the [guide](/guide/). “Scheduled” dates are calculated from an official recurring rule and have not been confirmed individually."
+   }
+  ]
+ },
+ "ja": {
+  "title": "新しく載せた開催（12月19日）：7件",
+  "summary": "新しく掲載したマーケットです。公式ページのきまりと出典は、各ページにあります。",
+  "points": [
+   "新しい掲載は7件",
+   "開催日・時間・会場は、各ページに公式の記載のまま載せています"
+  ],
+  "blocks": [
+   {
+    "h2": "新しく載せたマーケット"
+   },
+   {
+    "ul": [
+     "[新宿中央公園（タイムマシーンカンパニー）](/e/tmc-shinjuku-chuo-park/)：新宿区・新宿中央公園（主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認））",
+     "[立川競輪場（タイムマシーンカンパニー）](/e/tmc-tachikawa-keirin/)：立川市・立川競輪場（主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認））",
+     "[多摩センター パルテノン大通りマルシェ](/e/tmc-parthenon-oodoori-marche/)：多摩市・多摩センター駅前（主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認））",
+     "[クリスマス ナイト マーケット（多摩センター）](/e/tmc-tamacenter-christmas-night-market/)：多摩市・多摩センター駅前（主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認））",
+     "[ママ・マルシェ（烏山区民センター前広場）](/e/tmc-karasuyama-mama-marche/)：世田谷区・烏山区民センター前広場（主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認））",
+     "[ママ・マルシェ（調布駅前イベント広場）](/e/tmc-chofu-mama-marche/)：調布市・調布駅前イベント広場（主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認））",
+     "[ママ・マルシェ（桑都の杜）](/e/tmc-sotonomori-mama-marche/)：八王子市・桑都の杜（主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認））"
+    ]
+   },
+   {
+    "h2": "お出かけの前に"
+   },
+   {
+    "p": "各開催のページに、公式の出典があります。雨天・中止の扱いはマーケットごとに違います。[雨天・中止：公式ページの書き方](/blog/rain-and-cancellations/)と[使い方](/guide/)をご覧ください。「予定」の日は、公式のきまりから計算した日で、その回の個別の確認はありません。"
+   }
+  ]
+ }
+}
