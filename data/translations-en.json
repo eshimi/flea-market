@@ -3441,6 +3441,55 @@
       "summary": "A market of antiques, second-hand goods and groceries held in an old bank building in Furumachi, Kumamoto",
       "address": "2-1 Uoyamachi, Chuo-ku, Kumamoto City",
       "access": "1 minute on foot from Gofukumachi tram stop"
+    },
+    "tmc-shinjuku-chuo-park": {
+      "name": "Shinjuku Central Park (Time Machine Company)",
+      "venue": "Shinjuku Central Park",
+      "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "tmc-tachikawa-keirin": {
+      "name": "Tachikawa Keirin Stadium (Time Machine Company)",
+      "venue": "Tachikawa Keirin Stadium",
+      "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "tmc-parthenon-oodoori-marche": {
+      "name": "Parthenon Oodori Marche (Tama Center)",
+      "venue": "In front of Tama Center Station (Parthenon Oodori)",
+      "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "tmc-tamacenter-christmas-night-market": {
+      "name": "Christmas Night Market (Tama Center)",
+      "venue": "In front of Tama Center Station (Parthenon Oodori)",
+      "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "tmc-karasuyama-mama-marche": {
+      "name": "Mama Marche (Karasuyama Ward Center Plaza)",
+      "venue": "Plaza in front of Karasuyama Ward Center",
+      "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "tmc-chofu-mama-marche": {
+      "name": "Mama Marche (Chofu Station Event Plaza)",
+      "venue": "Event plaza in front of Chofu Station",
+      "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "tmc-sotonomori-mama-marche": {
+      "name": "Mama Marche (Soto no Mori)",
+      "venue": "Soto no Mori",
+      "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
     }
   },
   "organizers": {

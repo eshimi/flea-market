@@ -7022,5 +7022,83 @@
    "checkedAt": "2026-12-11",
    "note": "robots.txt は許可（200）。利用規約のページは見つからず。日付・時間・会場・入場料の事実だけを掲載し、文章・写真は転載しない。問い合わせ先の電話番号は載せない"
   }
+ },
+ {
+  "url": "https://tmc-dx.org/area/shinjuku.html",
+  "series": [
+   "tmc-shinjuku-chuo-park"
+  ],
+  "terms": {
+   "ok": null,
+   "checkedAt": "2026-12-19",
+   "note": "運営会社の公式サイト。この作業環境から robots.txt に届かず、自動取得しない。日付は、ユーザーが公式サイトの開催スケジュールを確認して貼ったもの（日付・会場名の事実だけ）。時間・料金は未確認"
+  }
+ },
+ {
+  "url": "https://tmc-dx.org/area/tachikawakeirin.html",
+  "series": [
+   "tmc-tachikawa-keirin"
+  ],
+  "terms": {
+   "ok": null,
+   "checkedAt": "2026-12-19",
+   "note": "運営会社の公式サイト。この作業環境から robots.txt に届かず、自動取得しない。日付は、ユーザーが公式サイトの開催スケジュールを確認して貼ったもの（日付・会場名の事実だけ）。時間・料金は未確認"
+  }
+ },
+ {
+  "url": "https://tmc-dx.org/area/tamacenter_cnm.html",
+  "series": [
+   "tmc-parthenon-oodoori-marche",
+   "tmc-tamacenter-christmas-night-market"
+  ],
+  "terms": {
+   "ok": null,
+   "checkedAt": "2026-12-19",
+   "note": "運営会社の公式サイト。この作業環境から robots.txt に届かず、自動取得しない。日付は、ユーザーが公式サイトの開催スケジュールを確認して貼ったもの（日付・会場名の事実だけ）。時間・料金は未確認"
+  }
+ },
+ {
+  "url": "https://tmc-dx.org/area/parthenon_oodoori_marche.html",
+  "series": [
+   "tmc-parthenon-oodoori-marche"
+  ],
+  "terms": {
+   "ok": null,
+   "checkedAt": "2026-12-19",
+   "note": "運営会社の公式サイト。この作業環境から robots.txt に届かず、自動取得しない。日付は、ユーザーが公式サイトの開催スケジュールを確認して貼ったもの（日付・会場名の事実だけ）。時間・料金は未確認"
+  }
+ },
+ {
+  "url": "https://tmc-dx.org/area/karasuyama_mamamarche.html",
+  "series": [
+   "tmc-karasuyama-mama-marche"
+  ],
+  "terms": {
+   "ok": null,
+   "checkedAt": "2026-12-19",
+   "note": "運営会社の公式サイト。この作業環境から robots.txt に届かず、自動取得しない。日付は、ユーザーが公式サイトの開催スケジュールを確認して貼ったもの（日付・会場名の事実だけ）。時間・料金は未確認"
+  }
+ },
+ {
+  "url": "https://tmc-dx.org/area/chofu_mamamarche.html",
+  "series": [
+   "tmc-chofu-mama-marche"
+  ],
+  "terms": {
+   "ok": null,
+   "checkedAt": "2026-12-19",
+   "note": "運営会社の公式サイト。この作業環境から robots.txt に届かず、自動取得しない。日付は、ユーザーが公式サイトの開催スケジュールを確認して貼ったもの（日付・会場名の事実だけ）。時間・料金は未確認"
+  }
+ },
+ {
+  "url": "https://tmc-dx.org/area/sotonomori.html",
+  "series": [
+   "tmc-sotonomori-mama-marche"
+  ],
+  "terms": {
+   "ok": null,
+   "checkedAt": "2026-12-19",
+   "note": "運営会社の公式サイト。この作業環境から robots.txt に届かず、自動取得しない。日付は、ユーザーが公式サイトの開催スケジュールを確認して貼ったもの（日付・会場名の事実だけ）。時間・料金は未確認"
+  }
  }
 ]

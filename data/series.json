@@ -18725,7 +18725,8 @@
   "recurrence": {
    "type": "dates",
    "dates": [
-    "2026-11-22"
+    "2026-11-22",
+    "2026-12-27"
    ],
    "text": "毎月第2・第4日曜日"
   },
@@ -18741,7 +18742,7 @@
    {
     "url": "https://tmc-dx.org/area/ikuta.html",
     "type": "organizer",
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-12-19"
    }
   ]
  },
@@ -19893,7 +19894,10 @@
    "type": "dates",
    "dates": [
     "2026-11-21",
-    "2026-12-13"
+    "2026-12-13",
+    "2027-01-10",
+    "2027-02-23",
+    "2027-03-06"
    ],
    "text": "毎月1回（開催日は公式ページに一覧掲載）"
   },
@@ -19909,7 +19913,7 @@
    {
     "url": "https://www.tmc-dx.org/area/fujimori.html",
     "type": "organizer",
-    "checkedAt": "2026-11-18"
+    "checkedAt": "2026-12-19"
    }
   ]
  },
@@ -23039,6 +23043,282 @@
     "evidence": [
      "市電「呉服町」電停から徒歩1分"
     ]
+   }
+  ]
+ },
+ {
+  "id": "tmc-shinjuku-chuo-park",
+  "name": "新宿中央公園（タイムマシーンカンパニー）",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "タイムマシーンカンパニー",
+   "url": "https://tmc-dx.org/"
+  },
+  "venue": {
+   "name": "新宿中央公園",
+   "pref": "13",
+   "city": "新宿区",
+   "cityCode": "13104"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-19"
+   ],
+   "text": "主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://tmc-dx.org/area/shinjuku.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "id": "tmc-tachikawa-keirin",
+  "name": "立川競輪場（タイムマシーンカンパニー）",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "タイムマシーンカンパニー",
+   "url": "https://tmc-dx.org/"
+  },
+  "venue": {
+   "name": "立川競輪場",
+   "pref": "13",
+   "city": "立川市",
+   "cityCode": "13202"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "text": "主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://tmc-dx.org/area/tachikawakeirin.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "id": "tmc-parthenon-oodoori-marche",
+  "name": "多摩センター パルテノン大通りマルシェ",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "タイムマシーンカンパニー",
+   "url": "https://tmc-dx.org/"
+  },
+  "venue": {
+   "name": "多摩センター駅前（パルテノン大通り）",
+   "pref": "13",
+   "city": "多摩市",
+   "cityCode": "13224"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2027-01-09",
+    "2027-01-23",
+    "2027-02-13",
+    "2027-02-27",
+    "2027-03-13"
+   ],
+   "text": "主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://tmc-dx.org/area/tamacenter_cnm.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   },
+   {
+    "url": "https://tmc-dx.org/area/parthenon_oodoori_marche.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "id": "tmc-tamacenter-christmas-night-market",
+  "name": "クリスマス ナイト マーケット（多摩センター）",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "タイムマシーンカンパニー",
+   "url": "https://tmc-dx.org/"
+  },
+  "venue": {
+   "name": "多摩センター駅前（パルテノン大通り）",
+   "pref": "13",
+   "city": "多摩市",
+   "cityCode": "13224"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24"
+   ],
+   "text": "主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://tmc-dx.org/area/tamacenter_cnm.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "id": "tmc-karasuyama-mama-marche",
+  "name": "ママ・マルシェ（烏山区民センター前広場）",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "タイムマシーンカンパニー",
+   "url": "https://tmc-dx.org/"
+  },
+  "venue": {
+   "name": "烏山区民センター前広場",
+   "pref": "13",
+   "city": "世田谷区",
+   "cityCode": "13112"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27"
+   ],
+   "text": "主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://tmc-dx.org/area/karasuyama_mamamarche.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "id": "tmc-chofu-mama-marche",
+  "name": "ママ・マルシェ（調布駅前イベント広場）",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "タイムマシーンカンパニー",
+   "url": "https://tmc-dx.org/"
+  },
+  "venue": {
+   "name": "調布駅前イベント広場",
+   "pref": "13",
+   "city": "調布市",
+   "cityCode": "13208"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2027-01-23",
+    "2027-01-24"
+   ],
+   "text": "主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://tmc-dx.org/area/chofu_mamamarche.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "id": "tmc-sotonomori-mama-marche",
+  "name": "ママ・マルシェ（桑都の杜）",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "タイムマシーンカンパニー",
+   "url": "https://tmc-dx.org/"
+  },
+  "venue": {
+   "name": "桑都の杜",
+   "pref": "13",
+   "city": "八王子市",
+   "cityCode": "13201"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-01-30",
+    "2027-01-31"
+   ],
+   "text": "主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://tmc-dx.org/area/sotonomori.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
    }
   ]
  }
