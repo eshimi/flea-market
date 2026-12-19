@@ -23321,5 +23321,192 @@
     "evidence": []
    }
   ]
+ },
+ {
+  "id": "tmc-sasazuka-frente-flea",
+  "name": "フレンテ笹塚駅前広場フリーマーケット（タイムマシーンカンパニー）",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "タイムマシーンカンパニー",
+   "url": "https://tmc-dx.org/"
+  },
+  "venue": {
+   "name": "フレンテ笹塚駅前広場",
+   "pref": "13",
+   "city": "渋谷区",
+   "cityCode": "13113"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-01-09",
+    "2027-01-10",
+    "2027-02-13",
+    "2027-02-14",
+    "2027-03-13",
+    "2027-03-14"
+   ],
+   "text": "主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://tmc-dx.org/area/sasazuka.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "id": "tmc-minamiosawa-nakago-flea",
+  "name": "南大沢中郷公園フリーマーケット（タイムマシーンカンパニー）",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "タイムマシーンカンパニー",
+   "url": "https://tmc-dx.org/"
+  },
+  "venue": {
+   "name": "南大沢中郷公園",
+   "pref": "13",
+   "city": "八王子市",
+   "cityCode": "13201"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-01-11",
+    "2027-02-11",
+    "2027-03-07"
+   ],
+   "text": "主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://tmc-dx.org/area/minamiosawanakago.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "id": "tmc-setagaya-park-flea",
+  "name": "世田谷公園フリーマーケット（タイムマシーンカンパニー）",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "タイムマシーンカンパニー",
+   "url": "https://tmc-dx.org/"
+  },
+  "venue": {
+   "name": "世田谷公園",
+   "pref": "13",
+   "city": "世田谷区",
+   "cityCode": "13112"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-02-28"
+   ],
+   "text": "主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://tmc-dx.org/area/setagaya.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "id": "tmc-hikarigaoka-park-flea",
+  "name": "光が丘公園フリーマーケット（タイムマシーンカンパニー）",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "タイムマシーンカンパニー",
+   "url": "https://tmc-dx.org/"
+  },
+  "venue": {
+   "name": "光が丘公園",
+   "pref": "13",
+   "city": "練馬区",
+   "cityCode": "13120"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-03-14"
+   ],
+   "text": "主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://tmc-dx.org/area/hikarigaoka.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   }
+  ]
+ },
+ {
+  "id": "tmc-komazawa-park-flea",
+  "name": "駒沢オリンピック公園フリーマーケット（タイムマシーンカンパニー）",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "タイムマシーンカンパニー",
+   "url": "https://tmc-dx.org/"
+  },
+  "venue": {
+   "name": "駒沢オリンピック公園",
+   "pref": "13",
+   "city": "世田谷区",
+   "cityCode": "13112"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-02-07"
+   ],
+   "text": "主催者（タイムマシーンカンパニー）の開催スケジュールにある日（ユーザーが公式サイトの一覧を確認）"
+  },
+  "time": {
+   "text": "要確認（公式の個別ページで確認）"
+  },
+  "summary": "主催者の開催スケジュールに日付と会場がある催し。時間・料金などの詳細は公式の会場ページで要確認",
+  "sources": [
+   {
+    "url": "https://tmc-dx.org/area/komazawa.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-19",
+    "evidence": []
+   }
+  ]
  }
 ]

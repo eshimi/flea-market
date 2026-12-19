@@ -3490,6 +3490,41 @@
       "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
       "time": "To be confirmed (see the official venue page)",
       "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "tmc-sasazuka-frente-flea": {
+      "name": "Frente Sasazuka Station Plaza Flea Market (Time Machine Company)",
+      "venue": "Frente Sasazuka station plaza",
+      "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "tmc-minamiosawa-nakago-flea": {
+      "name": "Minamiosawa Nakago Park Flea Market (Time Machine Company)",
+      "venue": "Minamiosawa Nakago Park",
+      "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "tmc-setagaya-park-flea": {
+      "name": "Setagaya Park Flea Market (Time Machine Company)",
+      "venue": "Setagaya Park",
+      "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "tmc-hikarigaoka-park-flea": {
+      "name": "Hikarigaoka Park Flea Market (Time Machine Company)",
+      "venue": "Hikarigaoka Park",
+      "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "tmc-komazawa-park-flea": {
+      "name": "Komazawa Olympic Park Flea Market (Time Machine Company)",
+      "venue": "Komazawa Olympic Park",
+      "rule": "Dates in the organizer’s (Time Machine Company) event schedule",
+      "time": "To be confirmed (see the official venue page)",
+      "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
     }
   },
   "organizers": {
