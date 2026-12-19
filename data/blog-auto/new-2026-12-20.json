@@ -1,0 +1,65 @@
+{
+ "slug": "new-2026-12-20",
+ "date": "2026-12-20",
+ "cat": "new",
+ "tags": {
+  "en": [
+   "Tokyo",
+   "flea market"
+  ],
+  "ja": [
+   "東京",
+   "フリマ"
+  ]
+ },
+ "en": {
+  "title": "New on Flea Market JP (Dec 20): 2 new listings",
+  "summary": "Markets added to the site. Each page shows the official rule and its source.",
+  "points": [
+   "2 new listings",
+   "Dates, times and venues are shown on each page as stated officially"
+  ],
+  "blocks": [
+   {
+    "h2": "Newly listed markets"
+   },
+   {
+    "ul": [
+     "[Earth Day Minami-Osawa](/e/earthday-minamiosawa/): Hachioji City, Sidewalk in front of Minami-Osawa Station (Dates in the organizer’s event schedule)",
+     "[Keyaki no Shita Marche (Tama Arena Town)](/e/keyaki-no-shita-marche/): Saitama City, Tama Ari Town (Dates in the organizer’s event schedule)"
+    ]
+   },
+   {
+    "h2": "Before you go"
+   },
+   {
+    "p": "Each listing links to its page with the official source. Rules for rain and cancellations differ from market to market: see [Rain and cancellations](/blog/rain-and-cancellations/) and the [guide](/guide/). “Scheduled” dates are calculated from an official recurring rule and have not been confirmed individually."
+   }
+  ]
+ },
+ "ja": {
+  "title": "新しく載せた開催（12月20日）：2件",
+  "summary": "新しく掲載したマーケットです。公式ページのきまりと出典は、各ページにあります。",
+  "points": [
+   "新しい掲載は2件",
+   "開催日・時間・会場は、各ページに公式の記載のまま載せています"
+  ],
+  "blocks": [
+   {
+    "h2": "新しく載せたマーケット"
+   },
+   {
+    "ul": [
+     "[アースデイ南大沢](/e/earthday-minamiosawa/)：八王子市・南大沢駅前歩道（主催者の開催スケジュールにある日（サイト運営者が公式サイトの一覧を確認））",
+     "[けやきの下のマルシェ（たまアリ△タウン）](/e/keyaki-no-shita-marche/)：さいたま市・たまアリ△タウン（主催者の開催スケジュールにある日（サイト運営者が公式サイトの一覧を確認））"
+    ]
+   },
+   {
+    "h2": "お出かけの前に"
+   },
+   {
+    "p": "各開催のページに、公式の出典があります。雨天・中止の扱いはマーケットごとに違います。[雨天・中止：公式ページの書き方](/blog/rain-and-cancellations/)と[使い方](/guide/)をご覧ください。「予定」の日は、公式のきまりから計算した日で、その回の個別の確認はありません。"
+   }
+  ]
+ }
+}
