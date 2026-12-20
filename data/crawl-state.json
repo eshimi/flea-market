@@ -89,12 +89,12 @@
   "hash": "467025b9a547119f"
  },
  "recycler-jp-schedule": {
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-20",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 3968,
-  "hash": "c6696804781595d6",
-  "changedAt": "2026-12-19"
+  "len": 3923,
+  "hash": "77a5c1f8706804af",
+  "changedAt": "2026-12-20"
  },
  "bia-furima-go": {
   "fetchedAt": "2026-12-19",
@@ -115,12 +115,12 @@
   "changedAt": "2026-12-16"
  },
  "nihon-freemarket-kyokai-schedule": {
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-20",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 3924,
-  "hash": "8f87687f86ba08d5",
-  "changedAt": "2026-12-19"
+  "len": 3954,
+  "hash": "c396504507a68c66",
+  "changedAt": "2026-12-20"
  },
  "garagesale-top": {
   "fetchedAt": "2026-12-19",
@@ -149,15 +149,15 @@
   "changedAt": "2026-10-31"
  },
  "antique-market-58fc6b": {
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-20",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 3415,
-  "hash": "b997fd12ef2f2458",
-  "changedAt": "2026-12-17"
+  "len": 3426,
+  "hash": "1dfa9ecde1738420",
+  "changedAt": "2026-12-20"
  },
  "antique-market-a5e2ab": {
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-20",
   "httpStatus": 200,
   "failCount": 0,
   "len": 11356,
@@ -1357,7 +1357,7 @@
   "changedAt": "2026-12-19"
  },
  "t-i-forum-e350a3": {
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-20",
   "httpStatus": 200,
   "failCount": 0,
   "len": 28131,
@@ -1365,15 +1365,15 @@
   "changedAt": "2026-11-05"
  },
  "showakinen-koen-3bf349": {
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-20",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 16384,
-  "hash": "a79f649af6888d06",
-  "changedAt": "2026-12-17"
+  "len": 16402,
+  "hash": "95c9244efb1707ef",
+  "changedAt": "2026-12-20"
  },
  "showakinen-koen-b793c0": {
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-20",
   "httpStatus": 200,
   "failCount": 0,
   "len": 6702,
@@ -1417,14 +1417,14 @@
   "changedAt": "2026-12-13"
  },
  "ajinomotostadium-e8889b": {
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-20",
   "httpStatus": 200,
   "failCount": 0,
   "len": 12056,
   "hash": "48be94006fe74c68"
  },
  "ajinomotostadium-b6c6bc": {
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-20",
   "httpStatus": 200,
   "failCount": 0,
   "len": 2951,
