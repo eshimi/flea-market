@@ -1,6 +1,13 @@
 {
- "lastDate": "2026-12-20",
+ "lastDate": "2026-12-21",
  "items": [
+  {
+   "series": "tmc-tamacenter-christmas-night-market",
+   "date": "2026-12-21",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://tmc-dx.org/area/tamacenter_cnm.html"
+  },
   {
    "series": "bia-izumiyanishikobe",
    "date": "2026-12-20",
