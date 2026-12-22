@@ -57,7 +57,7 @@
   }
  },
  "https://tokyonominoichi.com/2026_autumn/outline/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -99,7 +99,7 @@
   }
  },
  "https://tokyonominoichi.com/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -109,7 +109,7 @@
   }
  },
  "https://www.city.setagaya.lg.jp/02072/10108.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"639e-6608e445ce934\"",
@@ -120,7 +120,7 @@
   }
  },
  "https://www.city.setagaya.lg.jp/02241/375.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"6552-65da5f72b6b42\"",
@@ -152,7 +152,7 @@
   }
  },
  "https://kitanotenmangu.or.jp/event/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -170,11 +170,11 @@
   }
  },
  "https://www.city.sapporo.jp/seiso/hurima.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"6d75-66291c1259eec\"",
-  "lastModified": "Mon, 14 Dec 2026 06:00:10 GMT",
+  "etag": "\"6d75-662bba99648d0\"",
+  "lastModified": "Wed, 16 Dec 2026 08:00:03 GMT",
   "mismatch": {},
   "evidenceOk": {
    "sapporo-nakajima-park-flea": true
@@ -214,9 +214,9 @@
   }
  },
  "https://www.city.suginami.tokyo.jp/s103/event/28212.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 6,
+  "failCount": 7,
   "etag": "W/\"4239-65cb49841f892\"",
   "lastModified": "Wed, 30 Sep 2026 15:02:58 GMT",
   "mismatch": {},
@@ -248,11 +248,11 @@
   }
  },
  "https://www.city.bunkyo.lg.jp/b038/p007538.html": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"4974-66173ee4db3f6\"",
-  "lastModified": "Mon, 30 Nov 2026 01:00:07 GMT",
+  "etag": "W/\"4a0a-6631954a9d82a\"",
+  "lastModified": "Sun, 20 Dec 2026 23:45:06 GMT",
   "mismatch": {},
   "evidenceOk": {
    "bunkyo-stage-eco-flea-2026-11": true
@@ -273,10 +273,10 @@
   }
  },
  "https://www.city.ota.tokyo.jp/seikatsu/sumaimachinami/kankyou/event/tamakoufea.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Wed, 16 Dec 2026 00:36:00 GMT",
+  "lastModified": "Mon, 21 Dec 2026 00:36:00 GMT",
   "mismatch": {},
   "evidenceOk": {
    "ota-tamagawa-eco-fair-2026": true
@@ -323,7 +323,7 @@
   }
  },
  "https://www.city.taito.lg.jp/kurashi/gomi/recyclekatsudo/20180808093701330.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"6e73-662a793aa0ca3\"",
@@ -335,11 +335,11 @@
   }
  },
  "https://www.city.arakawa.tokyo.jp/a025/recycle/shigen/fleamarket.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"5548-6628e671410dd\"",
-  "lastModified": "Mon, 14 Dec 2026 02:00:14 GMT",
+  "etag": "W/\"55a2-6631ec73ef5e8\"",
+  "lastModified": "Mon, 21 Dec 2026 06:15:03 GMT",
   "mismatch": {},
   "evidenceOk": {
    "venue:arakawa-park": true,
@@ -347,9 +347,9 @@
   }
  },
  "https://www.city.setagaya.lg.jp/01026/25051.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 8,
+  "failCount": 9,
   "etag": "W/\"66b0-65e975d37a3dc\"",
   "lastModified": "Sat, 24 Oct 2026 15:00:57 GMT",
   "mismatch": {},
@@ -358,11 +358,11 @@
   }
  },
  "https://www.city.setagaya.lg.jp/01028/36021.html": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"55fd-662209c20e7a0\"",
-  "lastModified": "Tue, 08 Dec 2026 15:00:58 GMT",
+  "etag": "W/\"563a-662dd9c44a21d\"",
+  "lastModified": "Fri, 18 Dec 2026 00:30:09 GMT",
   "mismatch": {},
   "evidenceOk": {
    "setagaya-funabashi-fureai-matsuri-flea-2026": true,
@@ -370,7 +370,7 @@
   }
  },
  "https://www.city.setagaya.lg.jp/01028/19856.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"5ba2-65d3a3eecdf7a\"",
@@ -384,9 +384,9 @@
   }
  },
  "https://www.city.setagaya.lg.jp/01028/19126.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 8,
+  "failCount": 9,
   "etag": "W/\"55bc-65d192565959d\"",
   "lastModified": "Mon, 05 Oct 2026 15:00:43 GMT",
   "mismatch": {},
@@ -430,7 +430,7 @@
   }
  },
  "http://www.frma.jp/akatuka.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Tue, 23 Jan 2024 03:25:44 GMT",
@@ -632,7 +632,7 @@
   }
  },
  "https://www.eko-hirobakan.jp/fujimibashi/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -679,29 +679,29 @@
   }
  },
  "https://www.chuo-kanko.or.jp/blogs/event/202609141846": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"sfr:computation:v2:5e669c98d8fcd3c7a8430d2196f7b3f1b49aa8f2f20d56cc2ed5525ac5d05d71:b87a24000af1f41bf24aa55e7082d4fc\"",
+  "etag": "\"sfr:computation:v2:f8b75eacac11f8f57d42657a1703a18ab0c87f37467deae73c4d59c83c20a614:8e34b7ca20783a390bdaf813a0aab88f\"",
   "mismatch": {},
   "evidenceOk": {
    "nihonbashi-bettara-ichi": true
   }
  },
  "https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/chikusai/20260616103208700.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Wed, 16 Dec 2026 03:00:32 GMT",
+  "lastModified": "Tue, 22 Dec 2026 08:00:32 GMT",
   "mismatch": {},
   "evidenceOk": {
    "nerima-sakuradai-chikusai-flea-2026": true
   }
  },
  "https://www.city.suginami.tokyo.jp/s033/event/29570.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 8,
+  "failCount": 9,
   "etag": "W/\"41f2-65dce3b27bd4b\"",
   "lastModified": "Wed, 14 Oct 2026 15:03:17 GMT",
   "mismatch": {},
@@ -710,9 +710,9 @@
   }
  },
  "https://www.city.toshima.lg.jp/150/2607271700.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 5,
+  "failCount": 6,
   "etag": "\"3c2f-65a609ae352e5\"",
   "lastModified": "Tue, 01 Sep 2026 00:00:22 GMT",
   "mismatch": {
@@ -724,9 +724,9 @@
   }
  },
  "https://www.city.kita.lg.jp/living/bins/1002093/1026571.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 8,
+  "failCount": 9,
   "etag": "W/\"c0be-65eb093837eed\"",
   "lastModified": "Sun, 25 Oct 2026 21:05:42 GMT",
   "mismatch": {},
@@ -736,7 +736,7 @@
   }
  },
  "https://www.city.adachi.tokyo.jp/kyoso/ku/kuse/guruguru-kiosk080424.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"4af2-65f066994b33f\"",
@@ -749,17 +749,17 @@
   }
  },
  "https://www.city.fuchu.tokyo.jp/gyosei/johokokai/koho/kohoshi/koho/reiwa8nenhakkou/r081001.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Tue, 15 Dec 2026 15:01:45 GMT",
+  "lastModified": "Tue, 22 Dec 2026 15:01:44 GMT",
   "mismatch": {},
   "evidenceOk": {
    "fuchu-oshitate-park-flea": true
   }
  },
  "https://www.city.fuchu.tokyo.jp/gyosei/johokokai/koho/kohoshi/koho/reiwa8nenhakkou/r081001.files/261001kouho_11P.txt": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Tue, 29 Sep 2026 08:09:44 GMT",
@@ -780,10 +780,10 @@
   }
  },
  "https://hino-artfestival.com/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"231-1797083299;br\"",
+  "etag": "\"280-1797688188;br\"",
   "mismatch": {
    "hino-art-festival-flea-craft": [
     "フリマ＆クラフト"
@@ -794,11 +794,11 @@
   }
  },
  "https://www.city.hino.lg.jp/kouminkan/1015477/1016167.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"481d-662b79606ad14\"",
-  "lastModified": "Wed, 16 Dec 2026 03:08:15 GMT",
+  "etag": "W/\"481d-6633a6ab89a80\"",
+  "lastModified": "Tue, 22 Dec 2026 15:13:30 GMT",
   "mismatch": {},
   "evidenceOk": {
    "hino-art-festival-flea-craft": true
@@ -829,7 +829,7 @@
   }
  },
  "https://www.earth-garden.jp/festival/83598/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -838,7 +838,7 @@
   }
  },
  "https://trx.jp/schejule": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -1013,7 +1013,7 @@
   }
  },
  "http://freemarket-go.com/shousai-osaka-028.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1035,7 +1035,7 @@
   }
  },
  "http://freemarket-go.com/shousai_hyogo_003.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -1048,7 +1048,7 @@
   }
  },
  "http://freemarket-go.com/shousai_osaka_013.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -1070,7 +1070,7 @@
   }
  },
  "http://freemarket-go.com/shousai-siga-004.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -1097,7 +1097,7 @@
   }
  },
  "http://freemarket-go.com/shousai-hyogo-009.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -1111,7 +1111,7 @@
   }
  },
  "http://freemarket-go.com/shousai-hyogo-010.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1129,7 +1129,7 @@
   }
  },
  "https://www.fmfm-king.com/amaiseki12-26/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1138,7 +1138,7 @@
   }
  },
  "https://www.fmfm-king.com/amaiseki12-27/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1147,7 +1147,7 @@
   }
  },
  "https://www.fmfm-king.com/enama11-14/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1156,7 +1156,7 @@
   }
  },
  "https://www.fmfm-king.com/apia10-31/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1201,7 +1201,7 @@
   }
  },
  "https://www.fmfm-king.com/ennara10-31-1/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1246,7 +1246,7 @@
   }
  },
  "https://www.fmfm-king.com/higashi10-20/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1255,7 +1255,7 @@
   }
  },
  "https://www.fmfm-king.com/fukuhigashi11-10/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1264,7 +1264,7 @@
   }
  },
  "https://www.fmfm-king.com/ohigashi11-16/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1273,7 +1273,7 @@
   }
  },
  "https://www.fmfm-king.com/ohigashi12-23/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1282,7 +1282,7 @@
   }
  },
  "https://www.fmfm-king.com/ohigashi1-5/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1291,7 +1291,7 @@
   }
  },
  "https://www.fmfm-king.com/fukuoka11-4/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1300,7 +1300,7 @@
   }
  },
  "https://www.fmfm-king.com/okazaki12-29-30/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1309,7 +1309,7 @@
   }
  },
  "https://www.fmfm-king.com/turu11-4/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1318,7 +1318,7 @@
   }
  },
  "https://www.fmfm-king.com/hana11-18/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1327,7 +1327,7 @@
   }
  },
  "https://www.fmfm-king.com/turu12-9/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1336,7 +1336,7 @@
   }
  },
  "https://www.fmfm-king.com/turu12-23/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1345,7 +1345,7 @@
   }
  },
  "https://www.fmfm-king.com/turimi1-5/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1354,7 +1354,7 @@
   }
  },
  "https://www.fmfm-king.com/hikone11-7-8/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1363,7 +1363,7 @@
   }
  },
  "https://www.fmfm-king.com/kenbunmaturi12-26-27/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1372,7 +1372,7 @@
   }
  },
  "https://www.fmfm-king.com/kidugawa10-31-1/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1381,7 +1381,7 @@
   }
  },
  "https://www.fmfm-king.com/notogawa10-25/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1444,7 +1444,7 @@
   }
  },
  "https://www.fmfm-king.com/sakira11-14-15/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1511,7 +1511,7 @@
   }
  },
  "https://www.fmfm-king.com/yoxtukaichi10-24/": {
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1520,7 +1520,7 @@
   }
  },
  "https://www.fmfm-king.com/yoxtukaichi11-8/": {
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1529,7 +1529,7 @@
   }
  },
  "https://www.fmfm-king.com/yoxtukaichi11-21/": {
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1538,7 +1538,7 @@
   }
  },
  "https://www.fmfm-king.com/yoxtukaichi12-12/": {
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1547,7 +1547,7 @@
   }
  },
  "https://www.fmfm-king.com/yoxtukaichi12-30/": {
-  "fetchedAt": "2026-12-19",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1686,9 +1686,9 @@
   }
  },
  "https://sunshinecity.jp/event/entry-39014.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 7,
+  "failCount": 8,
   "mismatch": {},
   "evidenceOk": {
    "sunshine-city-big-furima": true,
@@ -1696,7 +1696,7 @@
   }
  },
  "https://souq.jp/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -1746,11 +1746,11 @@
   }
  },
  "https://www.tokyo-park.or.jp/park/yoyogi/index.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"176d65fc5d05b7008ebb325adfe01699\"",
-  "lastModified": "Tue, 15 Dec 2026 09:09:11 GMT",
+  "etag": "\"a24d893437f27fe3c6791223cf535370\"",
+  "lastModified": "Tue, 22 Dec 2026 09:09:09 GMT",
   "mismatch": {},
   "evidenceOk": {
    "venue:yoyogi-park": true,
@@ -1758,7 +1758,7 @@
   }
  },
  "https://www.tokyo-park.or.jp/park/yoyogi/news/2026/8.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"fd0f6dd610397020b777b464e10cb568\"",
@@ -1769,7 +1769,7 @@
   }
  },
  "https://sunshinecity.jp/information/access_train.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1778,11 +1778,11 @@
   }
  },
  "https://www.tokyo-park.or.jp/park/hikarigaoka/index.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"0c189167e1f9769ad052c97bfdc121af\"",
-  "lastModified": "Tue, 15 Dec 2026 09:06:12 GMT",
+  "etag": "\"f8a685e86d9002f749c3cbf53eed9e51\"",
+  "lastModified": "Tue, 22 Dec 2026 09:06:14 GMT",
   "mismatch": {},
   "evidenceOk": {
    "venue:hikarigaoka-park": true
@@ -1801,7 +1801,7 @@
   }
  },
  "https://www.t-i-forum.co.jp/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1811,7 +1811,7 @@
   "lastModified": "Fri, 23 Oct 2026 07:29:27 GMT"
  },
  "https://www.showakinen-koen.jp/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1820,7 +1820,7 @@
   }
  },
  "https://www.showakinen-koen.jp/access/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1829,7 +1829,7 @@
   }
  },
  "https://www.nishiaraidaishi.or.jp/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1838,7 +1838,7 @@
   }
  },
  "https://www.nishiaraidaishi.or.jp/access/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "etag": "\"709f-64c5144e23000-gzip\"",
@@ -1849,7 +1849,7 @@
   }
  },
  "https://www.city.setagaya.lg.jp/02075/9095.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"878c-662e527aebc96\"",
@@ -1861,18 +1861,18 @@
   }
  },
  "https://www.tokyo-park.or.jp/park/kiba/index.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"f3479d2939aa6e10042f601b1372894c\"",
-  "lastModified": "Tue, 15 Dec 2026 09:09:11 GMT",
+  "etag": "\"f0e784547806ddfa266c14744afe9d6e\"",
+  "lastModified": "Tue, 22 Dec 2026 09:09:08 GMT",
   "mismatch": {},
   "evidenceOk": {
    "venue:kiba-park": true
   }
  },
  "https://www.ajinomotostadium.com/corp/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1881,7 +1881,7 @@
   }
  },
  "https://www.ajinomotostadium.com/access/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -1890,11 +1890,11 @@
   }
  },
  "https://www.city.fussa.tokyo.jp/map/kouen/1001768.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"5e07-662b794c938da\"",
-  "lastModified": "Wed, 16 Dec 2026 03:07:55 GMT",
+  "etag": "W/\"5e07-6633a56d859cc\"",
+  "lastModified": "Tue, 22 Dec 2026 15:07:56 GMT",
   "mismatch": {},
   "evidenceOk": {
    "venue:fussa-baseside-street": true
@@ -1924,7 +1924,7 @@
   }
  },
  "https://www.city.toshima.lg.jp/340/shisetsu/koen/020.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"43ec-651957f9bb123\"",
@@ -1935,11 +1935,11 @@
   }
  },
  "https://www.city.taito.lg.jp/kenchiku/hanamidori/koen/riyo.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"65eb-662b77df3c0b4\"",
-  "lastModified": "Wed, 16 Dec 2026 03:01:31 GMT",
+  "etag": "W/\"65c5-6633a417f6f8f\"",
+  "lastModified": "Tue, 22 Dec 2026 15:01:58 GMT",
   "mismatch": {
    "venue:hanakawado-park": [
     "花川戸公園（花川戸1丁目14番15号他）"
@@ -1950,7 +1950,7 @@
   }
  },
  "https://www.city.arakawa.tokyo.jp/a043/shisetsuannai/koukyoushisetsu/kouenyuuen016.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"679f-63b4859e1f4e9\"",
@@ -1976,11 +1976,11 @@
   }
  },
  "https://www.tokyo-park.or.jp/park/akatsuka/index.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"88981497949cb956354f1f454b88c412\"",
-  "lastModified": "Tue, 15 Dec 2026 09:03:11 GMT",
+  "etag": "\"2fa842d54c6b547303432086993f70b0\"",
+  "lastModified": "Tue, 22 Dec 2026 10:01:17 GMT",
   "mismatch": {},
   "evidenceOk": {
    "venue:akatsuka-park": true,
@@ -2020,7 +2020,7 @@
   }
  },
  "https://www.city.toshima.lg.jp/132/miryoku/shiru/jinja/kishimojin.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"4438-651958d848b01\"",
@@ -2031,18 +2031,18 @@
   }
  },
  "https://honmonji.jp/": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"6b15247c-a6e4\"",
-  "lastModified": "Sun, 06 Dec 2026 09:01:48 GMT",
+  "etag": "W/\"6b226a83-a98a\"",
+  "lastModified": "Wed, 16 Dec 2026 10:40:03 GMT",
   "mismatch": {},
   "evidenceOk": {
    "venue:ikegami-honmonji": true
   }
  },
  "https://honmonji.jp/outline/access.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"6978787e-692a\"",
@@ -2053,21 +2053,19 @@
   }
  },
  "https://www.city.setagaya.lg.jp/02075/9160.html": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"52bd-642c20909a494\"",
-  "lastModified": "Tue, 04 Nov 2025 10:10:02 GMT",
-  "mismatch": {
-   "setagaya-funabashi-fureai-matsuri-flea-2026": []
-  },
+  "etag": "W/\"52c3-662e52a7ad03f\"",
+  "lastModified": "Fri, 18 Dec 2026 09:30:59 GMT",
+  "mismatch": {},
   "evidenceOk": {
    "venue:kibogaoka-park": true,
-   "setagaya-funabashi-fureai-matsuri-flea-2026": false
+   "setagaya-funabashi-fureai-matsuri-flea-2026": true
   }
  },
  "https://trx.jp/faq": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Wed, 09 Dec 2026 10:25:29 GMT",
@@ -2082,8 +2080,8 @@
   }
  },
  "https://trx.jp/shopping": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 200,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Wed, 09 Dec 2026 10:25:34 GMT",
   "mismatch": {},
@@ -2118,7 +2116,7 @@
   }
  },
  "https://b-i-a.jp/reserve/osaka-bay-tower/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -2239,7 +2237,7 @@
   }
  },
  "https://b-i-a.jp/reserve/izumiyakoryo/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -2252,7 +2250,7 @@
   }
  },
  "http://furimatairiku.jp/Hanahaku/index.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"6b1f4bc2-b005\"",
@@ -2292,7 +2290,7 @@
   }
  },
  "http://furimatairiku.jp/Taharamoto/index.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"6aeaba4e-8181\"",
@@ -2305,7 +2303,7 @@
   }
  },
  "https://www.fmfm-king.com/osaka/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -2315,7 +2313,7 @@
   }
  },
  "https://tokyo-romantic.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -2330,7 +2328,7 @@
   }
  },
  "https://tmc-dx.org/area/kawagoe.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Thu, 29 Oct 2026 01:29:44 GMT",
@@ -2340,10 +2338,10 @@
   }
  },
  "https://www.rbf.jp/nittei.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"dd6dbbcacf43baa751c519bacd276472\"",
+  "etag": "W/\"a46bd09d4e56c59b7e8be7f1477d8200\"",
   "lastModified": "Sun, 25 Oct 2026 13:10:49 GMT",
   "mismatch": {
    "rbf-koshigaya-shirakobato-park": [
@@ -2409,9 +2407,9 @@
   }
  },
  "https://www.rbf.jp/kaijyou.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 51,
+  "failCount": 52,
   "etag": "\"428a-5ebc7a30b4f80\"",
   "lastModified": "Mon, 24 Oct 2022 13:19:10 GMT",
   "mismatch": {},
@@ -2447,9 +2445,9 @@
   }
  },
  "https://www.rbf.jp/chicozan.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 13,
+  "failCount": 14,
   "etag": "\"2ba8-65a6528ebc240\"",
   "lastModified": "Tue, 01 Sep 2026 05:26:25 GMT",
   "mismatch": {},
@@ -2526,9 +2524,9 @@
   }
  },
  "https://www.city.daito.lg.jp/soshiki/16/61472.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 7,
+  "failCount": 8,
   "etag": "\"710d-65f2ae6f987e1\"",
   "lastModified": "Sat, 31 Oct 2026 23:02:08 GMT",
   "mismatch": {},
@@ -2537,17 +2535,17 @@
   }
  },
  "https://www.city.hirakata.osaka.jp/0000054150.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Tue, 15 Dec 2026 15:21:45 GMT",
+  "lastModified": "Tue, 22 Dec 2026 15:21:47 GMT",
   "mismatch": {},
   "evidenceOk": {
    "hirakata-hira-eco-matsuri-flea": true
   }
  },
  "https://www.city.kashiwara.lg.jp/docs/2026072100040": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"6b0642a8-5c69\"",
@@ -2560,7 +2558,7 @@
   }
  },
  "https://www.city.ibaraki.osaka.jp/ibarakinikki/reiwahachinenn/4gatu/68845.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"6b002e9e-c46b\"",
@@ -2571,7 +2569,7 @@
   }
  },
  "https://ficbase.jp/project/nominoichi": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -2607,9 +2605,9 @@
   }
  },
  "https://www.city.himeji.lg.jp/kanko/0000034474.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 3,
+  "failCount": 4,
   "lastModified": "Tue, 24 Nov 2026 15:03:58 GMT",
   "mismatch": {},
   "evidenceOk": {
@@ -2617,9 +2615,9 @@
   }
  },
  "https://www.city.kawanishi.hyogo.jp/kurashi/1017490/midori/1014067.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 8,
+  "failCount": 9,
   "etag": "\"6f8c-65e8368b9d5c0\"",
   "lastModified": "Fri, 23 Oct 2026 15:12:31 GMT",
   "mismatch": {},
@@ -2628,7 +2626,7 @@
   }
  },
  "https://kamigamo-tedukuriichi.com/publics/index/141/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -2664,7 +2662,7 @@
   }
  },
  "https://kamigamo-tedukuriichi.com/publics/index/145/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -2689,9 +2687,9 @@
   }
  },
  "https://www.city.tatsuno.lg.jp/soshiki/1023/gyomu/1/11147.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 7,
+  "failCount": 8,
   "etag": "\"6ae8a598-12161\"",
   "lastModified": "Mon, 02 Nov 2026 15:00:40 GMT",
   "mismatch": {},
@@ -2747,7 +2745,7 @@
   }
  },
  "https://lohas-park.jp/event/kiji5935/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -2756,7 +2754,7 @@
   }
  },
  "https://lohas-park.jp/event/kiji5937/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -2783,7 +2781,7 @@
   }
  },
  "https://lohas-park.jp/event/kiji5647/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -2792,7 +2790,7 @@
   }
  },
  "https://lohas-park.jp/event/kiji5630/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -2810,7 +2808,7 @@
   }
  },
  "https://lohas-park.jp/event/kiji5799/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -2828,9 +2826,9 @@
   }
  },
  "https://lohas-park.jp/event/kiji6160/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 38,
+  "failCount": 39,
   "mismatch": {},
   "evidenceOk": {
    "lohas-park-fukinuke-marche-hyogo-eki": true
@@ -2897,7 +2895,7 @@
   }
  },
  "https://www.nagoya-info.jp/spot/detail/13/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -2916,7 +2914,7 @@
   }
  },
  "https://www.nagoya-info.jp/event/detail/695/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -2933,7 +2931,7 @@
   }
  },
  "https://suwacent.com/event/9-27%e3%81%aa%e3%82%93%e3%81%a7%e3%82%82%e5%9b%9b%e6%97%a5%e3%81%ae%e5%b8%82/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -2961,7 +2959,7 @@
   }
  },
  "https://www.city.kitakyushu.lg.jp/contents/924_12034.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -2986,13 +2984,19 @@
   }
  },
  "https://www.city.matsuyama.ehime.jp/kurashi/kurashi/seikatsu/kankyo/rikkuru_fleamarket.html": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Wed, 02 Dec 2026 06:16:02 GMT",
-  "mismatch": {},
+  "lastModified": "Mon, 21 Dec 2026 03:02:24 GMT",
+  "mismatch": {
+   "matsuyama-rikkuru-kurukuru-market": [
+    "2026年11月8日（日曜日） 10時～15時",
+    "募集は終了しました",
+    "2026年10月9日（金曜日）必着"
+   ]
+  },
   "evidenceOk": {
-   "matsuyama-rikkuru-kurukuru-market": true
+   "matsuyama-rikkuru-kurukuru-market": false
   }
  },
  "https://www.city.fukuoka.lg.jp/fukushi/k_sensin/charm/100fes_2026.html": {
@@ -3007,7 +3011,7 @@
   }
  },
  "https://pearlroad.jp/2025%E5%B9%B4%E5%BA%A6%E3%80%80%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%83%85%E5%A0%B1/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3016,7 +3020,7 @@
   }
  },
  "https://cgi.city.yokohama.lg.jp/common/event2/event_detail.html?id=64965": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3025,7 +3029,7 @@
   }
  },
  "https://www.city.yokohama.lg.jp/hodogaya/kurashi/kyodo_manabi/kyodo_shien/chiiki/r8-ho-matsuri.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"d101-65f0baa8ee477-gzip\"",
@@ -3046,7 +3050,7 @@
   }
  },
  "https://midori.city.sagamihara.kanagawa.jp/2026/08/27/5th-shiroyama-festival-20261101/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3065,7 +3069,7 @@
   }
  },
  "http://ichigoichie.moo.jp/furusato.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Thu, 10 Oct 2024 02:40:00 GMT",
@@ -3106,7 +3110,7 @@
   }
  },
  "https://www.sake3.com/event/16210": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3137,18 +3141,18 @@
   }
  },
  "https://www.town.fujikawa.yamanashi.jp/kanko/docs_kanko/2023090700245/": {
-  "fetchedAt": "2026-12-22",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"6b21e107-1210f\"",
-  "lastModified": "Wed, 16 Dec 2026 00:53:27 GMT",
+  "etag": "\"6b2a2714-121a3\"",
+  "lastModified": "Tue, 22 Dec 2026 07:30:28 GMT",
   "mismatch": {},
   "evidenceOk": {
    "fujikawa-yorimichi-asaichi": true
   }
  },
  "https://minatonichiyouasaichikai.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3157,7 +3161,7 @@
   }
  },
  "https://minatonichiyouasaichikai.com/map/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3200,31 +3204,31 @@
   }
  },
  "https://www.city.miyakonojo.miyazaki.jp/site/kanko/2764.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Wed, 16 Dec 2026 04:02:31 GMT",
+  "lastModified": "Tue, 22 Dec 2026 16:02:34 GMT",
   "mismatch": {},
   "evidenceOk": {
    "miyakonojo-yamanokuchi-yagorodon-flea": true
   }
  },
  "https://www.city.shunan.lg.jp/soshiki/48/103173.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Wed, 16 Dec 2026 03:02:51 GMT",
+  "lastModified": "Tue, 22 Dec 2026 16:03:28 GMT",
   "mismatch": {},
   "evidenceOk": {
    "shunan-kodomo-yume-matsuri-kids-flea": true
   }
  },
  "https://www.city.kochi.kochi.jp/site/kanko/chuokoen-event.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"90cc-662af251d76ad\"",
-  "lastModified": "Tue, 15 Dec 2026 17:04:01 GMT",
+  "etag": "\"90cc-66327d844c08d\"",
+  "lastModified": "Mon, 21 Dec 2026 17:04:03 GMT",
   "mismatch": {},
   "evidenceOk": {
    "kochi-chuo-park-tohoku-support-flea": true
@@ -3268,22 +3272,22 @@
   }
  },
  "https://www.city.takaoka.toyama.jp/soshiki/shiminseikatsuka/2/3/2/4/4967.html": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"6b121058-e845\"",
-  "lastModified": "Fri, 04 Dec 2026 00:59:04 GMT",
+  "etag": "\"6b25d64f-e849\"",
+  "lastModified": "Sat, 19 Dec 2026 00:56:47 GMT",
   "mismatch": {},
   "evidenceOk": {
    "takaoka-asaichi": true
   }
  },
  "https://www.city.takaoka.toyama.jp/soshiki/sangyokikakuka/2/1/6/11639.html": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"6b120e92-d0e9\"",
-  "lastModified": "Fri, 04 Dec 2026 00:51:30 GMT",
+  "etag": "\"6b25d481-d0ed\"",
+  "lastModified": "Sat, 19 Dec 2026 00:49:05 GMT",
   "mismatch": {},
   "evidenceOk": {
    "tsuginote-takaoka": true
@@ -3315,7 +3319,7 @@
   }
  },
  "https://www.koushoji.or.jp/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3324,7 +3328,7 @@
   }
  },
  "https://www.koushoji.or.jp/access/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3333,7 +3337,7 @@
   }
  },
  "https://www.koushoji.or.jp/koushoji-ichinen/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3342,41 +3346,41 @@
   }
  },
  "https://www.city.nagoya.jp/showa/miryoku/1021511/1021512/1021515.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"b86f-662b7b76d0f06\"",
-  "lastModified": "Wed, 16 Dec 2026 03:17:36 GMT",
+  "etag": "\"b7db-6633a789b0d74\"",
+  "lastModified": "Tue, 22 Dec 2026 15:17:22 GMT",
   "mismatch": {},
   "evidenceOk": {
    "venue:koushoji-yagoto": true
   }
  },
  "https://www.city.nagoya.jp/kurashi/nougyou/1015555/1015560/1034067/1015569.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"b2a9-662b794e91924\"",
-  "lastModified": "Wed, 16 Dec 2026 03:07:57 GMT",
+  "etag": "\"b215-6633a56997deb\"",
+  "lastModified": "Tue, 22 Dec 2026 15:07:52 GMT",
   "mismatch": {},
   "evidenceOk": {
    "venue:arako-kannon": true
   }
  },
  "https://www.city.nagoya.jp/nakagawa/miryoku/1022715/1022735/1022736.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"c63a-662b7ba6228d5\"",
-  "lastModified": "Wed, 16 Dec 2026 03:18:25 GMT",
+  "etag": "\"c5a6-6633a7b834a56\"",
+  "lastModified": "Tue, 22 Dec 2026 15:18:11 GMT",
   "mismatch": {},
   "evidenceOk": {
    "venue:arako-kannon": true
   }
  },
  "https://www.nittaiji.or.jp/": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 200,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Mon, 14 Dec 2026 03:43:18 GMT",
   "mismatch": {},
@@ -3385,7 +3389,7 @@
   }
  },
  "https://www.nittaiji.or.jp/14acces/index.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Mon, 14 Aug 2023 13:39:26 GMT",
@@ -3395,7 +3399,7 @@
   }
  },
  "https://www.nittaiji.or.jp/15event/index.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Thu, 22 Jan 2026 07:45:09 GMT",
@@ -3405,11 +3409,11 @@
   }
  },
  "https://www.city.nagoya.jp/chikusa/miryoku/1019354/1041345/1019387/1019394.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"d287-662b7b1b78799\"",
-  "lastModified": "Wed, 16 Dec 2026 03:16:00 GMT",
+  "etag": "\"d1f3-6633a72fd8a66\"",
+  "lastModified": "Tue, 22 Dec 2026 15:15:48 GMT",
   "mismatch": {},
   "evidenceOk": {
    "venue:nittaiji-kakuozan": true
@@ -3439,7 +3443,7 @@
   }
  },
  "https://www.pref.saitama.lg.jp/spo-navi/shisetsu/saitamaken/alnethome.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"42ec-65c8715e12b33\"",
@@ -3461,21 +3465,21 @@
   }
  },
  "https://www.city.hino.lg.jp/press/1026432/1026482.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"6422-662b794525bc4\"",
-  "lastModified": "Wed, 16 Dec 2026 03:07:47 GMT",
+  "etag": "W/\"6422-6633a692be000\"",
+  "lastModified": "Tue, 22 Dec 2026 15:13:04 GMT",
   "mismatch": {},
   "evidenceOk": {
    "hino-art-festival-flea-craft": true
   }
  },
  "https://www.city.funabashi.lg.jp/loca/location/006/p114339.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Mon, 07 Dec 2026 06:02:42 GMT",
+  "lastModified": "Mon, 21 Dec 2026 15:29:32 GMT",
   "mismatch": {},
   "evidenceOk": {
    "trx-funabashi-keibajo-flea": true
@@ -3494,10 +3498,10 @@
   }
  },
  "https://www.city.kyoto.lg.jp/kensetu/page/0000082743.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Mon, 21 Dec 2026 15:19:18 GMT",
+  "lastModified": "Tue, 22 Dec 2026 15:19:06 GMT",
   "mismatch": {},
   "evidenceOk": {
    "fmj-okazaki-park": true,
@@ -3505,7 +3509,7 @@
   }
  },
  "https://parksgreenery.city.osaka.lg.jp/article/expo_park1/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3514,7 +3518,7 @@
   }
  },
  "https://www.osakacommunity.jp/branches/hirano/access/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3532,21 +3536,21 @@
   }
  },
  "https://www.city.himeji.lg.jp/kanko/0000005715.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Tue, 15 Dec 2026 15:07:00 GMT",
+  "lastModified": "Tue, 22 Dec 2026 15:06:45 GMT",
   "mismatch": {},
   "evidenceOk": {
    "himeji-tegarayama-rakuichi-rakuza": true
   }
  },
  "https://www.city.takaoka.toyama.jp/soshiki/toshikeikakuka/2/3/1/1/2515.html": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"6b120f87-e57c\"",
-  "lastModified": "Fri, 04 Dec 2026 00:55:35 GMT",
+  "etag": "\"6b25d57b-e580\"",
+  "lastModified": "Sat, 19 Dec 2026 00:53:15 GMT",
   "mismatch": {},
   "evidenceOk": {
    "tsuginote-takaoka": true
@@ -3596,49 +3600,49 @@
   }
  },
  "https://www.city.sayama.saitama.jp/shisei/shisetsu/doubutsuen/cikozankoen/index.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Wed, 16 Dec 2026 04:02:27 GMT",
+  "lastModified": "Tue, 22 Dec 2026 16:02:29 GMT",
   "mismatch": {},
   "evidenceOk": {
    "rbf-chikozan-park-festival": true
   }
  },
  "https://www.city.osaka.lg.jp/yodogawa/page/0000435972.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Tue, 15 Dec 2026 15:07:40 GMT",
+  "lastModified": "Tue, 22 Dec 2026 15:07:16 GMT",
   "mismatch": {},
   "evidenceOk": {
    "osaka-garagesale-yodogawa": true
   }
  },
  "https://www.city.daito.lg.jp/site/iju/47784.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"a20a-662b8542d1b82\"",
-  "lastModified": "Wed, 16 Dec 2026 04:01:26 GMT",
+  "etag": "\"a20a-6633b158b053a\"",
+  "lastModified": "Tue, 22 Dec 2026 16:01:15 GMT",
   "mismatch": {},
   "evidenceOk": {
    "daito-shimin-matsuri-flea": true
   }
  },
  "https://www.city.kawanishi.hyogo.jp/shisetsu/1002994/1002995/1007387.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"7945-662b7ad33edf1\"",
-  "lastModified": "Wed, 16 Dec 2026 03:14:44 GMT",
+  "etag": "\"7945-6633a6d2d66ef\"",
+  "lastModified": "Tue, 22 Dec 2026 15:14:11 GMT",
   "mismatch": {},
   "evidenceOk": {
    "kawanishi-toshi-ryokkasai-green-flea": true
   }
  },
  "https://www.tokugawaen.aichi.jp/transportation-guide/index.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3656,10 +3660,10 @@
   }
  },
  "https://www.city.shunan.lg.jp/soshiki/48/98277.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Wed, 16 Dec 2026 04:02:29 GMT",
+  "lastModified": "Tue, 22 Dec 2026 16:03:01 GMT",
   "mismatch": {},
   "evidenceOk": {
    "shunan-kodomo-yume-matsuri-kids-flea": true
@@ -3675,7 +3679,7 @@
   }
  },
  "https://www.union.tokyo23-seisou.lg.jp/kojo/tamagawa/index.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"4602-66136bee7975f\"",
@@ -3686,7 +3690,7 @@
   }
  },
  "https://www.tsurumi-ryokuchi.jp/facility/hanamizuki.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3695,7 +3699,7 @@
   }
  },
  "https://www.ikea.com/jp/ja/stores/tokyo-bay/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3704,10 +3708,10 @@
   }
  },
  "https://www.city.osaka.lg.jp/shimin/page/0000016604.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Tue, 15 Dec 2026 15:10:38 GMT",
+  "lastModified": "Tue, 22 Dec 2026 15:10:08 GMT",
   "mismatch": {},
   "evidenceOk": {
    "osaka-garagesale-konohana": true
@@ -3733,7 +3737,7 @@
   }
  },
  "https://www.city.kitakyushu.lg.jp/contents/924_00902.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3742,11 +3746,11 @@
   }
  },
  "https://www.city.kochi.kochi.jp/soshiki/128/barrierfree-tanoshimu.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"a6db-662af23b87fdd\"",
-  "lastModified": "Tue, 15 Dec 2026 17:03:38 GMT",
+  "etag": "\"a6db-66327d6e60f35\"",
+  "lastModified": "Mon, 21 Dec 2026 17:03:40 GMT",
   "mismatch": {},
   "evidenceOk": {
    "kochi-chuo-park-tohoku-support-flea": true
@@ -3794,10 +3798,10 @@
   }
  },
  "https://www.city.inazawa.aichi.jp/0000002801.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Wed, 16 Dec 2026 03:06:38 GMT",
+  "lastModified": "Tue, 22 Dec 2026 15:06:34 GMT",
   "mismatch": {},
   "evidenceOk": {
    "yuyu-marche-inazawa-kinro-fukushi-kaikan": true
@@ -3822,7 +3826,7 @@
   }
  },
  "https://tokyo-romantic.com/access/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -3831,20 +3835,20 @@
   }
  },
  "https://www.city.osaka.lg.jp/kankyo/page/0000009981.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Tue, 15 Dec 2026 15:16:26 GMT",
+  "lastModified": "Tue, 22 Dec 2026 15:15:40 GMT",
   "mismatch": {},
   "evidenceOk": {
    "osaka-garagesale-higashiyodogawa": true
   }
  },
  "https://www.city.osaka.lg.jp/taisho/page/0000077091.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Tue, 15 Dec 2026 15:05:35 GMT",
+  "lastModified": "Tue, 22 Dec 2026 15:05:16 GMT",
   "mismatch": {},
   "evidenceOk": {
    "osaka-garagesale-taisho": true
@@ -3902,9 +3906,9 @@
   }
  },
  "https://www.rbf.jp/loppis.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 14,
+  "failCount": 15,
   "etag": "\"34ef-65e8b51cb3180\"",
   "lastModified": "Sat, 24 Oct 2026 00:38:46 GMT",
   "mismatch": {},
@@ -3930,7 +3934,7 @@
   }
  },
  "https://www.union.tokyo23-seisou.lg.jp/kojo/tamagawa/documents/tamagawadayori47.pdf": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"8da4d-659fc048e11ae\"",
@@ -3972,7 +3976,7 @@
   }
  },
  "https://www.eko-hirobakan.jp/fujimibashi/pdf/freemarket_20260401.pdf": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"45c72-64e4e142a5c40\"",
@@ -3992,7 +3996,7 @@
   }
  },
  "https://koenjifes.jp/2026/aozorakoten/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4001,10 +4005,10 @@
   }
  },
  "https://aozorakoten.com/participants": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Sat, 12 Dec 2026 20:34:53 GMT",
+  "lastModified": "Mon, 21 Dec 2026 07:53:49 GMT",
   "mismatch": {}
  },
  "https://cultune.org/cultune-entry.html": {
@@ -4078,13 +4082,13 @@
   "mismatch": {}
  },
  "https://spring.walkerplus.com/gw/detail_e/ar0313e580206/data.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {}
  },
  "http://freemarket-go.com/shousai_osaka_003.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4093,11 +4097,11 @@
   }
  },
  "http://furimatairiku.jp/": {
-  "fetchedAt": "2026-12-22",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"6b1f4cd4-c7ea\"",
-  "lastModified": "Mon, 14 Dec 2026 01:56:36 GMT",
+  "etag": "W/\"6b2a062b-c7a5\"",
+  "lastModified": "Tue, 22 Dec 2026 05:10:03 GMT",
   "mismatch": {},
   "evidenceOk": {
    "furimatairiku-hanahaku-tsurumi": true,
@@ -4107,7 +4111,7 @@
   }
  },
  "http://furimatairiku.jp/Agreement/index.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"6a62c588-c131\"",
@@ -4121,9 +4125,9 @@
   }
  },
  "https://www.rbf.jp/shirakobato.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 17,
+  "failCount": 18,
   "etag": "\"4dc5-5f5decbb90b40\"",
   "lastModified": "Wed, 01 Mar 2023 23:08:53 GMT",
   "mismatch": {},
@@ -4154,9 +4158,9 @@
   }
  },
  "https://www.city.osaka.lg.jp/kankyo/page/0000687560.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 5,
+  "failCount": 6,
   "lastModified": "Fri, 13 Nov 2026 15:16:54 GMT",
   "mismatch": {},
   "evidenceOk": {
@@ -4164,9 +4168,9 @@
   }
  },
  "https://www.city.osaka.lg.jp/kankyo/page/0000576497.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 5,
+  "failCount": 6,
   "lastModified": "Sat, 14 Nov 2026 15:16:35 GMT",
   "mismatch": {},
   "evidenceOk": {
@@ -4230,7 +4234,7 @@
   }
  },
  "https://kamigamo-tedukuriichi.com/publics/index/78/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4272,7 +4276,7 @@
   }
  },
  "https://lohas-park.jp/faq/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4290,7 +4294,7 @@
   }
  },
  "https://pearlroad.jp/antiquefair/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4299,7 +4303,7 @@
   }
  },
  "http://pearlroad.jp/wp/wp-content/uploads/2018/04/kaisaigaiyou.pdf": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Fri, 06 Apr 2018 10:27:28 GMT",
@@ -4355,7 +4359,7 @@
   }
  },
  "https://lohasfesta.jp/tokyo/about": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -4369,7 +4373,7 @@
   }
  },
  "https://umitakasai-kaiyo.net/%e3%81%86%e3%81%bf%e3%81%9f%e3%81%8b%e3%83%9e%e3%83%ab%e3%82%b7%e3%82%a7-3/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4378,7 +4382,7 @@
   }
  },
  "http://www.miyakomatsuri.com/furima.php": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4387,7 +4391,7 @@
   }
  },
  "https://gs.tmu.ac.jp/activities/miyako.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4396,7 +4400,7 @@
   }
  },
  "https://lohasfesta.jp/tokyo": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4405,7 +4409,7 @@
   }
  },
  "https://umitakasai-kaiyo.net/%e9%96%8b%e5%82%ac%e6%a6%82%e8%a6%81%e3%83%bb%e3%82%a2%e3%82%af%e3%82%bb%e3%82%b9/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4414,7 +4418,7 @@
   }
  },
  "http://www.miyakomatsuri.com/access.php": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4450,7 +4454,7 @@
   }
  },
  "https://www.higashiginza-area.com/event/%E3%80%8C%E6%9D%B1%E9%8A%80%E5%BA%A7%E3%83%A2%E3%83%80%E3%83%B3%E3%82%B7%E3%83%83%E3%82%AF%E3%83%9E%E3%83%BC%E3%82%B1%E3%83%83%E3%83%88%E3%80%8D%E9%96%8B%E5%82%AC%EF%BC%81-2/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4468,9 +4472,9 @@
   }
  },
  "https://ooi20261107.peatix.com/": {
-  "fetchedAt": "2026-12-22",
-  "httpStatus": 0,
-  "failCount": 1,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
+  "failCount": 0,
   "mismatch": {},
   "evidenceOk": {
    "trx-oi-keibajo-tokyo-city-flea": true
@@ -4495,7 +4499,7 @@
   }
  },
  "https://kitaku20261101.peatix.com/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4514,7 +4518,7 @@
   }
  },
  "https://nakano20261103.peatix.com": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4523,7 +4527,7 @@
   }
  },
  "https://ooi20261108.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4532,9 +4536,9 @@
   }
  },
  "https://ooi20261101.peatix.com/": {
-  "fetchedAt": "2026-12-22",
-  "httpStatus": 0,
-  "failCount": 1,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
+  "failCount": 0,
   "mismatch": {},
   "evidenceOk": {
    "trx-oi-keibajo-tokyo-city-flea": true
@@ -4550,16 +4554,16 @@
   }
  },
  "https://ooi20261114.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 0,
-  "failCount": 1,
+  "failCount": 2,
   "mismatch": {},
   "evidenceOk": {
    "trx-oi-keibajo-tokyo-city-flea": true
   }
  },
  "https://ooi20261115.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4568,7 +4572,7 @@
   }
  },
  "https://ooi20261121.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4577,7 +4581,7 @@
   }
  },
  "https://ooi20261122.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4586,7 +4590,7 @@
   }
  },
  "https://ooi20261123.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4595,7 +4599,7 @@
   }
  },
  "https://ooi20261128.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4604,7 +4608,7 @@
   }
  },
  "https://ooi20261129.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4613,16 +4617,16 @@
   }
  },
  "https://ooi20261205.peatix.com/": {
-  "fetchedAt": "2026-12-22",
-  "httpStatus": 200,
-  "failCount": 0,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 0,
+  "failCount": 1,
   "mismatch": {},
   "evidenceOk": {
    "trx-oi-keibajo-tokyo-city-flea": true
   }
  },
  "https://ooi20261206.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4631,7 +4635,7 @@
   }
  },
  "https://ooi20261212.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4640,7 +4644,7 @@
   }
  },
  "https://ooi20261213.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4649,7 +4653,7 @@
   }
  },
  "https://ooi20261219.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4658,7 +4662,7 @@
   }
  },
  "https://ooi20261220.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4667,7 +4671,7 @@
   }
  },
  "https://ooi20261226.peatix.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4676,9 +4680,9 @@
   }
  },
  "https://ooi20261227.peatix.com/": {
-  "fetchedAt": "2026-12-22",
-  "httpStatus": 0,
-  "failCount": 1,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
+  "failCount": 0,
   "mismatch": {},
   "evidenceOk": {
    "trx-oi-keibajo-tokyo-city-flea": true
@@ -4739,7 +4743,7 @@
   }
  },
  "https://nakano20270117.peatix.com/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4748,7 +4752,7 @@
   }
  },
  "https://toc20270103.peatix.com/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4757,7 +4761,7 @@
   }
  },
  "https://nakano20270116.peatix.com/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4766,9 +4770,9 @@
   }
  },
  "https://www.city.tachikawa.lg.jp/event/e-moyooshi/1025473.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 5,
+  "failCount": 6,
   "etag": "W/\"c4b4-66029d45fbda9\"",
   "lastModified": "Fri, 13 Nov 2026 15:10:33 GMT",
   "mismatch": {},
@@ -4777,7 +4781,7 @@
   }
  },
  "https://senzokudori.com/event/8392/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4786,7 +4790,7 @@
   }
  },
  "https://designfesta.com/about/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4795,7 +4799,7 @@
   }
  },
  "http://www.poppo.jp/event_poppo/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -4803,6 +4807,7 @@
     "ぽっぽ町田蚤の市",
     "開催日:2026年11月14日（土）・15日（日）",
     "時間：10：00〜17：00（※小雨開催）",
+    "場所：ぽっぽ町田 屋外広場・ピロティ",
     "骨董品、アンティーク、生活雑貨、和服、洋服、陶磁器、食器、レコード、雑貨、キッチンウェアetc…",
     "お問合せ先 ぽっぽ町田蚤の市実行委員会"
    ]
@@ -4812,7 +4817,7 @@
   }
  },
  "http://www.shinjuku-rc.org/nishiwaseda/furima.htm": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"159c-6618995172600\"",
@@ -4825,7 +4830,7 @@
   }
  },
  "https://www.city.ashikaga.tochigi.jp/living/000955/000960/p003477.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4834,10 +4839,10 @@
   }
  },
  "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/chiikishimin/13chikudantai/niigata/niigatachikufesta.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"a5b5-66047896c80dc-gzip\"",
+  "etag": "\"a5b5-66047896c552d-gzip\"",
   "lastModified": "Sun, 15 Nov 2026 02:37:04 GMT",
   "mismatch": {},
   "evidenceOk": {
@@ -4845,9 +4850,9 @@
   }
  },
  "https://www.city.asaka.lg.jp/soshiki/43/utikofleama.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 404,
-  "failCount": 5,
+  "failCount": 6,
   "lastModified": "Sat, 14 Nov 2026 15:01:23 GMT",
   "mismatch": {},
   "evidenceOk": {
@@ -4890,7 +4895,7 @@
   }
  },
  "http://www.shinjuku-rc.org/nishiwaseda/event/e_news.htm": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"1c06-66189f5a66300\"",
@@ -4922,7 +4927,7 @@
   }
  },
  "http://freemarket-go.com/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4932,7 +4937,7 @@
   }
  },
  "https://www.fmfm-king.com/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -4944,7 +4949,7 @@
   }
  },
  "https://lohas-park.jp/event/kiji6263/": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -5019,11 +5024,11 @@
   }
  },
  "https://www.nadeshikofurima.com/ohigasisan.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"4db1-662ac0722a7c4\"",
-  "lastModified": "Tue, 15 Dec 2026 13:20:53 GMT",
+  "etag": "\"4db1-663027d4ecf05\"",
+  "lastModified": "Sat, 19 Dec 2026 20:30:03 GMT",
   "mismatch": {},
   "evidenceOk": {
    "nadeshiko-ohigashisan-flea": true
@@ -5065,10 +5070,10 @@
   }
  },
  "https://vintage-artisan-market.com/en": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"14pidonblca1h4x\"",
+  "etag": "W/\"yyrnk6kt901h4x\"",
   "mismatch": {
    "shibuya-vintage-artisan-market": [
     "Saturday, 28 November 2026",
@@ -5154,7 +5159,7 @@
   }
  },
  "https://vintagemarket.jp/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -5178,7 +5183,7 @@
   }
  },
  "https://www.shitennoji.or.jp/access.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -5187,7 +5192,7 @@
   }
  },
  "https://www.tsurumi-ryokuchi.jp/facility.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -5196,7 +5201,7 @@
   }
  },
  "https://nagaipark.com/events/000398": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -5206,7 +5211,7 @@
   "lastModified": "Tue, 08 Dec 2026 22:01:22 GMT"
  },
  "https://www.ikea.com/jp/ja/stores/tsuruhama/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -5219,7 +5224,7 @@
   }
  },
  "https://www.tsurumi-ryokuchi.jp/access.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -5228,21 +5233,21 @@
   }
  },
  "https://nagaipark.com/access/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Wed, 16 Dec 2026 00:58:59 GMT",
+  "lastModified": "Wed, 16 Dec 2026 04:13:39 GMT",
   "mismatch": {},
   "evidenceOk": {
    "venue:nagai-park": true
   }
  },
  "http://flma.jp/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"10989-6628de3249440\"",
-  "lastModified": "Mon, 14 Dec 2026 01:23:21 GMT",
+  "etag": "\"10a84-662f4f29b48a4\"",
+  "lastModified": "Sat, 19 Dec 2026 04:20:42 GMT",
   "mismatch": {
    "milk-akebonoyama-park-flea": [],
    "milk-kashiwanoha-park-flea": []
@@ -5273,8 +5278,8 @@
   }
  },
  "http://flma.jp/ground_kashiwa.html": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 200,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 304,
   "failCount": 0,
   "etag": "\"3702-6628de333d680\"",
   "lastModified": "Mon, 14 Dec 2026 01:23:22 GMT",
@@ -5284,7 +5289,7 @@
   }
  },
  "https://kodomonokuni.org/event_topics/detail.html?id=50": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -5317,8 +5322,8 @@
   }
  },
  "http://flma.jp/akebono.html": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 200,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 304,
   "failCount": 0,
   "etag": "\"ccc-6628de333d680\"",
   "lastModified": "Mon, 14 Dec 2026 01:23:22 GMT",
@@ -5343,7 +5348,7 @@
   }
  },
  "https://www.apitakanazawabunko.com/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"5f12-660fb8566a933\"",
@@ -5354,12 +5359,17 @@
   }
  },
  "https://r-kyokai.com/sp/pref.php?prefid=9": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
-  "mismatch": {},
+  "mismatch": {
+   "ito-yokado-kawasaki-oda-flea": [
+    "イトーヨーカドー川崎店・屋上駐車場",
+    "悪天候時「５階駐車場：決行」"
+   ]
+  },
   "evidenceOk": {
-   "ito-yokado-kawasaki-oda-flea": true
+   "ito-yokado-kawasaki-oda-flea": false
   }
  },
  "http://flma.jp/ground_kazo.html": {
@@ -5459,8 +5469,8 @@
   }
  },
  "https://www.fuji-kousya.jp/park/topics/img_event/24-1.pdf": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 200,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 304,
   "failCount": 0,
   "etag": "\"6b21db77-3c428\"",
   "lastModified": "Wed, 16 Dec 2026 00:29:43 GMT",
@@ -5472,12 +5482,12 @@
   }
  },
  "http://simizufmc.a.la9.jp/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 403,
-  "failCount": 3
+  "failCount": 4
  },
  "https://furima-s.com/kaijouannai/tokorozawa.htm": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"136b-6100475a62400\"",
@@ -5521,7 +5531,7 @@
   }
  },
  "https://shizuokashi-sk.com/free/freemarket": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -5532,7 +5542,7 @@
   }
  },
  "https://www.shizuoka4r.jp/nishigaya/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -5552,7 +5562,7 @@
   }
  },
  "https://www.uny.co.jp/shop/single.php?shop_id=99999185": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -5561,19 +5571,21 @@
   }
  },
  "http://www.hm.aitai.ne.jp/~ma-shi-s/profile4018.html": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Sat, 05 Dec 2026 06:15:46 GMT",
+  "lastModified": "Sat, 19 Dec 2026 20:16:20 GMT",
   "mismatch": {
-   "kitty-mashis-bigrib-mikawaanjo-flea": []
+   "kitty-mashis-bigrib-mikawaanjo-flea": [
+    "１２月 ２日（水）"
+   ]
   },
   "evidenceOk": {
    "kitty-mashis-bigrib-mikawaanjo-flea": false
   }
  },
  "https://shizuokashi-sk.com/info/6908177": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -5598,7 +5610,7 @@
   }
  },
  "https://www.kobe-frema.com/wordpress/rokkenmiti/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -5619,7 +5631,7 @@
   }
  },
  "https://sites.google.com/view/holidayplanning": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -5632,11 +5644,11 @@
   }
  },
  "https://kitte-museum.jp/otegami/": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 304,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"bba2-6606fa33f3f2c\"",
-  "lastModified": "Tue, 17 Nov 2026 02:27:36 GMT",
+  "etag": "\"b52e-662e33c57d245\"",
+  "lastModified": "Fri, 18 Dec 2026 07:12:49 GMT",
   "mismatch": {},
   "evidenceOk": {
    "otegami-flea-kitte-museum": true
@@ -5654,7 +5666,7 @@
   }
  },
  "http://furimanet.com/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "etag": "\"66a2-66163eb716e00-gzip\"",
@@ -5667,7 +5679,7 @@
   }
  },
  "https://www.fmhikone.jp/sumple/4367/": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {
@@ -5710,7 +5722,7 @@
   }
  },
  "https://www.city.hikari.lg.jp/soshiki/3/kankyo_jigyo/recycle/threer/2325.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"6b271e50-1a85f\"",
@@ -5732,7 +5744,7 @@
   }
  },
  "http://furimanet.com/alpkouen.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "etag": "\"2c54-660bc48194e00-gzip\"",
@@ -5780,7 +5792,7 @@
   }
  },
  "https://wild1-isi.com/free.html": {
-  "fetchedAt": "2026-12-16",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Mon, 30 Nov 2026 23:24:54 GMT",
@@ -5805,9 +5817,9 @@
   }
  },
  "https://mizube-plaza.co.jp/events/sample-events1/": {
-  "fetchedAt": "2026-12-16",
-  "httpStatus": 200,
-  "failCount": 0,
+  "fetchedAt": "2026-12-23",
+  "httpStatus": 404,
+  "failCount": 1,
   "mismatch": {},
   "evidenceOk": {
    "mizube-plaza-kamoto-flea": true
@@ -5852,7 +5864,7 @@
   }
  },
  "https://mitsui-shopping-park.com/urban/akasakabiztower-sd/event/3264466.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 200,
   "failCount": 0,
   "mismatch": {},
@@ -5944,7 +5956,7 @@
   }
  },
  "https://www.city.tokushima.tokushima.jp/multilingual/english_portal/tourism_culture/city_markets/citymarkets.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Thu, 17 Dec 2026 15:02:25 GMT",
@@ -6081,7 +6093,7 @@
   }
  },
  "https://www.pref.nagasaki.jp/events/53714.html": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-23",
   "httpStatus": 304,
   "failCount": 0,
   "etag": "\"dcb3-65d5f4c8849a4\"",
