@@ -3574,6 +3574,36 @@
       "summary": "An antique market held every month right outside Yamato Station ticket gates",
       "address": "1-1-1 Yamatohigashi, Yamato City, Kanagawa",
       "access": "Right outside the ticket gates of Odakyu Enoshima Line / Sotetsu Line Yamato Station (0 min on foot)"
+    },
+    "nojima-mall-yokosuka-furima-marche": {
+      "name": "Nojima Mall Flea Marche",
+      "venue": "Nojima Mall Yokosuka",
+      "rule": "Held monthly (dates announced in the official news)",
+      "time": "10:00–13:00",
+      "admission": "The swap meet is free to join (bring 1 or more items and take home up to 4)",
+      "fee": "500 yen",
+      "apply": "Apply by email (see the official news)",
+      "summary": "A monthly flea market and swap meet at Nojima Mall Yokosuka"
+    },
+    "umikaze-park-new-year-market": {
+      "name": "New Year Market at Umikaze Park",
+      "venue": "Umikaze Park",
+      "rule": "Sunday, January 17, 2027",
+      "time": "11:00–16:00",
+      "rain": "Cancelled in rain",
+      "notes": "Free hot soup, free workshops and a Japanese drum performance",
+      "fee": "1,000 yen for hand-carry stalls (2,000 yen for food trucks); 2 m × 2 m plots",
+      "apply": "Apply by email (see the official news)",
+      "summary": "A New Year market at Umikaze Park with food trucks, handmade goods and flea stalls"
+    },
+    "naritasan-kawagoe-betsuin-nominoichi": {
+      "name": "Naritasan Kawagoe Betsuin Flea Market (28th of every month, the temple's Fudo-sama festival day)",
+      "venue": "Special venue within the grounds of Naritasan Kawagoe Betsuin",
+      "rule": "28th of every month (Fudo-sama festival day)",
+      "time": "From 6:00 (early morning) to around 2:00 pm (14:00)",
+      "notes": "Parking is not available on the day",
+      "summary": "A flea market held in a special venue in the temple grounds on the monthly festival day of Fudo-sama. Mainly used clothing and antiques; about 100 stalls",
+      "address": "9-2 Kubocho, Kawagoe City, Saitama"
     }
   },
   "organizers": {
@@ -3834,7 +3864,9 @@
     "アースデイ南大沢（804.jp）": "Earth Day Minami-Osawa (804.jp)",
     "けやきの下のマルシェ": "Keyaki no Shita Marche",
     "いい街ちばフリーマーケット運営委員会": "Iimachi Chiba Flea Market Organizing Committee",
-    "神奈川やまと古民具骨董市実行委員会": "Kanagawa Yamato Antique Market Executive Committee"
+    "神奈川やまと古民具骨董市実行委員会": "Kanagawa Yamato Antique Market Executive Committee",
+    "ノジマモール横須賀": "Nojima Mall Yokosuka",
+    "成田山川越別院": "Naritasan Kawagoe Betsuin"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -4096,7 +4128,8 @@
     "今治市": "Imabari City",
     "長崎市": "Nagasaki City",
     "熊本市中央区": "Chuo Ward, Kumamoto",
-    "海老名市": "Ebina City"
+    "海老名市": "Ebina City",
+    "横須賀市": "Yokosuka City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",

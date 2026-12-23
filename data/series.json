@@ -23813,5 +23813,172 @@
     ]
    }
   ]
+ },
+ {
+  "id": "nojima-mall-yokosuka-furima-marche",
+  "name": "ノジマモールフリマルシェ",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "ノジマモール横須賀",
+   "url": "https://www.nojimamall.com/"
+  },
+  "venue": {
+   "name": "ノジマモール横須賀",
+   "pref": "14",
+   "city": "横須賀市",
+   "cityCode": "14201"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2026-12-26",
+    "2027-01-08",
+    "2027-01-23",
+    "2027-01-31"
+   ],
+   "text": "毎月開催（公式の新着情報で日付を発表）"
+  },
+  "time": {
+   "text": "10:00〜13:00",
+   "start": "10:00",
+   "end": "13:00"
+  },
+  "visitor": {
+   "admission": "物々交換会は参加費無料（1点以上の持込で4点まで持ち帰り可）"
+  },
+  "exhibitor": {
+   "fee": "500円",
+   "apply": "メールで申込み（公式の新着情報に記載）"
+  },
+  "summary": "ノジマモール横須賀で毎月開かれるフリーマーケットと物々交換会",
+  "sources": [
+   {
+    "url": "https://www.nojimamall.com/event/detail/id=438",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "日時：12月4日（金）・26日（土） 10：00-13：00",
+     "場所： ノジマモール横須賀",
+     "出店料： 500円",
+     "毎月開催のフリーマーケット"
+    ]
+   },
+   {
+    "url": "https://www.nojimamall.com/event/detail/id=442",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "日時：1月8日（金）・23日（土）・31日（日） 10：00-13：00",
+     "出店料： 500円"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "umikaze-park-new-year-market",
+  "name": "ニューイヤーマーケット＠うみかぜ公園",
+  "kinds": [
+   "flea",
+   "handmade"
+  ],
+  "organizer": {
+   "name": "ノジマモール横須賀",
+   "url": "https://www.nojimamall.com/"
+  },
+  "venue": {
+   "name": "うみかぜ公園",
+   "pref": "14",
+   "city": "横須賀市",
+   "cityCode": "14201"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-01-17"
+   ],
+   "text": "2027年1月17日（日）"
+  },
+  "time": {
+   "text": "11:00〜16:00",
+   "start": "11:00",
+   "end": "16:00"
+  },
+  "visitor": {
+   "rain": "雨天中止",
+   "notes": "無料のあったかスープ配布・無料のワークショップ・和太鼓の演奏会あり"
+  },
+  "exhibitor": {
+   "fee": "手持ち出店1,000円（キッチンカー2,000円）。区画 2m×2m",
+   "apply": "メールで申込み（公式の新着情報に記載）"
+  },
+  "summary": "キッチンカー・ハンドメイド・フリマが集まる、うみかぜ公園のニューイヤーマーケット",
+  "sources": [
+   {
+    "url": "https://www.nojimamall.com/event/detail/id=443",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "2027年1月17日（日）うみかぜ公園にて、ニューイヤーマーケットを開催",
+     "日時 2027年1月17日（日）11：00 - 16：00",
+     "会場 うみかぜ公園 ※雨天中止",
+     "手持ち出店1,000円",
+     "キッチンカー、ハンドメイド、フリマが大集合"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "naritasan-kawagoe-betsuin-nominoichi",
+  "name": "成田山川越別院 蚤の市（毎月28日・お不動様の御縁日）",
+  "kinds": [
+   "nomi"
+  ],
+  "organizer": {
+   "name": "成田山川越別院",
+   "url": "https://kawagoe-naritasan.or.jp/?page_id=608"
+  },
+  "venue": {
+   "name": "成田山川越別院 境内の特設会場",
+   "pref": "11",
+   "city": "川越市",
+   "cityCode": "11201",
+   "address": "埼玉県川越市久保町9-2"
+  },
+  "recurrence": {
+   "type": "monthly-day",
+   "days": [
+    28
+   ],
+   "text": "毎月28日（お不動様の御縁日）"
+  },
+  "time": {
+   "text": "早朝6時〜午後2時頃まで",
+   "start": "06:00",
+   "end": "14:00"
+  },
+  "visitor": {
+   "notes": "当日は駐車場を利用できません"
+  },
+  "scale": {
+   "stalls": 100,
+   "quote": "約100店ほどの出店"
+  },
+  "summary": "お不動様の御縁日に、境内の特設会場で開かれる蚤の市。古着・骨董品などが中心で、約100店ほどの出店",
+  "sources": [
+   {
+    "url": "https://kawagoe-naritasan.or.jp/?page_id=608",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "毎月28日は、お不動様の御縁日です",
+     "ご縁日には境内の特設会場にて蚤の市が行われます",
+     "約100店ほどの出店",
+     "早朝6時〜午後2時頃まで",
+     "埼玉県川越市久保町9-2"
+    ]
+   }
+  ]
  }
 ]
