@@ -3551,6 +3551,29 @@
       "fee": "3,000 yen per stall (2.5 m wide × 2 m deep)",
       "summary": "A flea market held around Chiba Ginza Street with traffic closed. 150 stalls are offered",
       "address": "Chuo, Chuo-ku, Chiba City"
+    },
+    "ebina-station-west-plaza-flea": {
+      "name": "Ebina Station West Plaza Flea Market (in front of LaLaport Ebina)",
+      "venue": "Ebina Station West Central Plaza (in front of LaLaport Ebina)",
+      "rule": "Dates announced by the organizer",
+      "time": "10:00–15:00",
+      "rain": "Cancelled in rain; no rain date",
+      "fee": "3,000 yen per booth, paid on the day (3 m wide × 1.5 m deep)",
+      "notes": "Hand-carry vendors only (up to 60 stalls)",
+      "summary": "A flea market held at Ebina Station West Central Plaza in front of LaLaport Ebina",
+      "address": "13-1 Ogimachi, Ebina City, Kanagawa",
+      "access": "1 min on foot from JR Sagami Line Ebina Station (directly connected); 3 min from Odakyu Odawara Line Ebina Station; 4 min from Sotetsu Main Line Ebina Station"
+    },
+    "kanagawa-yamato-kominka-kottoichi": {
+      "name": "Kanagawa Yamato Antique Market",
+      "venue": "In front of Yamato Station (East-West Promenade)",
+      "rule": "3rd Saturday of each month",
+      "time": "7:00–15:00 (planned; also stated as 7:00–16:00 on the 3rd Saturday of each month)",
+      "rain": "Held in rain",
+      "notes": "Beware of pickpockets and bag theft. Please bring your own shopping bag. Please refrain from using parasols",
+      "summary": "An antique market held every month right outside Yamato Station ticket gates",
+      "address": "1-1-1 Yamatohigashi, Yamato City, Kanagawa",
+      "access": "Right outside the ticket gates of Odakyu Enoshima Line / Sotetsu Line Yamato Station (0 min on foot)"
     }
   },
   "organizers": {
@@ -3810,7 +3833,8 @@
     "古町蚤の市 実行委員会": "Furumachi Flea Market Executive Committee",
     "アースデイ南大沢（804.jp）": "Earth Day Minami-Osawa (804.jp)",
     "けやきの下のマルシェ": "Keyaki no Shita Marche",
-    "いい街ちばフリーマーケット運営委員会": "Iimachi Chiba Flea Market Organizing Committee"
+    "いい街ちばフリーマーケット運営委員会": "Iimachi Chiba Flea Market Organizing Committee",
+    "神奈川やまと古民具骨董市実行委員会": "Kanagawa Yamato Antique Market Executive Committee"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -4071,7 +4095,8 @@
     "新潟市中央区": "Chuo Ward, Niigata",
     "今治市": "Imabari City",
     "長崎市": "Nagasaki City",
-    "熊本市中央区": "Chuo Ward, Kumamoto"
+    "熊本市中央区": "Chuo Ward, Kumamoto",
+    "海老名市": "Ebina City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",

@@ -7199,5 +7199,40 @@
    "checkedAt": "2026-12-24",
    "note": "主催者の公式サイト。robots.txt は許可（200）。規約のページは見つからず。事実の項目（日時・場所・料金・雨天）だけ掲載し、文章は転載しない。電話・FAX・メールは載せない"
   }
+ },
+ {
+  "url": "https://recyclekanagawa.com/",
+  "series": [
+   "osc-shonan-city-flea",
+   "unomi-park-flea-recycler-kanagawa",
+   "bashamichi-ekinaka-flea"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-24",
+   "note": "リサイクル運動市民の会 神奈川本部のトップページ。robots.txt は許可。同サイトの規約（/terms/）に取得を禁じる文言なし（既存の会場ページと同じ判断）。日付・会場の事実だけ掲載"
+  }
+ },
+ {
+  "url": "https://recyclekanagawa.com/place/%e3%82%89%e3%82%89%e3%81%bd%e3%83%bc%e3%81%a8%e6%b5%b7%e8%80%81%e5%90%8d/",
+  "series": [
+   "ebina-station-west-plaza-flea"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-24",
+   "note": "リサイクル運動市民の会 神奈川本部の会場ページ。robots.txt は許可。同サイトの規約に取得を禁じる文言なし（他の会場ページと同じ判断）。事実の項目だけ掲載"
+  }
+ },
+ {
+  "url": "https://yamato-kotto.website/",
+  "series": [
+   "kanagawa-yamato-kominka-kottoichi"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-24",
+   "note": "主催者の公式サイト。robots.txt は許可。利用規約のページは見つからず（プライバシーポリシーのみ）。事実の項目（日時・場所・出店数・雨天）だけ掲載し、文章・写真は転載しない。電話番号は載せない"
+  }
  }
 ]
