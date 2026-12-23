@@ -7177,5 +7177,27 @@
    "checkedAt": "2026-12-19",
    "note": "robots.txt・規約は未確認のため自動取得しない。日付は、サイト運営者が tmc-dx.org の開催スケジュール（公式）を確認して貼ったもの（日付・会場名の事実だけ）。時間・料金は未確認"
   }
+ },
+ {
+  "url": "https://www.city.chiba.jp/kankyo/junkan/haikibutsu/k-fmarket.html",
+  "series": [
+   "iimachi-chiba-flea"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-24",
+   "note": "千葉市のページ。robots.txt は許可（200）。「リンク・著作権・免責事項」で、閲覧は自由・複製は著作権法の範囲と記載。事実の項目（会場・日時）だけ掲載し、文章は転載しない。問い合わせ先の電話番号は載せない"
+  }
+ },
+ {
+  "url": "https://www.chal.jp/furima/index.html",
+  "series": [
+   "iimachi-chiba-flea"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-24",
+   "note": "主催者の公式サイト。robots.txt は許可（200）。規約のページは見つからず。事実の項目（日時・場所・料金・雨天）だけ掲載し、文章は転載しない。電話・FAX・メールは載せない"
+  }
  }
 ]

@@ -10706,7 +10706,8 @@
    "type": "dates",
    "dates": [
     "2026-11-03",
-    "2026-12-19"
+    "2026-12-19",
+    "2027-01-10"
    ],
    "text": "主催者の開催日程（開催日程ページ）"
   },
@@ -10737,9 +10738,9 @@
    {
     "url": "https://www.rbf.jp/nittei.html",
     "type": "organizer",
-    "checkedAt": "2026-12-19",
+    "checkedAt": "2026-12-24",
     "evidence": [
-     "12/19(土)M.E.M. 柏アピエ 屋内フリマ"
+     "1/10(日)M.E.M.柏アピエ屋内フリマ"
     ]
    }
   ],
@@ -23578,6 +23579,79 @@
     "type": "organizer",
     "checkedAt": "2026-12-19",
     "evidence": []
+   }
+  ]
+ },
+ {
+  "id": "iimachi-chiba-flea",
+  "name": "いい街ちばフリーマーケット（千葉銀座通り）",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "いい街ちばフリーマーケット運営委員会",
+   "url": "https://www.chal.jp/furima/index.html"
+  },
+  "venue": {
+   "name": "千葉銀座通り周辺",
+   "pref": "12",
+   "city": "千葉市中央区",
+   "cityCode": "12101",
+   "address": "千葉市中央区中央"
+  },
+  "recurrence": {
+   "type": "monthly-nth",
+   "byday": [
+    {
+     "n": 4,
+     "wd": 0
+    }
+   ],
+   "text": "毎月第4日曜日（原則）"
+  },
+  "time": {
+   "text": "10:00〜16:00",
+   "start": "10:00",
+   "end": "16:00"
+  },
+  "visitor": {
+   "admission": "無料",
+   "rain": "雨天の場合は、基本的に中止（開催するか否かは運営委員会が決定）",
+   "notes": "駐車場はありません。公共交通機関を利用"
+  },
+  "exhibitor": {
+   "fee": "3,000円/区画（幅2.5m×奥行2m）",
+   "notes": "手持ち出店のみ（基本的に車出店は不可）"
+  },
+  "scale": {
+   "stalls": 150,
+   "quote": "募集区画数：150区画"
+  },
+  "summary": "千葉銀座通り周辺を交通規制して開かれるフリーマーケット。募集区画数：150区画",
+  "sources": [
+   {
+    "url": "https://www.city.chiba.jp/kankyo/junkan/haikibutsu/k-fmarket.html",
+    "type": "municipality",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "毎月第4日曜日（原則）",
+     "10時00分～16時00分",
+     "千葉銀座通り周辺",
+     "いい街ちばフリーマーケット運営委員会"
+    ]
+   },
+   {
+    "url": "https://www.chal.jp/furima/index.html",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "入場は無料です",
+     "募集区画数：150区画",
+     "出店料金：3,000円/区画",
+     "手持ち出店のみ",
+     "駐車場を用意しておりません",
+     "雨天の場合は、基本的に中止となります"
+    ]
    }
   ]
  }

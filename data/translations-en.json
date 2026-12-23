@@ -3539,6 +3539,18 @@
       "rule": "Dates in the organizer’s event schedule",
       "time": "To be confirmed (see the official venue page)",
       "summary": "An event whose date and venue appear in the organizer’s event schedule. Check the official venue page for the time, fees and other details"
+    },
+    "iimachi-chiba-flea": {
+      "name": "Iimachi Chiba Flea Market (Chiba Ginza Street)",
+      "venue": "Around Chiba Ginza Street",
+      "rule": "Held on the 4th Sunday of each month in principle",
+      "time": "10:00–16:00",
+      "admission": "Free",
+      "rain": "Basically cancelled in rain (the organizing committee decides whether to hold it)",
+      "notes": "There is no parking. Please use public transport",
+      "fee": "3,000 yen per stall (2.5 m wide × 2 m deep)",
+      "summary": "A flea market held around Chiba Ginza Street with traffic closed. 150 stalls are offered",
+      "address": "Chuo, Chuo-ku, Chiba City"
     }
   },
   "organizers": {
@@ -3797,7 +3809,8 @@
     "avoid avoid club（長崎県県庁舎跡地活用室の掲載）": "avoid avoid club (listed by the Nagasaki Prefecture Site Utilization Office)",
     "古町蚤の市 実行委員会": "Furumachi Flea Market Executive Committee",
     "アースデイ南大沢（804.jp）": "Earth Day Minami-Osawa (804.jp)",
-    "けやきの下のマルシェ": "Keyaki no Shita Marche"
+    "けやきの下のマルシェ": "Keyaki no Shita Marche",
+    "いい街ちばフリーマーケット運営委員会": "Iimachi Chiba Flea Market Organizing Committee"
   },
   "labels": {
     "問い合わせ先": "Contact",
