@@ -3604,6 +3604,17 @@
       "notes": "Parking is not available on the day",
       "summary": "A flea market held in a special venue in the temple grounds on the monthly festival day of Fudo-sama. Mainly used clothing and antiques; about 100 stalls",
       "address": "9-2 Kubocho, Kawagoe City, Saitama"
+    },
+    "yachimata-ekikita-ichi": {
+      "name": "Yachimata Station North Exit Market",
+      "venue": "Yachimata Station North Exit Plaza",
+      "rule": "2nd Sunday of each month (cancelled in August because of the heat)",
+      "time": "10:00–15:00",
+      "rain": "Cancelled in rain",
+      "notes": "Flea markets and other events are also held irregularly (dates to be confirmed)",
+      "summary": "A monthly market at the north exit plaza of Yachimata Station selling local products such as the area's peanuts",
+      "address": "1-1 Chuo, Yachimata City, Chiba",
+      "access": "Right outside the north exit of JR Sobu Main Line Yachimata Station"
     }
   },
   "organizers": {
@@ -3866,7 +3877,8 @@
     "いい街ちばフリーマーケット運営委員会": "Iimachi Chiba Flea Market Organizing Committee",
     "神奈川やまと古民具骨董市実行委員会": "Kanagawa Yamato Antique Market Executive Committee",
     "ノジマモール横須賀": "Nojima Mall Yokosuka",
-    "成田山川越別院": "Naritasan Kawagoe Betsuin"
+    "成田山川越別院": "Naritasan Kawagoe Betsuin",
+    "やちまた未来": "Yachimata Mirai"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -4129,7 +4141,8 @@
     "長崎市": "Nagasaki City",
     "熊本市中央区": "Chuo Ward, Kumamoto",
     "海老名市": "Ebina City",
-    "横須賀市": "Yokosuka City"
+    "横須賀市": "Yokosuka City",
+    "八街市": "Yachimata City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",

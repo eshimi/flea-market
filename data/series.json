@@ -23980,5 +23980,63 @@
     ]
    }
   ]
+ },
+ {
+  "id": "yachimata-ekikita-ichi",
+  "name": "やちまた駅北口市（いち）",
+  "kinds": [
+   "marche"
+  ],
+  "organizer": {
+   "name": "やちまた未来",
+   "url": "https://maruchiba.jp/event/detail_12094.html"
+  },
+  "venue": {
+   "name": "八街駅北口広場",
+   "pref": "12",
+   "city": "八街市",
+   "cityCode": "12229",
+   "address": "千葉県八街市中央1-1",
+   "access": "JR総武本線「八街駅」北口下車すぐ"
+  },
+  "recurrence": {
+   "type": "monthly-nth",
+   "byday": [
+    {
+     "n": 2,
+     "wd": 0
+    }
+   ],
+   "exceptMonths": [
+    8
+   ],
+   "text": "毎月第2日曜日（8月は熱中症防止のため中止）"
+  },
+  "time": {
+   "text": "10:00〜15:00",
+   "start": "10:00",
+   "end": "15:00"
+  },
+  "visitor": {
+   "rain": "雨天中止",
+   "notes": "フリーマーケットなどのイベントも不定期で開催（日程は要確認）"
+  },
+  "summary": "八街特産の落花生など地場産品が並ぶ、八街駅北口広場の毎月の市",
+  "sources": [
+   {
+    "url": "https://maruchiba.jp/event/detail_12094.html",
+    "type": "municipality",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "毎月第２日曜日開催",
+     "毎月第2日曜日 ※雨天中止",
+     "八街駅北口広場（八街市中央1-1）",
+     "10：00～15：00",
+     "※8月は熱中症防止のため開催中止",
+     "フリーマーケットなどのイベントも不定期で開催",
+     "JR総武本線「八街駅」北口下車すぐ"
+    ]
+   }
+  ]
  }
 ]
