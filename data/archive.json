@@ -1,6 +1,28 @@
 {
- "lastDate": "2026-12-22",
+ "lastDate": "2026-12-23",
  "items": [
+  {
+   "series": "fmj-ohigashi-hiroba",
+   "date": "2026-12-23",
+   "status": "confirmed",
+   "checkedAt": "2026-12-23",
+   "note": "10:00〜16:00",
+   "source": "https://www.fmfm-king.com/ohigashi12-23/"
+  },
+  {
+   "series": "fmj-tsurumi-ryokuchi",
+   "date": "2026-12-23",
+   "status": "confirmed",
+   "checkedAt": "2026-12-24",
+   "source": "https://www.fmfm-king.com/turu11-4/"
+  },
+  {
+   "series": "tmc-tamacenter-christmas-night-market",
+   "date": "2026-12-23",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://tmc-dx.org/area/tamacenter_cnm.html"
+  },
   {
    "series": "tmc-tamacenter-christmas-night-market",
    "date": "2026-12-22",

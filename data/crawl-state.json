@@ -25,12 +25,12 @@
   "changedAt": "2026-12-21"
  },
  "recycler-jp": {
-  "fetchedAt": "2026-12-21",
+  "fetchedAt": "2026-12-24",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 5164,
-  "hash": "fed98f1a68be7487",
-  "changedAt": "2026-12-21"
+  "len": 5598,
+  "hash": "c3d63af70487c302",
+  "changedAt": "2026-12-24"
  },
  "tezukuriichi": {
   "fetchedAt": "2026-12-21",
@@ -58,12 +58,12 @@
   "changedAt": "2026-12-21"
  },
  "nihon-freemarket-kyokai": {
-  "fetchedAt": "2026-12-17",
+  "fetchedAt": "2026-12-24",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 1506,
-  "hash": "cb9c1a212433b03e",
-  "changedAt": "2026-12-17"
+  "len": 1519,
+  "hash": "ee527a2fc017591a",
+  "changedAt": "2026-12-24"
  },
  "furima-japan": {
   "fetchedAt": "2026-12-21",
@@ -90,12 +90,12 @@
   "changedAt": "2026-12-21"
  },
  "recycler-jp-schedule": {
-  "fetchedAt": "2026-12-22",
+  "fetchedAt": "2026-12-24",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 3012,
-  "hash": "b4f8c52ba327ccef",
-  "changedAt": "2026-12-21"
+  "len": 3390,
+  "hash": "3d3272c6d010bafb",
+  "changedAt": "2026-12-24"
  },
  "bia-furima-go": {
   "fetchedAt": "2026-12-22",
@@ -116,7 +116,7 @@
   "changedAt": "2026-12-16"
  },
  "nihon-freemarket-kyokai-schedule": {
-  "fetchedAt": "2026-12-23",
+  "fetchedAt": "2026-12-24",
   "httpStatus": 200,
   "failCount": 0,
   "len": 3954,
@@ -141,7 +141,7 @@
   "hash": "9139cf4e6f081015"
  },
  "tmc-shirakobato": {
-  "fetchedAt": "2026-12-21",
+  "fetchedAt": "2026-12-24",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Thu, 29 Oct 2026 01:29:43 GMT",
@@ -1731,7 +1731,7 @@
   "changedAt": "2026-12-16"
  },
  "tmc-dx-9fdcd2": {
-  "fetchedAt": "2026-12-21",
+  "fetchedAt": "2026-12-24",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Thu, 29 Oct 2026 01:29:44 GMT",
@@ -2288,10 +2288,10 @@
   "changedAt": "2026-12-22"
  },
  "nagano-cvb-a86a0d": {
-  "fetchedAt": "2026-12-21",
+  "fetchedAt": "2026-12-24",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Sun, 20 Dec 2026 15:14:23 GMT",
+  "lastModified": "Wed, 23 Dec 2026 16:30:19 GMT",
   "len": 7567,
   "hash": "086c4e7786bc7a5f",
   "changedAt": "2026-11-15"
@@ -2475,12 +2475,12 @@
   "changedAt": "2026-11-24"
  },
  "bon-dimanche-event-1": {
-  "fetchedAt": "2026-12-21",
+  "fetchedAt": "2026-12-24",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 6746,
-  "hash": "7c132b195054ef70",
-  "changedAt": "2026-12-21"
+  "len": 6657,
+  "hash": "92a1b84b30dbde21",
+  "changedAt": "2026-12-24"
  },
  "higashiginza-event-1": {
   "fetchedAt": "2026-12-23",
