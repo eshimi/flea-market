@@ -24813,5 +24813,57 @@
     ]
    }
   ]
+ },
+ {
+  "id": "hitokotonushi-jinja-kottoichi",
+  "name": "一言主神社 骨董市",
+  "kinds": [
+   "kotto"
+  ],
+  "organizer": {
+   "name": "堀ノ内産業",
+   "url": "https://hitokoto.or.jp/events/"
+  },
+  "venue": {
+   "name": "一言主神社 境内",
+   "pref": "08",
+   "city": "常総市",
+   "cityCode": "08219",
+   "address": "茨城県常総市大塚戸町875"
+  },
+  "recurrence": {
+   "type": "monthly-nth",
+   "byday": [
+    {
+     "n": 3,
+     "wd": 0
+    }
+   ],
+   "text": "毎月第三日曜日"
+  },
+  "scale": {
+   "stalls": 90,
+   "quote": "骨董店90店舗余り"
+  },
+  "summary": "茨城県内最大規模をうたう骨董市。骨董店90店舗余りが境内に出店",
+  "sources": [
+   {
+    "url": "https://hitokoto.or.jp/events/",
+    "type": "organizer",
+    "checkedAt": "2026-12-25",
+    "evidence": [
+     "骨董市 毎月第三日曜日 主催：堀ノ内産業",
+     "茨城県内最大規模の骨董市。様々な種類の骨董店90店舗余りが境内を埋め尽くします。"
+    ]
+   },
+   {
+    "url": "https://hitokoto.or.jp/",
+    "type": "organizer",
+    "checkedAt": "2026-12-25",
+    "evidence": [
+     "茨城県常総市大塚戸町875"
+    ]
+   }
+  ]
  }
 ]

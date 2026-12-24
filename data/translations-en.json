@@ -3746,6 +3746,13 @@
       "notes": "Please come by public transport",
       "summary": "A flea market on the approach to Shizuoka Gokoku Shrine with antiques, used clothes, toys, plants and food",
       "address": "366 Yunoki, Aoi-ku, Shizuoka"
+    },
+    "hitokotonushi-jinja-kottoichi": {
+      "name": "Hitokotonushi Shrine Antique Market",
+      "venue": "Hitokotonushi Shrine grounds",
+      "rule": "Third Sunday of every month",
+      "summary": "An antique market billed as the largest in Ibaraki Prefecture, with more than 90 antique dealers on the shrine grounds",
+      "address": "875 Otsukado-cho, Joso-shi, Ibaraki"
     }
   },
   "organizers": {
@@ -4022,7 +4029,8 @@
     "株式会社骨董市": "Kottouichi Co., Ltd.",
     "上野骨董市": "Ueno Antique Market",
     "平安蚤の市": "Heian Antique Market",
-    "葵古美術・静岡のみの市会": "Aoi Antiques / Shizuoka Nominoichi Association"
+    "葵古美術・静岡のみの市会": "Aoi Antiques / Shizuoka Nominoichi Association",
+    "堀ノ内産業": "Horinouchi Sangyo"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -4292,7 +4300,8 @@
     "浦安市": "Urayasu City",
     "香取市": "Katori City",
     "入間市": "Iruma City",
-    "藤沢市": "Fujisawa City"
+    "藤沢市": "Fujisawa City",
+    "常総市": "Joso City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",
