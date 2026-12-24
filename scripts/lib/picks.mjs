@@ -166,7 +166,15 @@ export const picksPages = (ctx, lang, pg, NOINDEX) => (ctx.picks?.length ? [pick
 export function picksBand(ctx, lang) {
   if (!ctx.picks?.length) return '';
   const c = C[lang];
-  return `<section class="in seasonal-band"><a href="/picks/"><b>${esc(c.h1)}</b> <span>${esc(c.bandSub)} →</span></a></section>`;
+  const w = ctx.picks[0];
+  const cards = w.items.slice(0, 3).map((it, n) => {
+    const s = ctx.series.find((x) => x.id === it.series);
+    const o = nextOcc(ctx, it.series);
+    return `<a class="pkb-card" href="/picks/#pick-${n + 1}"><span class="pkb-top pkb-c${n + 1}"><span class="pkb-tag">${it.type === 'x' ? 'X' : 'Instagram'}</span><span class="pkb-n" aria-hidden="true">0${n + 1}</span></span><span class="pkb-bd"><b>${esc(nameL(s, lang))}</b><span class="pkb-next">${o ? esc(c.next(dlabel(o.date, lang))) : esc(c.noNext)}</span><span class="pkb-cm">${esc(it.comment[lang])}</span></span></a>`;
+  }).join('');
+  const more = lang === 'ja' ? `${w.items.length}件すべて見る →` : `See all ${w.items.length} →`;
+  const sub = lang === 'ja' ? `${dlabel(w.weekend, 'ja')}の週末｜実際の投稿で見る、今週末の見つけもの（毎週更新）` : `Weekend of ${dlabel(w.weekend, 'en')} | Finds from real visitors’ posts (updated weekly)`;
+  return `<section class="in pkb"><div class="pkb-hd"><div><h2>${esc(c.h1)}</h2><p class="pkb-sub">${esc(sub)}</p></div><a class="pkb-all" href="/picks/">${esc(more)}</a></div><div class="pkb-row">${cards}</div></section>`;
 }
 export function picksLink(ctx, lang) {
   if (!ctx.picks?.length) return '';
