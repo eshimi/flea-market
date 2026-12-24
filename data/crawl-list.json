@@ -4995,5 +4995,53 @@
     },
     "everyDays": 7,
     "addedAt": "2026-12-26"
+  },
+  {
+    "id": "nojimamall-event",
+    "url": "https://www.nojimamall.com/event/",
+    "name": "ノジマモール横須賀（新着情報・イベント）",
+    "kind": "organizer",
+    "pref": "14",
+    "note": "ノジマモールフリマルシェ等の出店者募集・開催日の告知が載る一覧。（巡回リストに追加 2026-12-26）",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-26",
+      "note": "robots.txt は許可（200）。サイトの利用規約ページは見つからず（「ご利用案内」は施設の案内）→ 日程・場所の事実だけ載せる"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "matsudo-nanbuichiba-top",
+    "url": "https://www.matsudo-nanbuichiba.com/",
+    "name": "いちごマルシェ 松戸南部市場（トップ）",
+    "kind": "organizer",
+    "pref": "12",
+    "note": "フリーマーケットの開催のお知らせが載る。（巡回リストに追加 2026-12-26）",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-26",
+      "note": "robots.txt は許可（200）。利用規約ページは見つからず → 日程・場所の事実だけ載せる"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "totsukanamall-top",
+    "url": "https://totsukanamall.com/",
+    "name": "トツカーナモール（トップ）",
+    "kind": "organizer",
+    "pref": "14",
+    "note": "骨董市＆手作り市など、イベントの告知が載る（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-26",
+      "note": "robots.txt は許可（200）。利用規約ページは見つからず → 日程・場所の事実だけ載せる"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
   }
 ]
