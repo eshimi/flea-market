@@ -4723,5 +4723,21 @@
     },
     "everyDays": 7,
     "addedAt": "2026-10-28"
+  },
+  {
+    "id": "toji-top",
+    "url": "https://toji.or.jp/",
+    "name": "東寺（教王護国寺）",
+    "kind": "organizer",
+    "pref": "26",
+    "note": "毎月21日の弘法市・1/3のがらくた市の案内を探す。この環境からは確認画面（Cloudflare）で本文を取れない → 本番の Actions から取れるか試す。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "robots.txt は 200（許可）。フッターに無断転載の禁止の記載 → 事実の項目だけ載せる（既存の東寺と同じ方針）"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-24"
   }
 ]
