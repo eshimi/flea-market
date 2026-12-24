@@ -3624,6 +3624,15 @@
       "notes": "Cancelled on January 23, 2027 because of a temple event. When the weather is borderline, a recorded phone message is updated at 7:30 am",
       "summary": "An antique market and flea market held in the grounds of Nichiren-sect Sogenji Temple since 2002",
       "address": "1201 Mobara, Mobara City, Chiba"
+    },
+    "matsudo-nanbu-ichiba-flea": {
+      "name": "Ichigo Marche Matsudo Nanbu Market Flea Market",
+      "venue": "Matsudo Nanbu Market",
+      "rule": "Dates announced in the official news",
+      "time": "From 9:00",
+      "rain": "May be cancelled in rain or other bad weather",
+      "summary": "A flea market held at the Ichigo Marche of the Matsudo Nanbu Wholesale Market",
+      "address": "30 Matsudoshinden, Matsudo City, Chiba"
     }
   },
   "organizers": {
@@ -3888,7 +3897,8 @@
     "ノジマモール横須賀": "Nojima Mall Yokosuka",
     "成田山川越別院": "Naritasan Kawagoe Betsuin",
     "やちまた未来": "Yachimata Mirai",
-    "藻原寺がらくた骨董市 主催事務局": "Sogenji Garakuta Antique Market Secretariat"
+    "藻原寺がらくた骨董市 主催事務局": "Sogenji Garakuta Antique Market Secretariat",
+    "松戸南部市場": "Matsudo Nanbu Market"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -4153,7 +4163,8 @@
     "海老名市": "Ebina City",
     "横須賀市": "Yokosuka City",
     "八街市": "Yachimata City",
-    "茂原市": "Mobara City"
+    "茂原市": "Mobara City",
+    "松戸市": "Matsudo City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",

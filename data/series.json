@@ -24092,5 +24092,51 @@
     ]
    }
   ]
+ },
+ {
+  "id": "matsudo-nanbu-ichiba-flea",
+  "name": "いちごマルシェ 松戸南部市場「フリーマーケット」",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "松戸南部市場",
+   "url": "https://www.matsudo-nanbuichiba.com/"
+  },
+  "venue": {
+   "name": "松戸南部市場",
+   "pref": "12",
+   "city": "松戸市",
+   "cityCode": "12207",
+   "address": "千葉県松戸市松戸新田30番地"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-01-17"
+   ],
+   "text": "公式のお知らせで日付を発表"
+  },
+  "time": {
+   "text": "9時から",
+   "start": "09:00"
+  },
+  "visitor": {
+   "rain": "雨など天候により中止となる場合あり"
+  },
+  "summary": "松戸市公設地方卸売市場 南部市場の「いちごマルシェ」で開かれるフリーマーケット",
+  "sources": [
+   {
+    "url": "https://www.matsudo-nanbuichiba.com/news/2026/12/21/925/",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "1月17 日（日）9時から",
+     "※雨など天候により中止となる場合がございます。",
+     "いちごマルシェ 松戸南部市場「フリーマーケット」",
+     "千葉県松戸市松戸新田30番地"
+    ]
+   }
+  ]
  }
 ]
