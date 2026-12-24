@@ -4739,5 +4739,261 @@
     },
     "everyDays": 7,
     "addedAt": "2026-12-24"
+  },
+  {
+    "id": "city-chiba-jp",
+    "url": "https://www.city.chiba.jp/kankyo/junkan/haikibutsu/k-fmarket.html",
+    "name": "いい街ちばフリーマーケット（千葉銀座通り）",
+    "kind": "municipality",
+    "pref": "12",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "千葉市のページ。robots.txt は許可（200）。「リンク・著作権・免責事項」で、閲覧は自由・複製は著作権法の範囲と記載。事実の項目（会場・日時）だけ掲載し、文章は転載しない。問い合わせ先の電話番号は載せない"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "chal-jp",
+    "url": "https://www.chal.jp/furima/index.html",
+    "name": "いい街ちばフリーマーケット（千葉銀座通り）",
+    "kind": "organizer",
+    "pref": "12",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "主催者の公式サイト。robots.txt は許可（200）。規約のページは見つからず。事実の項目（日時・場所・料金・雨天）だけ掲載し、文章は転載しない。電話・FAX・メールは載せない"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "recyclekanagawa-com",
+    "url": "https://recyclekanagawa.com/",
+    "name": "OSC湘南シティフリーマーケット",
+    "kind": "organizer",
+    "pref": "14",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "リサイクル運動市民の会 神奈川本部のトップページ。robots.txt は許可。同サイトの規約（/terms/）に取得を禁じる文言なし（既存の会場ページと同じ判断）。日付・会場の事実だけ掲載"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "yamato-kotto-website",
+    "url": "https://yamato-kotto.website/",
+    "name": "神奈川やまと古民具骨董市",
+    "kind": "organizer",
+    "pref": "14",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "主催者の公式サイト。robots.txt は許可。利用規約のページは見つからず（プライバシーポリシーのみ）。事実の項目（日時・場所・出店数・雨天）だけ掲載し、文章・写真は転載しない。電話番号は載せない"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "kawagoe-naritasan-or-jp",
+    "url": "https://kawagoe-naritasan.or.jp/?page_id=608",
+    "name": "成田山川越別院 蚤の市（毎月28日・お不動様の御縁日）",
+    "kind": "organizer",
+    "pref": "11",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "成田山川越別院の公式サイト。robots.txt は無し（404）。利用規約のページは見つからず。日時・会場・出店数の事実だけ掲載し、文章は転載しない。電話・FAX は載せない。以前見つけた kawagoe-naritasan.net は公式ではなく不審なリンクを含むため使わない"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "city-urayasu-lg-jp",
+    "url": "https://www.city.urayasu.lg.jp/todokede/gomi/1007905/1024698.html",
+    "name": "ビーナスプラザフリーマーケット（浦安市）",
+    "kind": "municipality",
+    "pref": "12",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "浦安市公式サイト。robots.txt は許可。「著作権」のページで無断の複製・転用を禁じる記載 → 事実の項目（日時・会場・時間・中止の扱い）だけ掲載し、文章は転載しない（ユーザー決定の方針）"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "city-katori-lg-jp",
+    "url": "https://www.city.katori.lg.jp/sightseeing/gyoji/tsunen/kotto.html",
+    "name": "小江戸佐原の骨董市",
+    "kind": "municipality",
+    "pref": "12",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "香取市公式サイト。robots.txt は許可。著作権の記載は未確認のため、日時・場所の事実だけ掲載し、文章は転載しない。電話番号は載せない"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "city-iruma-saitama-jp",
+    "url": "https://www.city.iruma.saitama.jp/soshiki/sogocleancenter/event/625.html",
+    "name": "入間市 リサイクルの日 ミニフリーマーケット",
+    "kind": "municipality",
+    "pref": "11",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "入間市公式サイト。robots.txt は許可。「このサイトについて」で許可なき転載を禁じる記載 → 事実の項目（日時・会場・時間・出店方法）だけ掲載し、文章は転載しない（ユーザー決定の方針）"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "antique-market-net",
+    "url": "https://www.antique-market.net/",
+    "name": "Kazo Antique Market（加須アンティークマーケット）",
+    "kind": "organizer",
+    "pref": "11",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "主催者の公式サイト。robots.txt は許可、利用規約のページなし → 事実の項目（日時・会場・時間）だけ掲載"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "shonan-tatsunokuchi-com",
+    "url": "http://shonan-tatsunokuchi.com/",
+    "name": "湘南・龍ノ口骨董市",
+    "kind": "organizer",
+    "pref": "14",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "主催者の公式サイト。robots.txt は許可、利用規約のページなし → 事実の項目だけ掲載。電話番号は載せない"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "antique-shimoochiai-com",
+    "url": "https://antique-shimoochiai.com/",
+    "name": "下落合氷川蚤の市",
+    "kind": "organizer",
+    "pref": "13",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "主催者の公式サイト。robots.txt は許可、利用規約のページなし → 事実の項目（日時・会場・時間）だけ掲載"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "kottouichi-com",
+    "url": "https://kottouichi.com/",
+    "name": "平和島骨董まつり（第204回）",
+    "kind": "organizer",
+    "pref": "13",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "主催者の公式サイト。robots.txt は許可、利用規約のページなし → 事実の項目（日時・会場・時間）だけ掲載"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "heiannominoichi-jp",
+    "url": "https://www.heiannominoichi.jp/",
+    "name": "平安蚤の市",
+    "kind": "organizer",
+    "pref": "26",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "主催者の公式サイト。robots.txt は許可、利用規約のページなし → 事実の項目だけ掲載"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "aoinet-org",
+    "url": "http://www.aoinet.org/ichi03.html",
+    "name": "護国神社フリマ葵市（静岡護国神社）",
+    "kind": "organizer",
+    "pref": "22",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-24",
+      "note": "主催者の公式サイト（ichi04.html と同じサイト）。robots.txt は許可（200）、利用規約のページなし → 日付・時間・場所の事実だけ掲載。問い合わせ先の電話番号・個人名は載せない"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "hitokoto-or-jp",
+    "url": "https://hitokoto.or.jp/events/",
+    "name": "一言主神社 骨董市",
+    "kind": "organizer",
+    "pref": "08",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-25",
+      "note": "一言主神社の公式サイト。robots.txt は許可（200）、利用規約のページなし → 日程・場所・主催者名の事実だけ掲載。電話番号は載せない。時間・料金・雨天は公式に記載なし（要確認）"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
+  },
+  {
+    "id": "oosakijinja-com",
+    "url": "https://oosakijinja.com/%E3%81%8A%E5%AE%9D%E9%AA%A8%E8%91%A3%E5%B8%82",
+    "name": "大前神社 お宝骨董市",
+    "kind": "organizer",
+    "pref": "09",
+    "note": "掲載済みシリーズの公式の出典。日程の追加・変更を検知する（巡回リストに追加 2026-12-26）。",
+    "active": true,
+    "terms": {
+      "ok": true,
+      "checkedAt": "2026-12-25",
+      "note": "大前神社の公式サイト。robots.txt は許可（200）、利用規約のページなし → 日程・時間・場所・雨天の事実だけ掲載。電話番号は載せない"
+    },
+    "everyDays": 7,
+    "addedAt": "2026-12-26"
   }
 ]
