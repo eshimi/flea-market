@@ -24341,5 +24341,110 @@
     ]
    }
   ]
+ },
+ {
+  "id": "shonan-tatsunokuchi-kottoichi",
+  "name": "湘南・龍ノ口骨董市",
+  "kinds": [
+   "kotto"
+  ],
+  "organizer": {
+   "name": "湘南・龍ノ口骨董市実行委員会",
+   "url": "http://shonan-tatsunokuchi.com/"
+  },
+  "venue": {
+   "name": "龍口寺境内",
+   "pref": "14",
+   "city": "藤沢市",
+   "cityCode": "14205"
+  },
+  "recurrence": {
+   "type": "monthly-nth",
+   "byday": [
+    {
+     "n": 3,
+     "wd": 0
+    }
+   ],
+   "text": "毎月第3日曜日"
+  },
+  "time": {
+   "text": "朝7時〜午後3時",
+   "start": "07:00",
+   "end": "15:00"
+  },
+  "visitor": {
+   "rain": "12/20 は雨天のため中止（公式のトップに記載）。雨天時は中止になる場合あり",
+   "notes": "公式の開催概要ページの掲載は2021年3月。最新の開催状況は公式トップで要確認"
+  },
+  "summary": "龍口寺の境内で毎月第3日曜日に開かれる骨董市",
+  "sources": [
+   {
+    "url": "http://shonan-tatsunokuchi.com/",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "毎月第3日曜日開催。",
+     "朝7時～午後3時",
+     "次回開催 2027年1月17 日(日)",
+     "今回の骨董市は雨天の為中止に致します。"
+    ]
+   },
+   {
+    "url": "http://shonan-tatsunokuchi.com/archives/616",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "湘南・龍ノ口骨董市実行委員会",
+     "龍口寺境内"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "totsukana-mall-kottoichi",
+  "name": "トツカーナモール 骨董市＆手作り市",
+  "kinds": [
+   "kotto",
+   "handmade"
+  ],
+  "organizer": {
+   "name": "トツカーナモール",
+   "url": "https://totsukanamall.com/"
+  },
+  "venue": {
+   "name": "トツカーナモール（戸塚駅西口直結）",
+   "pref": "14",
+   "city": "横浜市戸塚区",
+   "cityCode": "14110"
+  },
+  "recurrence": {
+   "type": "monthly-nth",
+   "byday": [
+    {
+     "n": 4,
+     "wd": 0
+    }
+   ],
+   "exceptMonths": [
+    12
+   ],
+   "text": "毎月第4日曜日（2026年12月のみ第3日曜日の12/20）"
+  },
+  "time": {
+   "text": "時間は公式ページに記載なし（要確認）"
+  },
+  "summary": "戸塚駅西口直結のトツカーナモールで、毎月第4日曜日に開かれる骨董市＆手作り市",
+  "sources": [
+   {
+    "url": "https://totsukanamall.com/blog/2026/11/02/%e3%83%88%e3%83%84%e3%82%ab%e3%83%bc%e3%83%8a%e3%83%a2%e3%83%bc%e3%83%ab%e8%87%a8%e6%99%82%e4%bc%91%e6%a5%ad%e3%83%bb%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2-2-3-2-20/",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "毎月第4日曜日に開催しております『骨董市＆手作り市』ですが、",
+     "2026年12月開催のみ第3日曜日の12月20日の開催に変更"
+    ]
+   }
+  ]
  }
 ]

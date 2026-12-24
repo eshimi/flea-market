@@ -7355,5 +7355,38 @@
    "checkedAt": "2026-12-24",
    "note": "主催者の公式サイト。robots.txt は許可、利用規約のページなし → 事実の項目（日時・会場・時間）だけ掲載"
   }
+ },
+ {
+  "url": "http://shonan-tatsunokuchi.com/",
+  "series": [
+   "shonan-tatsunokuchi-kottoichi"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-24",
+   "note": "主催者の公式サイト。robots.txt は許可、利用規約のページなし → 事実の項目だけ掲載。電話番号は載せない"
+  }
+ },
+ {
+  "url": "http://shonan-tatsunokuchi.com/archives/616",
+  "series": [
+   "shonan-tatsunokuchi-kottoichi"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-24",
+   "note": "同上"
+  }
+ },
+ {
+  "url": "https://totsukanamall.com/blog/2026/11/02/%e3%83%88%e3%83%84%e3%82%ab%e3%83%bc%e3%83%8a%e3%83%a2%e3%83%bc%e3%83%ab%e8%87%a8%e6%99%82%e4%bc%91%e6%a5%ad%e3%83%bb%e5%96%b6%e6%a5%ad%e6%99%82%e9%96%93%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6-2-2-3-2-20/",
+  "series": [
+   "totsukana-mall-kottoichi"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-24",
+   "note": "商業施設の公式サイト。robots.txt は許可、利用規約のページは未確認 → 事実の項目（きまり・場所）だけ掲載"
+  }
  }
 ]

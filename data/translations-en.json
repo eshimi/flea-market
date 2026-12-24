@@ -3670,6 +3670,22 @@
       "notes": "The organizer states that this is an antique market specializing in vintage items, not a flea market",
       "summary": "An antique market specializing in vintage items, held at Kazo Hanasaki Park (Vol.2)",
       "address": "1722 Mizufuka, Kazo City, Saitama"
+    },
+    "shonan-tatsunokuchi-kottoichi": {
+      "name": "Shonan Tatsunokuchi Antique Market",
+      "venue": "Grounds of Ryukoji Temple",
+      "rule": "3rd Sunday of each month",
+      "time": "7:00 am to 3:00 pm",
+      "rain": "The December 20 market was cancelled due to rain (stated on the official top page). It may be cancelled in rain",
+      "notes": "The official outline page was posted in March 2021. Please confirm the latest status on the official top page",
+      "summary": "An antique market held in the grounds of Ryukoji Temple on the 3rd Sunday of each month"
+    },
+    "totsukana-mall-kottoichi": {
+      "name": "Totsukana Mall Antique & Handmade Market",
+      "venue": "Totsukana Mall (directly connected to Totsuka Station West Exit)",
+      "rule": "4th Sunday of each month (December 2026 only: the 3rd Sunday, December 20)",
+      "time": "The hours are not stated on the official page (to be confirmed)",
+      "summary": "An antique and handmade market held on the 4th Sunday of each month at Totsukana Mall, directly connected to Totsuka Station"
     }
   },
   "organizers": {
@@ -3939,7 +3955,9 @@
     "浦安市": "Urayasu City",
     "NPO法人 小野川と佐原の町並みを考える会（香取市と共催）": "NPO Onogawa and Sawara Townscape Association (co-organized with Katori City)",
     "入間市（総合クリーンセンター）": "Iruma City (General Clean Center)",
-    "Antique Market": "Antique Market"
+    "Antique Market": "Antique Market",
+    "湘南・龍ノ口骨董市実行委員会": "Shonan Tatsunokuchi Antique Market Executive Committee",
+    "トツカーナモール": "Totsukana Mall"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -4208,7 +4226,8 @@
     "松戸市": "Matsudo City",
     "浦安市": "Urayasu City",
     "香取市": "Katori City",
-    "入間市": "Iruma City"
+    "入間市": "Iruma City",
+    "藤沢市": "Fujisawa City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",
