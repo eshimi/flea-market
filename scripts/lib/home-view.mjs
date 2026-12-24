@@ -323,6 +323,7 @@ ${rows ? `<nav class="wk-chips" aria-label="${esc(t.filter)}">${chips}</nav><ul 
 }
 
 import { SEASON } from './seasonal.mjs';
+import { picksBand } from './picks.mjs';
 function renderPlannerLink(lang) {
   const ja = lang === 'ja';
   return `<section class="in seasonal-band"><a href="/planner/"><b>${ja ? '滞在日程プランナー' : 'Stay planner'}</b> <span>${ja ? '都市と日付で、その期間の開催を日別に見る →' : 'Pick a prefecture and dates to see markets day by day →'}</span></a></section>`;
@@ -338,6 +339,7 @@ export function renderHomeBody(ctx, lang = 'ja', disclaimer = '') {
     renderCalendar(ctx, lang),
     renderCategories(lang),
     renderWeekendCols(ctx, lang),
+    picksBand(ctx, lang),
     renderSeasonal(ctx, lang),
     renderPlannerLink(lang),
     renderGuideBand(lang),

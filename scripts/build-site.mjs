@@ -29,6 +29,7 @@ import { icsDates, icsFor, icsPath } from './lib/ics.mjs';
 import { SV } from './lib/saved-txt.mjs';
 import { icon } from './lib/icons.mjs';
 import { PLANNER, plannerPage, plannerData } from './lib/planner.mjs';
+import { picksPages, picksLink, sortWeeks, validatePicks } from './lib/picks.mjs';
 import { SEASON, seasonalLists } from './lib/seasonal.mjs';
 import { endedSeries, MAX_RULES, redirectRules } from './lib/redirects.mjs';
 import { mapQuery, mapUrls, weatherTarget } from './lib/weather.mjs';
@@ -62,7 +63,10 @@ export function loadData(dir = join(ROOT, 'data')) {
   try { tips = read('tips.json'); } catch { /* TIPS がないデータ（テストの見本など）は、TIPS のページなし */ }
   let hub = {};
   try { hub = read('hub-content.json'); } catch { /* 解説文のデータがない場合は、掲載データから作る導入文だけ */ }
-  return { series: read('series.json'), occurrences: read('occurrences.json'), credits, translations, autoPosts, geo, archive, venues, siteUpdates, tips, hub };
+  // 今週の掘り出し物（週ごとの JSON。dummy:true の週は、表示確認用なので、環境変数 PICKS_DUMMY=1 のときだけ読む）
+  const picksDir = join(dir, 'picks');
+  const picks = existsSync(picksDir) ? readdirSync(picksDir).filter((f) => /^\d{4}-\d\d-\d\d\.json$/.test(f)).map((f) => JSON.parse(readFileSync(join(picksDir, f), 'utf8'))).filter((w) => !w.dummy || process.env.PICKS_DUMMY === '1') : [];
+  return { series: read('series.json'), occurrences: read('occurrences.json'), credits, translations, autoPosts, geo, archive, venues, siteUpdates, tips, hub, picks };
 }
 
 // ---- 各ページ ----
@@ -307,7 +311,7 @@ function weekendPage(ctx, lang, which = 'this') {
   const lead = next ? t.lead.replace(lang === 'ja' ? '今週末' : 'this weekend', lang === 'ja' ? '来週末' : 'next weekend') : t.lead;
   const faqLabel = lang === 'ja' ? `${next ? '来週末' : '今週末'}（${label}）` : `${next ? 'next weekend' : 'this weekend'} (${label})`;
   const crumbs = next ? [{ href: '/weekend/', label: p.crumb }, { label: lang === 'ja' ? '来週末' : 'Next weekend' }] : [{ label: p.crumb }];
-  return listPage(lang, next ? '/weekend/next/' : '/weekend/', crumbs, title, lead, list, weekendSwitch(next ? 'next' : 'this', lang) + (next ? '' : weekendLinks(ctx, 'weekend', lang)) + seasonalLink(ctx, lang), true, { title, description, head: listLd(title, list, lang), after: weekendFaq(list, faqLabel, lang) + weekendPrefLinks(lang, '') });
+  return listPage(lang, next ? '/weekend/next/' : '/weekend/', crumbs, title, lead, list, weekendSwitch(next ? 'next' : 'this', lang) + (next ? '' : weekendLinks(ctx, 'weekend', lang)) + seasonalLink(ctx, lang) + picksLink(ctx, lang), true, { title, description, head: listLd(title, list, lang), after: weekendFaq(list, faqLabel, lang) + weekendPrefLinks(lang, '') });
 }
 
 // ---- 季節特集：/seasonal/（設定は scripts/lib/seasonal.mjs の SEASON） ----
@@ -1157,7 +1161,7 @@ function withSide(page0, ctx, lang) {
 let MAP_DATA = null;
 const mapPageFor = (ctx, lang) => mapPage(ctx, lang, MAP_DATA, ctx.today, ctx.weekend);
 
-export function buildPages({ series, occurrences, credits = [], translations = {}, autoPosts = [], geo = {}, archive = { items: [] }, venues = [], siteUpdates = [], tips = [], hub = {} }, today, days = 120) {
+export function buildPages({ series, occurrences, credits = [], translations = {}, autoPosts = [], geo = {}, archive = { items: [] }, venues = [], siteUpdates = [], tips = [], hub = {}, picks = [] }, today, days = 120) {
   setTranslations(translations);
   TIPS = tips;
   SERIES_IDS = series.map((x) => x.id);
@@ -1173,11 +1177,12 @@ export function buildPages({ series, occurrences, credits = [], translations = {
   const spotMapImg = (id) => Boolean(GEO[`spot-${id}`]) && existsSync(join(ROOT, 'static', 'img', 'maps', `spot-${id}.webp`));
   const ctx0 = { series, occ };
   MAP_DATA = mapData(ctx0, geo, endedIds);
-  const ctx = { seasonalCount: seasonalLists(occ, today, upcomingWeekend(today), addDays, isActive).all.length, hub, series, occ, past, spots, spotMapImg, spotGeo: (id) => GEO[`spot-${id}`], guideSlugs: new Set(BLOG.map((b) => b.slug)), siteUpdates: [...siteUpdates].sort((a, b) => b.date.localeCompare(a.date)), weekend: upcomingWeekend(today), today, days, credits };
+  { const errs = validatePicks(picks, new Set(series.map((x) => x.id))); if (errs.length) throw new Error(`今週の掘り出し物のデータに問題があります:\n${errs.join('\n')}`); }
+  const ctx = { picks: sortWeeks(picks), seasonalCount: seasonalLists(occ, today, upcomingWeekend(today), addDays, isActive).all.length, hub, series, occ, past, spots, spotMapImg, spotGeo: (id) => GEO[`spot-${id}`], guideSlugs: new Set(BLOG.map((b) => b.slug)), siteUpdates: [...siteUpdates].sort((a, b) => b.date.localeCompare(a.date)), weekend: upcomingWeekend(today), today, days, credits };
   ALL_POSTS = [...BLOG.map((b) => cleanLinks(resolvePost(b, ctx), ids)), ...autoPosts.map((a) => cleanLinks(a, ids))];
   ctx.latestPosts = posts().slice(0, 3);
   // 英語が既定（/）。日本語は /ja/
-  const pages = LANGS_ORDER.flatMap((lang) => [home(ctx, lang), weekendPage(ctx, lang), weekendPage(ctx, lang, 'next'), seasonalPage(ctx, lang), plannerPage(ctx, lang, pg), ...weekendPrefPages(ctx, lang), calendarPage(ctx, lang), ...datePages(ctx, lang), mapPageFor(ctx, lang), ...areaPages(ctx, lang), ...kindPages(ctx, lang), ...series.filter((s) => !endedIds.has(s.id)).map((s) => seriesPage(s, ctx, lang)), ...(spots.length ? [spotIndex(ctx, lang), ...spots.map((sp) => spotPage(sp, ctx, lang))] : []), shutenPage(ctx, lang), searchPage(lang), savedPage(lang), aboutPage(ctx, lang), guidePage(lang), tipsPage(lang), ...TIPS.map((x) => columnPage(x, lang, '/tips/')), contactPage(lang), privacyPage(lang), pressPage(lang), faqPage(lang), blogIndex(lang), ...ALL_POSTS.map((b) => blogPost(b, lang)), notFound(lang)].map((pg_) => withSide(pg_, ctx, lang)));
+  const pages = LANGS_ORDER.flatMap((lang) => [home(ctx, lang), weekendPage(ctx, lang), weekendPage(ctx, lang, 'next'), seasonalPage(ctx, lang), plannerPage(ctx, lang, pg), ...picksPages(ctx, lang, pg, NOINDEX), ...weekendPrefPages(ctx, lang), calendarPage(ctx, lang), ...datePages(ctx, lang), mapPageFor(ctx, lang), ...areaPages(ctx, lang), ...kindPages(ctx, lang), ...series.filter((s) => !endedIds.has(s.id)).map((s) => seriesPage(s, ctx, lang)), ...(spots.length ? [spotIndex(ctx, lang), ...spots.map((sp) => spotPage(sp, ctx, lang))] : []), shutenPage(ctx, lang), searchPage(lang), savedPage(lang), aboutPage(ctx, lang), guidePage(lang), tipsPage(lang), ...TIPS.map((x) => columnPage(x, lang, '/tips/')), contactPage(lang), privacyPage(lang), pressPage(lang), faqPage(lang), blogIndex(lang), ...ALL_POSTS.map((b) => blogPost(b, lang)), notFound(lang)].map((pg_) => withSide(pg_, ctx, lang)));
   // ページではないファイル（RSS）
   const files = LANGS_ORDER.map((lang) => ({ path: langPath('/blog/feed.xml', lang), content: feedXml(lang) }));
   files.push({ path: '/map-data.json', content: JSON.stringify(MAP_DATA.items) });

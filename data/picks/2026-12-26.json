@@ -1,0 +1,36 @@
+{
+ "weekend": "2026-12-26",
+ "dummy": true,
+ "items": [
+  {
+   "series": "mobara-sogenji-garakuta-kottoichi",
+   "comment": {
+    "ja": "（ダミー）境内に古い道具や器が並ぶ骨董市。掘り出し物の見つけ方を、来場者の投稿で紹介する欄のサンプルです。",
+    "en": "(Placeholder) An antique market with old tools and dishes in a temple precinct. This sample shows where a visitor's post and our editorial note appear."
+   },
+   "type": "instagram",
+   "url": "https://www.instagram.com/p/DUMMY-1/",
+   "embed": "<blockquote class=\"instagram-media\" data-instgrm-permalink=\"https://www.instagram.com/p/DUMMY-1/\" data-instgrm-version=\"14\" style=\"background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:16px;\"><p style=\"color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin:0;\">（ダミー）Instagram の公式の埋め込みが入る場所です。実在の投稿ではありません。</p></div></blockquote>\n<script async src=\"//www.instagram.com/embed.js\"></script>"
+  },
+  {
+   "series": "hiratsuka-ekimae-kottoichi",
+   "comment": {
+    "ja": "（ダミー）駅前の骨董市。X の投稿を埋め込む場合の表示サンプルです。",
+    "en": "(Placeholder) A station-front antique market. This sample shows how an X post is embedded."
+   },
+   "type": "x",
+   "url": "https://x.com/dummy_account/status/0000000000000000001",
+   "embed": "<blockquote class=\"twitter-tweet\"><p lang=\"ja\" dir=\"ltr\">（ダミー）X の公式の埋め込みが入る場所です。実在の投稿ではありません。</p>&mdash; dummy (@dummy_account) <a href=\"https://twitter.com/dummy_account/status/0000000000000000001\">December 24, 2026</a></blockquote> <script async src=\"https://platform.twitter.com/widgets.js\" charset=\"utf-8\"></script>"
+  },
+  {
+   "series": "nojima-mall-yokosuka-furima-marche",
+   "comment": {
+    "ja": "（ダミー）フリマとマルシェが並ぶ商業施設の会場。3件目の表示サンプルです。",
+    "en": "(Placeholder) A shopping-mall venue with flea market and marche stalls. A third sample entry."
+   },
+   "type": "instagram",
+   "url": "https://www.instagram.com/p/DUMMY-3/",
+   "embed": "<blockquote class=\"instagram-media\" data-instgrm-permalink=\"https://www.instagram.com/p/DUMMY-3/\" data-instgrm-version=\"14\" style=\"background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);\"><div style=\"padding:16px;\"><p style=\"color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin:0;\">（ダミー）Instagram の公式の埋め込みが入る場所です。実在の投稿ではありません。</p></div></blockquote>\n<script async src=\"//www.instagram.com/embed.js\"></script>"
+  }
+ ]
+}
