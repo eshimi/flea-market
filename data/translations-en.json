@@ -3661,6 +3661,15 @@
       "notes": "Other events on the same day include cutting-board sharpening and bag making (contents may change)",
       "apply": "Vendors are chosen by advance lottery (see the city's official page)",
       "summary": "A mini flea market held at the Recycle Plaza in Iruma City on the 2nd Sunday of each month (except April and November)"
+    },
+    "kazo-antique-market": {
+      "name": "Kazo Antique Market",
+      "venue": "Kazo Hanasaki Park (Kisai Foods Kazo Hanasaki Fureai Park)",
+      "rule": "Vol.2: January 24, 2027",
+      "time": "10:00 am to 4:00 pm",
+      "notes": "The organizer states that this is an antique market specializing in vintage items, not a flea market",
+      "summary": "An antique market specializing in vintage items, held at Kazo Hanasaki Park (Vol.2)",
+      "address": "1722 Mizufuka, Kazo City, Saitama"
     }
   },
   "organizers": {
@@ -3929,7 +3938,8 @@
     "松戸南部市場": "Matsudo Nanbu Market",
     "浦安市": "Urayasu City",
     "NPO法人 小野川と佐原の町並みを考える会（香取市と共催）": "NPO Onogawa and Sawara Townscape Association (co-organized with Katori City)",
-    "入間市（総合クリーンセンター）": "Iruma City (General Clean Center)"
+    "入間市（総合クリーンセンター）": "Iruma City (General Clean Center)",
+    "Antique Market": "Antique Market"
   },
   "labels": {
     "問い合わせ先": "Contact",

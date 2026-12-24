@@ -24294,5 +24294,52 @@
     ]
    }
   ]
+ },
+ {
+  "id": "kazo-antique-market",
+  "name": "Kazo Antique Market（加須アンティークマーケット）",
+  "kinds": [
+   "kotto"
+  ],
+  "organizer": {
+   "name": "Antique Market",
+   "url": "https://www.antique-market.net/"
+  },
+  "venue": {
+   "name": "加須はなさき公園（キサイフーズ加須はなさきふれあいパーク）",
+   "pref": "11",
+   "city": "加須市",
+   "cityCode": "11214",
+   "address": "埼玉県加須市水深1722"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-01-24"
+   ],
+   "text": "Vol.2：2027年1月24日"
+  },
+  "time": {
+   "text": "10:00〜16:00",
+   "start": "10:00",
+   "end": "16:00"
+  },
+  "visitor": {
+   "notes": "公式は「古物に特化したアンティークマーケットで、フリーマーケットではありません」と明記"
+  },
+  "summary": "加須はなさき公園で開かれる、古物に特化したアンティークマーケット（Vol.2）",
+  "sources": [
+   {
+    "url": "https://www.antique-market.net/",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "Kazo Antique Market Vol.2",
+     "2027年1月24日 10:00 – 16:00",
+     "〒347-0022 埼玉県加須市水深１７２２",
+     "※当イベントは古物に特化したアンティークマーケットです、フリーマーケットでは御座いません※"
+    ]
+   }
+  ]
  }
 ]
