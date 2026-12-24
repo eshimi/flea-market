@@ -5386,18 +5386,18 @@
   "id": "garagesale-top",
   "url": "https://garagesale.co.jp/",
   "name": "日本ガレージセール協会（大阪のガレージセール）",
-  "detectedAt": "2026-12-16",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "3f0abb4279dfa0a9",
+  "hash": "d03d6cef2d147143",
   "status": "pending"
  },
  {
   "id": "furimatairiku-0c5a28",
   "url": "http://furimatairiku.jp/Kawati/index.html",
   "name": "フリマ大陸",
-  "detectedAt": "2026-11-19",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "6d089cc758ce20a2",
+  "hash": "361d2211e223115b",
   "status": "pending"
  },
  {
@@ -5440,63 +5440,63 @@
   "id": "earth-garden-44cb54",
   "url": "https://www.earth-garden.jp/festival/83598/",
   "name": "アースガーデン",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "9d93a05c7c740663",
+  "hash": "d317a62c6b41093a",
   "status": "pending"
  },
  {
   "id": "trx-f98cdd",
   "url": "https://trx.jp/schejule",
   "name": "東京リサイクル",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "e10fd8c0953cd9cd",
+  "hash": "8f44ac51af538835",
   "status": "pending"
  },
  {
   "id": "tokyo-eastpark-38aa31",
   "url": "https://tokyo-eastpark.com/parksearch/ohjima",
   "name": "tokyo-eastpark.com",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "9ff758ceb1ce619e",
+  "hash": "561fb1d5ca2a1875",
   "status": "pending"
  },
  {
   "id": "rbf-5d5178",
   "url": "https://www.rbf.jp/nittei.html",
   "name": "エコロジーネットワーク・ラズベリー",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "48653d9e10aa3763",
+  "hash": "0299054ba8d1e8ab",
   "status": "pending"
  },
  {
   "id": "tokyo-park-b56fab",
   "url": "https://www.tokyo-park.or.jp/park/komazawa-olympic/index.html",
   "name": "東京都公園協会",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "6e9e5b66d332b492",
+  "hash": "72ed279277cc9929",
   "status": "pending"
  },
  {
   "id": "ficbase-531b7c",
   "url": "https://ficbase.jp/project/nominoichi",
   "name": "FICベース株式会社（茨木のまちづくり会社",
-  "detectedAt": "2026-12-01",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "f63646f8f275978a",
+  "hash": "a424f4693cda4a39",
   "status": "pending"
  },
  {
   "id": "kamigamo-tedukuriichi-75c1a6",
   "url": "https://kamigamo-tedukuriichi.com/publics/index/141/",
   "name": "株式会社クラフト",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "87d14540e3a09a71",
+  "hash": "9b5e24b2f8cb868f",
   "status": "pending"
  },
  {
@@ -5512,27 +5512,27 @@
   "id": "lohas-park-5b1062",
   "url": "https://lohas-park.jp/event/kiji5935/",
   "name": "ロハスパーク川西実行委員会",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "2839e4eb549bc9fc",
+  "hash": "b082c41ed8c2cd1a",
   "status": "pending"
  },
  {
   "id": "kamigamo-tedukuriichi-598310",
   "url": "https://kamigamo-tedukuriichi.com/publics/index/142/",
   "name": "株式会社クラフト",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "521d4de983c39ed9",
+  "hash": "67533070574035c1",
   "status": "pending"
  },
  {
   "id": "lohas-park-5f0e4c",
   "url": "https://lohas-park.jp/event/kiji5937/",
   "name": "ロハスパーク（公式サイト",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "64189363a6ce1ec6",
+  "hash": "0178075d562164b1",
   "status": "pending"
  },
  {
@@ -5548,18 +5548,18 @@
   "id": "kamigamo-tedukuriichi-c472b2",
   "url": "https://kamigamo-tedukuriichi.com/publics/index/144/",
   "name": "株式会社クラフト",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "00c9941a6bae9ecb",
+  "hash": "85545c208b2fcf5e",
   "status": "pending"
  },
  {
   "id": "lohas-park-67c7b4",
   "url": "https://lohas-park.jp/event/kiji5944/",
   "name": "ロハスパーク伊丹実行委員会",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "879d289469ef9060",
+  "hash": "1389b279027d2e59",
   "status": "pending"
  },
  {
@@ -5575,90 +5575,90 @@
   "id": "tokyo-park-b1f385",
   "url": "https://www.tokyo-park.or.jp/park/yoyogi/index.html",
   "name": "www.tokyo-park.or.jp",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "a23cc3707a79695c",
+  "hash": "5f1cdeeb801951b2",
   "status": "pending"
  },
  {
   "id": "kamigamo-tedukuriichi-ae38cd",
   "url": "https://kamigamo-tedukuriichi.com/publics/index/143/",
   "name": "株式会社クラフト",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "0da63a0fc0516c5e",
+  "hash": "59093044608acad1",
   "status": "pending"
  },
  {
   "id": "lohas-park-cfb1f9",
   "url": "https://lohas-park.jp/event/kiji5467/",
   "name": "ロハスパーク（公式サイト",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "17ff6cad0b8e62d5",
+  "hash": "8bee62261ead0b18",
   "status": "pending"
  },
  {
   "id": "kamigamo-tedukuriichi-22f597",
   "url": "https://kamigamo-tedukuriichi.com/publics/index/145/",
   "name": "株式会社クラフト",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "8216d5cfa390193f",
+  "hash": "4b0a4a0897040dfd",
   "status": "pending"
  },
  {
   "id": "pearlroad-5701e3",
   "url": "https://pearlroad.jp/2025%E5%B9%B4%E5%BA%A6%E3%80%80%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%83%85%E5%A0%B1/",
   "name": "紅谷パールロード商店街",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "af13dfc6f87fc498",
+  "hash": "1884e2251b483ad0",
   "status": "pending"
  },
  {
   "id": "lohas-park-7df715",
   "url": "https://lohas-park.jp/event/kiji5647/",
   "name": "ロハスパーク（公式サイト",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "2b15320837b971c3",
+  "hash": "857d961e14769a4b",
   "status": "pending"
  },
  {
   "id": "nagoya-info-de5af8",
   "url": "https://www.nagoya-info.jp/event/detail/695/",
   "name": "徳川園事務所",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "71b6f0d6dfe25073",
+  "hash": "efc560ed69ba1837",
   "status": "pending"
  },
  {
   "id": "tokyo-park-316038",
   "url": "https://www.tokyo-park.or.jp/park/hikarigaoka/index.html",
   "name": "www.tokyo-park.or.jp",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "8389844b071106f9",
+  "hash": "3d0521d2cfa2a380",
   "status": "pending"
  },
  {
   "id": "sake3-30b3d7",
   "url": "https://www.sake3.com/event/16210",
   "name": "大町振興会",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "7870bdf9d5d84248",
+  "hash": "d74d8ae2f0876aec",
   "status": "pending"
  },
  {
   "id": "lohas-park-a01c9e",
   "url": "https://lohas-park.jp/event/kiji5630/",
   "name": "ロハスパーク豊中実行委員会",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "7af0ef52c7fb512f",
+  "hash": "fcbee0ba1f06cbbf",
   "status": "pending"
  },
  {
@@ -5692,18 +5692,18 @@
   "id": "lohas-park-f40263",
   "url": "https://lohas-park.jp/event/kiji5594/",
   "name": "ロハスパーク（公式サイト",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "e1cfb565563d0379",
+  "hash": "64d71974eec64e87",
   "status": "pending"
  },
  {
   "id": "lohas-park-2570dd",
   "url": "https://lohas-park.jp/event/kiji5799/",
   "name": "ロハスパーク実行委員会",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "70ea48b61c374f00",
+  "hash": "fc812409e1dc5b9c",
   "status": "pending"
  },
  {
@@ -5719,27 +5719,27 @@
   "id": "lohas-park-40e61d",
   "url": "https://lohas-park.jp/event/kiji6066/",
   "name": "ロハスパーク（公式サイト",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "4b09deb565948e85",
+  "hash": "53fea83ef9ce0b39",
   "status": "pending"
  },
  {
   "id": "tokyo-park-98dd04",
   "url": "https://www.tokyo-park.or.jp/park/akatsuka/index.html",
   "name": "www.tokyo-park.or.jp",
-  "detectedAt": "2026-12-16",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "8ad1772593fd8751",
+  "hash": "3b169362759fcd66",
   "status": "pending"
  },
  {
   "id": "lohas-park-6798db",
   "url": "https://lohas-park.jp/event/kiji5931/",
   "name": "ロハスパーク（公式サイト",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "48a2623964b72ded",
+  "hash": "08097b59298b890c",
   "status": "pending"
  },
  {
@@ -5782,9 +5782,9 @@
   "id": "fmfm-king-fdefb4",
   "url": "https://www.fmfm-king.com/osaka/",
   "name": "フリマジャパン",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "07f2c36e0624ea74",
+  "hash": "3b351a36566f2fbe",
   "status": "pending"
  },
  {
@@ -5917,9 +5917,9 @@
   "id": "ficbase-283fb8",
   "url": "https://ficbase.jp/news/oX2WMwom",
   "name": "FICベース株式会社",
-  "detectedAt": "2026-12-16",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "17f9e4041d609ee9",
+  "hash": "d5495e958b86f225",
   "status": "pending"
  },
  {
@@ -6169,9 +6169,9 @@
   "id": "www2-3e63da",
   "url": "https://www2.recycler.jp/sm/hall_detail.php?eventkbncode=045",
   "name": "リサイクル運動市民の会",
-  "detectedAt": "2026-12-19",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "cf049160f6a0f913",
+  "hash": "e5ae7fa4be5b49ae",
   "status": "pending"
  },
  {
@@ -6259,9 +6259,9 @@
   "id": "www2-410121",
   "url": "https://www2.recycler.jp/sm/hall_detail.php?eventkbncode=904",
   "name": "リサイクル運動市民の会",
-  "detectedAt": "2026-12-22",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "70785a9ef1a63b23",
+  "hash": "2b8b594f4c9541fd",
   "status": "pending"
  },
  {
@@ -6313,9 +6313,9 @@
   "id": "nagoya-info-eb2599",
   "url": "https://www.nagoya-info.jp/spot/detail/13/",
   "name": "大須観音（北野山真福寺宝生院",
-  "detectedAt": "2026-11-28",
+  "detectedAt": "2026-12-25",
   "reason": "changed",
-  "hash": "0257223d29d33879",
+  "hash": "f6cf8f1fefaf304a",
   "status": "pending"
  },
  {
@@ -6793,6 +6793,186 @@
   "detectedAt": "2026-12-22",
   "reason": "changed",
   "hash": "05218d0545345167",
+  "status": "pending"
+ },
+ {
+  "id": "kanagawa-antique-market-3ca3a0",
+  "url": "https://kanagawa-antique-market.crayonsite.net/",
+  "name": "かながわ骨董市",
+  "detectedAt": "2026-12-25",
+  "reason": "changed",
+  "hash": "ab1f8dd08a024de4",
+  "status": "pending"
+ },
+ {
+  "id": "toji-top",
+  "url": "https://toji.or.jp/",
+  "name": "東寺（教王護国寺）",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "b1973f6b423afdc8",
+  "status": "pending"
+ },
+ {
+  "id": "www2-06273e",
+  "url": "https://www2.recycler.jp/sm/hall_detail.php?eventkbncode=053",
+  "name": "リサイクル運動市民の会",
+  "detectedAt": "2026-12-25",
+  "reason": "changed",
+  "hash": "732e2bfd5560b61b",
+  "status": "pending"
+ },
+ {
+  "id": "city-chiba-jp",
+  "url": "https://www.city.chiba.jp/kankyo/junkan/haikibutsu/k-fmarket.html",
+  "name": "いい街ちばフリーマーケット（千葉銀座通り）",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "075f238f80e31911",
+  "status": "pending"
+ },
+ {
+  "id": "chal-jp",
+  "url": "https://www.chal.jp/furima/index.html",
+  "name": "いい街ちばフリーマーケット（千葉銀座通り）",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "3125031fcde35377",
+  "status": "pending"
+ },
+ {
+  "id": "recyclekanagawa-com",
+  "url": "https://recyclekanagawa.com/",
+  "name": "OSC湘南シティフリーマーケット",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "b819f48456749c32",
+  "status": "pending"
+ },
+ {
+  "id": "yamato-kotto-website",
+  "url": "https://yamato-kotto.website/",
+  "name": "神奈川やまと古民具骨董市",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "fc6112f6c44183e2",
+  "status": "pending"
+ },
+ {
+  "id": "city-urayasu-lg-jp",
+  "url": "https://www.city.urayasu.lg.jp/todokede/gomi/1007905/1024698.html",
+  "name": "ビーナスプラザフリーマーケット（浦安市）",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "0ab0768dfe380b24",
+  "status": "pending"
+ },
+ {
+  "id": "city-katori-lg-jp",
+  "url": "https://www.city.katori.lg.jp/sightseeing/gyoji/tsunen/kotto.html",
+  "name": "小江戸佐原の骨董市",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "798613fa4ca4d1b8",
+  "status": "pending"
+ },
+ {
+  "id": "kawagoe-naritasan-or-jp",
+  "url": "https://kawagoe-naritasan.or.jp/?page_id=608",
+  "name": "成田山川越別院 蚤の市（毎月28日・お不動様の御縁日）",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "6ba41b56cd7e3aa1",
+  "status": "pending"
+ },
+ {
+  "id": "antique-market-net",
+  "url": "https://www.antique-market.net/",
+  "name": "Kazo Antique Market（加須アンティークマーケット）",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "43dde48a19aeda3d",
+  "status": "pending"
+ },
+ {
+  "id": "city-iruma-saitama-jp",
+  "url": "https://www.city.iruma.saitama.jp/soshiki/sogocleancenter/event/625.html",
+  "name": "入間市 リサイクルの日 ミニフリーマーケット",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "7fae431d88581c0f",
+  "status": "pending"
+ },
+ {
+  "id": "heiannominoichi-jp",
+  "url": "https://www.heiannominoichi.jp/",
+  "name": "平安蚤の市",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "8f2cd16908fac368",
+  "status": "pending"
+ },
+ {
+  "id": "antique-shimoochiai-com",
+  "url": "https://antique-shimoochiai.com/",
+  "name": "下落合氷川蚤の市",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "f511340a2b527b56",
+  "status": "pending"
+ },
+ {
+  "id": "shonan-tatsunokuchi-com",
+  "url": "http://shonan-tatsunokuchi.com/",
+  "name": "湘南・龍ノ口骨董市",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "50cd7c24c41a413c",
+  "status": "pending"
+ },
+ {
+  "id": "kottouichi-com",
+  "url": "https://kottouichi.com/",
+  "name": "平和島骨董まつり（第204回）",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "fb78fbe75b607216",
+  "status": "pending"
+ },
+ {
+  "id": "aoinet-org",
+  "url": "http://www.aoinet.org/ichi03.html",
+  "name": "護国神社フリマ葵市（静岡護国神社）",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "048717717643bf73",
+  "status": "pending"
+ },
+ {
+  "id": "hitokoto-or-jp",
+  "url": "https://hitokoto.or.jp/events/",
+  "name": "一言主神社 骨董市",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "11b73e60913ace94",
+  "status": "pending"
+ },
+ {
+  "id": "oosakijinja-com",
+  "url": "https://oosakijinja.com/%E3%81%8A%E5%AE%9D%E9%AA%A8%E8%91%A3%E5%B8%82",
+  "name": "大前神社 お宝骨董市",
+  "detectedAt": "2026-12-25",
+  "reason": "new",
+  "hash": "e3c3ddc50575f57d",
+  "status": "pending"
+ },
+ {
+  "id": "fmfm-king-da9730",
+  "url": "https://www.fmfm-king.com/turimi1-5/",
+  "name": "フリマジャパン",
+  "detectedAt": "2026-12-25",
+  "reason": "changed",
+  "hash": "187897067dea5771",
   "status": "pending"
  }
 ]
