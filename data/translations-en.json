@@ -3729,6 +3729,14 @@
       "time": "10 am to 6 pm",
       "summary": "An antique market held at Shinobazu Pond in Ueno Park for 40 years, 4 to 5 times a year (January 2027 session)",
       "address": "2-4 Uenokoen, Taito City, Tokyo"
+    },
+    "heian-nominoichi": {
+      "name": "Heian Antique Market (Heian Nominoichi)",
+      "venue": "Okazaki Park, in front of Heian Shrine",
+      "rule": "Irregular (2027: January 19 and April 20; no market in February and March)",
+      "time": "9:00 to 16:00",
+      "rain": "Cancelled in rain or storms (held in temporary light rain). The decision is announced on the official site, Instagram and X the afternoon before",
+      "summary": "A flea market held irregularly at Okazaki Park in front of Heian Shrine, with more than 100 vendors"
     }
   },
   "organizers": {
@@ -4003,7 +4011,8 @@
     "トツカーナモール": "Totsukana Mall",
     "下落合氷川蚤の市": "Shimoochiai Hikawa Flea Market",
     "株式会社骨董市": "Kottouichi Co., Ltd.",
-    "上野骨董市": "Ueno Antique Market"
+    "上野骨董市": "Ueno Antique Market",
+    "平安蚤の市": "Heian Antique Market"
   },
   "labels": {
     "問い合わせ先": "Contact",
