@@ -317,7 +317,7 @@ export function renderWeekendCols(ctx, lang = 'ja') {
 <div class="wk-card" id="wk-card" data-more="${esc(t.more)}"><div class="wk-head"><h2>${esc(fallback ? t.hFallback : t.h)}</h2><small>${esc(t.sort)}</small></div>
 ${rows ? `<nav class="wk-chips" aria-label="${esc(t.filter)}">${chips}</nav><ul class="wk-list">${rows}</ul><p class="wk-empty" hidden>${esc(t.empty)}</p>` : `<p class="hm-empty">${esc(t.empty)}</p>`}
 <a class="wk-all" id="wk-all" href="${allHref}" data-base="${allHref}">${esc(fallback ? t.allFb : t.all)} →</a></div>
-<div class="wk-side"><div class="wk-card"><h2>${esc(t.area)}</h2><ul class="wk-areas">${areas}</ul></div>
+<div class="wk-side">${picksBand(ctx, lang)}<div class="wk-card"><h2>${esc(t.area)}</h2><ul class="wk-areas">${areas}</ul></div>
 <div class="guide-cta"><h2>${esc(t.gh)}</h2><p>${esc(t.gp)}</p><a href="/blog/guide-tokyo-flea-markets-visitors/">${esc(t.gb)} →</a></div></div>
 </div></div></section>`;
 }
@@ -339,7 +339,6 @@ export function renderHomeBody(ctx, lang = 'ja', disclaimer = '') {
     renderCalendar(ctx, lang),
     renderCategories(lang),
     renderWeekendCols(ctx, lang),
-    picksBand(ctx, lang),
     renderSeasonal(ctx, lang),
     renderPlannerLink(lang),
     renderGuideBand(lang),
