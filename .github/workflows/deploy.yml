@@ -34,7 +34,6 @@ jobs:
     runs-on: ubuntu-latest
     env:
       SITE_URL: ${{ vars.SITE_URL }}
-      PICKS_DUMMY: "1" # 一時：掘り出し物のダミー週を本番で表示確認する（確認後に外す）
       CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
     steps:
       - uses: actions/checkout@v7
