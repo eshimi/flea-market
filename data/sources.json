@@ -7467,5 +7467,16 @@
    "checkedAt": "2026-12-25",
    "note": "同上（トップページ。所在地の確認用）"
   }
+ },
+ {
+  "url": "https://oosakijinja.com/%E3%81%8A%E5%AE%9D%E9%AA%A8%E8%91%A3%E5%B8%82",
+  "series": [
+   "oomae-jinja-otakara-kottoichi"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-25",
+   "note": "大前神社の公式サイト。robots.txt は許可（200）、利用規約のページなし → 日程・時間・場所・雨天の事実だけ掲載。電話番号は載せない"
+  }
  }
 ]

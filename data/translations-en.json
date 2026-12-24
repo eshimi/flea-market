@@ -3753,6 +3753,16 @@
       "rule": "Third Sunday of every month",
       "summary": "An antique market billed as the largest in Ibaraki Prefecture, with more than 90 antique dealers on the shrine grounds",
       "address": "875 Otsukado-cho, Joso-shi, Ibaraki"
+    },
+    "oomae-jinja-otakara-kottoichi": {
+      "name": "Omae Shrine Otakara Antique Market",
+      "venue": "Omae Shrine, main approach and part of the grounds",
+      "rule": "Second Sunday of every month (no market in November and January because of shrine festivals)",
+      "time": "8:30 to 15:00",
+      "rain": "Held in light rain. In bad weather, check the official Facebook page",
+      "notes": "Four shrine-owned parking lots and one temporary lot (about 200 cars). The flea market across the Gogyo River (east side) is not connected to the shrine",
+      "summary": "An antique market on the main approach and part of the grounds of Omae Shrine (about 20 to 30 stalls)",
+      "address": "937 Togo, Moka-shi, Tochigi"
     }
   },
   "organizers": {
@@ -4030,7 +4040,8 @@
     "上野骨董市": "Ueno Antique Market",
     "平安蚤の市": "Heian Antique Market",
     "葵古美術・静岡のみの市会": "Aoi Antiques / Shizuoka Nominoichi Association",
-    "堀ノ内産業": "Horinouchi Sangyo"
+    "堀ノ内産業": "Horinouchi Sangyo",
+    "大前神社": "Omae Shrine"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -4301,7 +4312,8 @@
     "香取市": "Katori City",
     "入間市": "Iruma City",
     "藤沢市": "Fujisawa City",
-    "常総市": "Joso City"
+    "常総市": "Joso City",
+    "真岡市": "Moka City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",
