@@ -3652,6 +3652,15 @@
       "notes": "The Katori City guidance page was last updated on February 1, 2016. Please confirm the current status",
       "summary": "A town-revitalization antique market in the Sawara townscape, co-organized by Katori City and an NPO",
       "address": "Sawara-i 3368, Katori City, Chiba (next to the Suigo Sawara Float Hall)"
+    },
+    "iruma-recycle-day-mini-flea": {
+      "name": "Iruma City Recycle Day Mini Flea Market",
+      "venue": "Recycle Plaza",
+      "rule": "2nd Sunday of each month (except April and November); Jan 10, Feb 14 and Mar 14, 2027 announced",
+      "time": "9:00 am to noon (some vendors may finish before noon)",
+      "notes": "Other events on the same day include cutting-board sharpening and bag making (contents may change)",
+      "apply": "Vendors are chosen by advance lottery (see the city's official page)",
+      "summary": "A mini flea market held at the Recycle Plaza in Iruma City on the 2nd Sunday of each month (except April and November)"
     }
   },
   "organizers": {
@@ -3919,7 +3928,8 @@
     "藻原寺がらくた骨董市 主催事務局": "Sogenji Garakuta Antique Market Secretariat",
     "松戸南部市場": "Matsudo Nanbu Market",
     "浦安市": "Urayasu City",
-    "NPO法人 小野川と佐原の町並みを考える会（香取市と共催）": "NPO Onogawa and Sawara Townscape Association (co-organized with Katori City)"
+    "NPO法人 小野川と佐原の町並みを考える会（香取市と共催）": "NPO Onogawa and Sawara Townscape Association (co-organized with Katori City)",
+    "入間市（総合クリーンセンター）": "Iruma City (General Clean Center)"
   },
   "labels": {
     "問い合わせ先": "Contact",
@@ -4187,7 +4197,8 @@
     "茂原市": "Mobara City",
     "松戸市": "Matsudo City",
     "浦安市": "Urayasu City",
-    "香取市": "Katori City"
+    "香取市": "Katori City",
+    "入間市": "Iruma City"
   },
   "notes": {
     "takahata-fudoson-gozareichi|2027-01-17": "Notice of “suspension of events during the New Year period (from the end of Reiwa 8 into Reiwa 9)”. The events to be suspended are shown in an image on the official page, so TBC",

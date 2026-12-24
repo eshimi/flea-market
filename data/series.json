@@ -24242,5 +24242,57 @@
     ]
    }
   ]
+ },
+ {
+  "id": "iruma-recycle-day-mini-flea",
+  "name": "入間市 リサイクルの日 ミニフリーマーケット",
+  "kinds": [
+   "flea"
+  ],
+  "organizer": {
+   "name": "入間市（総合クリーンセンター）",
+   "url": "https://www.city.iruma.saitama.jp/soshiki/sogocleancenter/event/625.html"
+  },
+  "venue": {
+   "name": "リサイクルプラザ",
+   "pref": "11",
+   "city": "入間市",
+   "cityCode": "11225"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-01-10",
+    "2027-02-14",
+    "2027-03-14"
+   ],
+   "text": "毎月第2日曜日（4月と11月を除く）"
+  },
+  "time": {
+   "text": "午前9時〜正午（出店者によっては正午前に終了）",
+   "start": "09:00",
+   "end": "12:00"
+  },
+  "visitor": {
+   "notes": "同日にまな板削り・包丁研ぎ、マイ・バッグ作りなどのイベントあり（内容は変更される場合あり）"
+  },
+  "exhibitor": {
+   "apply": "出店者は事前抽選制（募集の案内は市の公式ページ）"
+  },
+  "summary": "入間市のリサイクルプラザで、毎月第2日曜日（4月・11月を除く）に開かれるミニフリーマーケット",
+  "sources": [
+   {
+    "url": "https://www.city.iruma.saitama.jp/soshiki/sogocleancenter/event/625.html",
+    "type": "municipality",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "令和9年1月10日（日曜日） 、2月14日（日曜日） 、3月14日（日曜日）",
+     "（注意）毎年4月と11月には開催されません。",
+     "午前9時 から 12時（正午）まで",
+     "ミニフリーマーケット",
+     "出店者は 事前抽選制"
+    ]
+   }
+  ]
  }
 ]
