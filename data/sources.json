@@ -7348,7 +7348,8 @@
  {
   "url": "https://www.antique-market.net/",
   "series": [
-   "kazo-antique-market"
+   "kazo-antique-market",
+   "ueno-park-antique-market-vol2"
   ],
   "terms": {
    "ok": true,
@@ -7387,6 +7388,29 @@
    "ok": true,
    "checkedAt": "2026-12-24",
    "note": "商業施設の公式サイト。robots.txt は許可、利用規約のページは未確認 → 事実の項目（きまり・場所）だけ掲載"
+  }
+ },
+ {
+  "url": "https://antique-shimoochiai.com/",
+  "series": [
+   "shimoochiai-hikawa-nominoichi"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-24",
+   "note": "主催者の公式サイト。robots.txt は許可、利用規約のページなし → 事実の項目（日時・会場・時間）だけ掲載"
+  }
+ },
+ {
+  "url": "https://kottouichi.com/",
+  "series": [
+   "heiwajima-kottou-matsuri-2027-03",
+   "ariake-kottou-world-2027-03"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-24",
+   "note": "主催者の公式サイト。robots.txt は許可、利用規約のページなし → 事実の項目（日時・会場・時間）だけ掲載"
   }
  }
 ]

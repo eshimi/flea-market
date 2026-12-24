@@ -24454,5 +24454,201 @@
     ]
    }
   ]
+ },
+ {
+  "id": "shimoochiai-hikawa-nominoichi",
+  "name": "下落合氷川蚤の市",
+  "kinds": [
+   "nomi"
+  ],
+  "organizer": {
+   "name": "下落合氷川蚤の市",
+   "url": "https://antique-shimoochiai.com/"
+  },
+  "venue": {
+   "name": "新宿下落合氷川神社",
+   "pref": "13",
+   "city": "新宿区",
+   "cityCode": "13104"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-01-10",
+    "2027-02-14",
+    "2027-03-14",
+    "2027-04-11",
+    "2027-05-09",
+    "2027-06-13",
+    "2027-07-11",
+    "2027-09-05",
+    "2027-10-10",
+    "2027-12-12"
+   ],
+   "text": "毎月第2日曜日（8月・11月は氷川神社での開催なし。月により日程変更あり）"
+  },
+  "summary": "新宿下落合氷川神社で毎月第2日曜日に開かれる蚤の市",
+  "sources": [
+   {
+    "url": "https://antique-shimoochiai.com/",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "毎月、第2日曜日",
+     "1/10(日・Sun)",
+     "2/14(日・Sun)",
+     "3/14(日・Sun)",
+     "8:00 – 15:00頃",
+     "新宿下落合氷川神社",
+     "※8月と11月は氷川神社での開催はありません。"
+    ]
+   }
+  ],
+  "time": {
+   "text": "8:00〜15:00頃",
+   "start": "08:00",
+   "end": "15:00"
+  },
+  "visitor": {
+   "rain": "悪天候などで中止となる場合あり（公式サイトで案内）",
+   "notes": "会場の神社の駐車場・トイレは使えません（公式の注意事項）"
+  }
+ },
+ {
+  "id": "heiwajima-kottou-matsuri-2027-03",
+  "name": "平和島骨董まつり（第204回）",
+  "kinds": [
+   "kotto"
+  ],
+  "organizer": {
+   "name": "株式会社骨董市",
+   "url": "https://kottouichi.com/"
+  },
+  "venue": {
+   "name": "平和島東京流通センター 第1展示場（2階）",
+   "pref": "13",
+   "city": "大田区",
+   "cityCode": "13111",
+   "address": "東京都大田区平和島6-1-1"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-03-13",
+    "2027-03-14"
+   ],
+   "text": "2027年3月13日・14日（2日間）"
+  },
+  "summary": "日本で最も古い歴史のある室内骨董イベント（主催者の紹介）",
+  "sources": [
+   {
+    "url": "https://kottouichi.com/",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "2027年 第204回 平和島骨董まつり 3月13・14日開催【2日間開催】",
+     "2027年３月１３日(土)・１４日(日) 10:00～17:00 ※２日目4：00閉場",
+     "東京都大田区平和島6-1-1 平和島東京流通センター第1展示場（２F）"
+    ]
+   }
+  ],
+  "time": {
+   "text": "10:00〜17:00（2日目は16:00閉場）"
+  },
+  "visitor": {
+   "notes": "室内の骨董イベント。金曜は搬入日（公式の注意書き）"
+  }
+ },
+ {
+  "id": "ariake-kottou-world-2027-03",
+  "name": "有明 骨董ワールド（第11回）",
+  "kinds": [
+   "kotto"
+  ],
+  "organizer": {
+   "name": "株式会社骨董市",
+   "url": "https://kottouichi.com/"
+  },
+  "venue": {
+   "name": "東京ビッグサイト 西3ホール",
+   "pref": "13",
+   "city": "江東区",
+   "cityCode": "13108",
+   "address": "東京都江東区有明3-11-1"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-03-20",
+    "2027-03-21",
+    "2027-03-22"
+   ],
+   "text": "2027年3月20日〜22日（3日間）"
+  },
+  "summary": "東京ビッグサイトで開かれる室内の骨董イベント",
+  "sources": [
+   {
+    "url": "https://kottouichi.com/",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "2027年 第11回 有明 骨董ワールド",
+     "2027年３月２０日(土)・２１日(日)・２２日(月祝) 10:00～17:00",
+     "東京都江東区有明3-11-1 東京ビッグサイト西３ホール"
+    ]
+   }
+  ],
+  "time": {
+   "text": "10:00〜17:00",
+   "start": "10:00",
+   "end": "17:00"
+  }
+ },
+ {
+  "id": "ueno-park-antique-market-vol2",
+  "name": "Ueno Park Antique Market Vol.2",
+  "kinds": [
+   "kotto"
+  ],
+  "organizer": {
+   "name": "Antique Market",
+   "url": "https://www.antique-market.net/"
+  },
+  "venue": {
+   "name": "上野恩賜公園",
+   "pref": "13",
+   "city": "台東区",
+   "cityCode": "13106",
+   "address": "東京都台東区上野公園4"
+  },
+  "recurrence": {
+   "type": "dates",
+   "dates": [
+    "2027-02-02"
+   ],
+   "text": "Vol.2：2027年2月2日"
+  },
+  "summary": "上野恩賜公園で開かれる、古物に特化したアンティークマーケット（Vol.2）",
+  "sources": [
+   {
+    "url": "https://www.antique-market.net/",
+    "type": "organizer",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "Ueno Park Antique Market Vol.2",
+     "2027年2月02日 10:00 – 16:00",
+     "上野恩賜公園, 日本、〒110-0007 東京都台東区上野公園４",
+     "※当イベントは古物に特化したアンティークマーケットです、フリーマーケットでは御座いません※"
+    ]
+   }
+  ],
+  "time": {
+   "text": "10:00〜16:00",
+   "start": "10:00",
+   "end": "16:00"
+  },
+  "visitor": {
+   "notes": "公式は「古物に特化したアンティークマーケットで、フリーマーケットではありません」と明記"
+  }
  }
 ]

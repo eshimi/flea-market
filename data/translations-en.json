@@ -3686,6 +3686,41 @@
       "rule": "4th Sunday of each month (December 2026 only: the 3rd Sunday, December 20)",
       "time": "The hours are not stated on the official page (to be confirmed)",
       "summary": "An antique and handmade market held on the 4th Sunday of each month at Totsukana Mall, directly connected to Totsuka Station"
+    },
+    "shimoochiai-hikawa-nominoichi": {
+      "name": "Shimoochiai Hikawa Flea Market",
+      "venue": "Shinjuku Shimoochiai Hikawa Shrine",
+      "rule": "2nd Sunday of each month (no market at the shrine in August and November; dates may change in some months)",
+      "time": "About 8:00 to 15:00",
+      "rain": "May be cancelled in bad weather (announced on the official site)",
+      "notes": "The shrine parking lot and restrooms cannot be used (per the official notes)",
+      "summary": "A flea market held on the 2nd Sunday of each month at Shinjuku Shimoochiai Hikawa Shrine"
+    },
+    "heiwajima-kottou-matsuri-2027-03": {
+      "name": "Heiwajima Antique Fair (No. 204)",
+      "venue": "Heiwajima Tokyo Ryutsu Center, Exhibition Hall 1 (2F)",
+      "rule": "March 13 and 14, 2027 (two days)",
+      "time": "10:00 to 17:00 (closes at 16:00 on the second day)",
+      "notes": "An indoor antique event. Friday is the set-up day (per the official notice)",
+      "summary": "An indoor antique event described by the organizer as the oldest in Japan",
+      "address": "6-1-1 Heiwajima, Ota City, Tokyo"
+    },
+    "ariake-kottou-world-2027-03": {
+      "name": "Ariake Antique World (11th)",
+      "venue": "Tokyo Big Sight, West Hall 3",
+      "rule": "March 20 to 22, 2027 (three days)",
+      "time": "10:00 to 17:00",
+      "summary": "An indoor antique event held at Tokyo Big Sight",
+      "address": "3-11-1 Ariake, Koto City, Tokyo"
+    },
+    "ueno-park-antique-market-vol2": {
+      "name": "Ueno Park Antique Market Vol.2",
+      "venue": "Ueno Park",
+      "rule": "Vol.2: February 2, 2027",
+      "time": "10:00 to 16:00",
+      "notes": "The organizer states that this is an antique market specializing in vintage items, not a flea market",
+      "summary": "An antique market specializing in vintage items, held in Ueno Park (Vol.2)",
+      "address": "4 Uenokoen, Taito City, Tokyo"
     }
   },
   "organizers": {
@@ -3957,7 +3992,9 @@
     "入間市（総合クリーンセンター）": "Iruma City (General Clean Center)",
     "Antique Market": "Antique Market",
     "湘南・龍ノ口骨董市実行委員会": "Shonan Tatsunokuchi Antique Market Executive Committee",
-    "トツカーナモール": "Totsukana Mall"
+    "トツカーナモール": "Totsukana Mall",
+    "下落合氷川蚤の市": "Shimoochiai Hikawa Flea Market",
+    "株式会社骨董市": "Kottouichi Co., Ltd."
   },
   "labels": {
     "問い合わせ先": "Contact",
