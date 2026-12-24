@@ -7434,5 +7434,16 @@
    "checkedAt": "2026-12-24",
    "note": "主催者の公式サイト。robots.txt は許可、利用規約のページなし → 事実の項目だけ掲載"
   }
+ },
+ {
+  "url": "http://www.aoinet.org/ichi03.html",
+  "series": [
+   "shizuoka-gokoku-aoi-ichi"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-24",
+   "note": "主催者の公式サイト（ichi04.html と同じサイト）。robots.txt は許可（200）、利用規約のページなし → 日付・時間・場所の事実だけ掲載。問い合わせ先の電話番号・個人名は載せない"
+  }
  }
 ]

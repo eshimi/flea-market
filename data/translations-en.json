@@ -3737,6 +3737,15 @@
       "time": "9:00 to 16:00",
       "rain": "Cancelled in rain or storms (held in temporary light rain). The decision is announced on the official site, Instagram and X the afternoon before",
       "summary": "A flea market held irregularly at Okazaki Park in front of Heian Shrine, with more than 100 vendors"
+    },
+    "shizuoka-gokoku-aoi-ichi": {
+      "name": "Gokoku Shrine Flea Market Aoi-ichi (Shizuoka Gokoku Shrine)",
+      "venue": "Approach to Shizuoka Gokoku Shrine",
+      "rule": "1st and 3rd Sundays of each month (no 1st-Sunday market in January 2027)",
+      "time": "7:00 to 13:30 (changes by season; check the official blog)",
+      "notes": "Please come by public transport",
+      "summary": "A flea market on the approach to Shizuoka Gokoku Shrine with antiques, used clothes, toys, plants and food",
+      "address": "366 Yunoki, Aoi-ku, Shizuoka"
     }
   },
   "organizers": {
@@ -4012,7 +4021,8 @@
     "下落合氷川蚤の市": "Shimoochiai Hikawa Flea Market",
     "株式会社骨董市": "Kottouichi Co., Ltd.",
     "上野骨董市": "Ueno Antique Market",
-    "平安蚤の市": "Heian Antique Market"
+    "平安蚤の市": "Heian Antique Market",
+    "葵古美術・静岡のみの市会": "Aoi Antiques / Shizuoka Nominoichi Association"
   },
   "labels": {
     "問い合わせ先": "Contact",
