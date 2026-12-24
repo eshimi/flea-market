@@ -7311,5 +7311,16 @@
    "checkedAt": "2026-12-24",
    "note": "松戸南部市場の公式サイトのお知らせ。robots.txt は許可（/cms/wp-admin/ のみ禁止）。利用規約のページは見つからず（個人情報保護方針のみ）。日時・会場・雨天の事実だけ掲載。電話番号は載せない"
   }
+ },
+ {
+  "url": "https://www.city.urayasu.lg.jp/todokede/gomi/1007905/1024698.html",
+  "series": [
+   "urayasu-venus-plaza-flea"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-24",
+   "note": "浦安市公式サイト。robots.txt は許可。「著作権」のページで無断の複製・転用を禁じる記載 → 事実の項目（日時・会場・時間・中止の扱い）だけ掲載し、文章は転載しない（ユーザー決定の方針）"
+  }
  }
 ]
