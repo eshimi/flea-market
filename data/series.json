@@ -24191,5 +24191,56 @@
     ]
    }
   ]
+ },
+ {
+  "id": "sawara-koedo-kottoichi",
+  "name": "小江戸佐原の骨董市",
+  "kinds": [
+   "kotto"
+  ],
+  "organizer": {
+   "name": "NPO法人 小野川と佐原の町並みを考える会（香取市と共催）",
+   "url": "https://www.city.katori.lg.jp/sightseeing/gyoji/tsunen/kotto.html"
+  },
+  "venue": {
+   "name": "八坂神社境内",
+   "pref": "12",
+   "city": "香取市",
+   "cityCode": "12236",
+   "address": "千葉県香取市佐原イ3368番地（水郷佐原山車会館となり）"
+  },
+  "recurrence": {
+   "type": "monthly-nth",
+   "byday": [
+    {
+     "n": 1,
+     "wd": 0
+    }
+   ],
+   "text": "毎月第1日曜日"
+  },
+  "time": {
+   "text": "午前8時〜午後3時（時期によって変更あり）",
+   "start": "08:00",
+   "end": "15:00"
+  },
+  "visitor": {
+   "notes": "香取市の案内ページの更新日は2016年2月1日。最新の開催状況は要確認"
+  },
+  "summary": "佐原の町並みで、香取市とNPO法人が共催する町おこしの骨董市",
+  "sources": [
+   {
+    "url": "https://www.city.katori.lg.jp/sightseeing/gyoji/tsunen/kotto.html",
+    "type": "municipality",
+    "checkedAt": "2026-12-24",
+    "evidence": [
+     "毎月第1日曜日開催",
+     "午前8時から午後3時（時期によって変更あり）",
+     "八坂神社境内（香取市佐原イ3368番地",
+     "NPO法人 小野川と佐原の町並みを考える会",
+     "更新日：2016年2月1日"
+    ]
+   }
+  ]
  }
 ]

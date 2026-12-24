@@ -7322,5 +7322,16 @@
    "checkedAt": "2026-12-24",
    "note": "浦安市公式サイト。robots.txt は許可。「著作権」のページで無断の複製・転用を禁じる記載 → 事実の項目（日時・会場・時間・中止の扱い）だけ掲載し、文章は転載しない（ユーザー決定の方針）"
   }
+ },
+ {
+  "url": "https://www.city.katori.lg.jp/sightseeing/gyoji/tsunen/kotto.html",
+  "series": [
+   "sawara-koedo-kottoichi"
+  ],
+  "terms": {
+   "ok": true,
+   "checkedAt": "2026-12-24",
+   "note": "香取市公式サイト。robots.txt は許可。著作権の記載は未確認のため、日時・場所の事実だけ掲載し、文章は転載しない。電話番号は載せない"
+  }
  }
 ]
