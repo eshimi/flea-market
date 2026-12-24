@@ -3721,6 +3721,14 @@
       "notes": "The organizer states that this is an antique market specializing in vintage items, not a flea market",
       "summary": "An antique market specializing in vintage items, held in Ueno Park (Vol.2)",
       "address": "4 Uenokoen, Taito City, Tokyo"
+    },
+    "ueno-antique-market-2027-new-year": {
+      "name": "Ueno Antique Market (New Year)",
+      "venue": "Open space beside Benten-do Hall, Shinobazu Pond, Ueno Park",
+      "rule": "January 4 to 20, 2027 (held 4 to 5 times a year per the official site)",
+      "time": "10 am to 6 pm",
+      "summary": "An antique market held at Shinobazu Pond in Ueno Park for 40 years, 4 to 5 times a year (January 2027 session)",
+      "address": "2-4 Uenokoen, Taito City, Tokyo"
     }
   },
   "organizers": {
@@ -3994,7 +4002,8 @@
     "湘南・龍ノ口骨董市実行委員会": "Shonan Tatsunokuchi Antique Market Executive Committee",
     "トツカーナモール": "Totsukana Mall",
     "下落合氷川蚤の市": "Shimoochiai Hikawa Flea Market",
-    "株式会社骨董市": "Kottouichi Co., Ltd."
+    "株式会社骨董市": "Kottouichi Co., Ltd.",
+    "上野骨董市": "Ueno Antique Market"
   },
   "labels": {
     "問い合わせ先": "Contact",
