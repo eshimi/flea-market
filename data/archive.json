@@ -1,6 +1,93 @@
 {
- "lastDate": "2026-12-25",
+ "lastDate": "2026-12-26",
  "items": [
+  {
+   "series": "fmj-amaiseki-park",
+   "date": "2026-12-26",
+   "status": "confirmed",
+   "checkedAt": "2026-12-27",
+   "note": "10:00〜16:00・にぎわい祭り（フリマ＆マルシェ＆キッチンカ―イベント）",
+   "source": "https://www.fmfm-king.com/amaiseki12-26/"
+  },
+  {
+   "series": "fmj-mie-sogo-bunka-center",
+   "date": "2026-12-26",
+   "status": "confirmed",
+   "checkedAt": "2026-12-27",
+   "note": "にぎわいまつり",
+   "source": "https://www.fmfm-king.com/kenbunmaturi12-26-27/"
+  },
+  {
+   "series": "hiratsuka-ekimae-kottoichi",
+   "date": "2026-12-26",
+   "status": "confirmed",
+   "checkedAt": "2026-12-26",
+   "source": "https://pearlroad.jp/2025%E5%B9%B4%E5%BA%A6%E3%80%80%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88%E6%83%85%E5%A0%B1/"
+  },
+  {
+   "series": "mobara-sogenji-garakuta-kottoichi",
+   "date": "2026-12-26",
+   "status": "confirmed",
+   "checkedAt": "2026-12-26",
+   "source": "https://plaza.rakuten.co.jp/sogenji/"
+  },
+  {
+   "series": "mojiko-car-boot",
+   "date": "2026-12-26",
+   "status": "confirmed",
+   "checkedAt": "2026-12-27",
+   "source": "https://www.city.kitakyushu.lg.jp/contents/924_12034.html"
+  },
+  {
+   "series": "muromachi-rakuichi-flea",
+   "date": "2026-12-26",
+   "status": "confirmed",
+   "checkedAt": "2026-12-27",
+   "source": "https://www.city.kitakyushu.lg.jp/contents/924_12034.html"
+  },
+  {
+   "series": "nishiwaseda-recycle-center-flea",
+   "date": "2026-12-26",
+   "status": "confirmed",
+   "checkedAt": "2026-12-26",
+   "source": "http://www.shinjuku-rc.org/nishiwaseda/furima.htm"
+  },
+  {
+   "series": "nojima-mall-yokosuka-furima-marche",
+   "date": "2026-12-26",
+   "status": "confirmed",
+   "checkedAt": "2026-12-26",
+   "source": "https://www.nojimamall.com/event/detail/id=438"
+  },
+  {
+   "series": "taito-hanakawado-park-flea",
+   "date": "2026-12-26",
+   "status": "confirmed",
+   "checkedAt": "2026-12-27",
+   "note": "主催団体：リサイクル推進友の会／9:00〜15:00／区民の方は、会のホームページから振込予約で2,000円",
+   "source": "https://www.city.taito.lg.jp/kurashi/gomi/recyclekatsudo/20180808093701330.html"
+  },
+  {
+   "series": "tmc-chofu-mama-marche",
+   "date": "2026-12-26",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://tmc-dx.org/area/chofu_mamamarche.html"
+  },
+  {
+   "series": "tmc-karasuyama-mama-marche",
+   "date": "2026-12-26",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://tmc-dx.org/area/karasuyama_mamamarche.html"
+  },
+  {
+   "series": "trx-oi-keibajo-tokyo-city-flea",
+   "date": "2026-12-26",
+   "status": "confirmed",
+   "checkedAt": "2026-12-27",
+   "source": "https://trx.jp/schejule"
+  },
   {
    "series": "kitano-tenjin-ennichi",
    "date": "2026-12-25",

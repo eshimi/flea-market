@@ -25,7 +25,7 @@
   "changedAt": "2026-12-21"
  },
  "recycler-jp": {
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2026-12-27",
   "httpStatus": 200,
   "failCount": 0,
   "len": 5598,
@@ -90,7 +90,7 @@
   "changedAt": "2026-12-21"
  },
  "recycler-jp-schedule": {
-  "fetchedAt": "2026-12-26",
+  "fetchedAt": "2026-12-27",
   "httpStatus": 200,
   "failCount": 0,
   "len": 3390,
@@ -116,7 +116,7 @@
   "changedAt": "2026-12-16"
  },
  "nihon-freemarket-kyokai-schedule": {
-  "fetchedAt": "2026-12-26",
+  "fetchedAt": "2026-12-27",
   "httpStatus": 200,
   "failCount": 0,
   "len": 3954,
@@ -141,7 +141,7 @@
   "hash": "9139cf4e6f081015"
  },
  "tmc-shirakobato": {
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2026-12-27",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Thu, 29 Oct 2026 01:29:43 GMT",
@@ -1732,7 +1732,7 @@
   "changedAt": "2026-12-16"
  },
  "tmc-dx-9fdcd2": {
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2026-12-27",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Thu, 29 Oct 2026 01:29:44 GMT",
@@ -2289,10 +2289,10 @@
   "changedAt": "2026-12-25"
  },
  "nagano-cvb-a86a0d": {
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2026-12-27",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Wed, 23 Dec 2026 16:30:19 GMT",
+  "lastModified": "Sat, 26 Dec 2026 15:43:52 GMT",
   "len": 7567,
   "hash": "086c4e7786bc7a5f",
   "changedAt": "2026-11-15"
@@ -2476,7 +2476,7 @@
   "changedAt": "2026-11-24"
  },
  "bon-dimanche-event-1": {
-  "fetchedAt": "2026-12-24",
+  "fetchedAt": "2026-12-27",
   "httpStatus": 200,
   "failCount": 0,
   "len": 6657,
