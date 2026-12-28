@@ -1,6 +1,13 @@
 {
- "lastDate": "2026-12-27",
+ "lastDate": "2026-12-28",
  "items": [
+  {
+   "series": "tmc-chofu-mama-marche",
+   "date": "2026-12-28",
+   "status": "confirmed",
+   "checkedAt": "2026-12-19",
+   "source": "https://tmc-dx.org/area/chofu_mamamarche.html"
+  },
   {
    "series": "akasaka-biz-handmade-marche",
    "date": "2026-12-27",
