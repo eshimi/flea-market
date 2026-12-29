@@ -1,6 +1,14 @@
 {
- "lastDate": "2026-12-28",
+ "lastDate": "2026-12-29",
  "items": [
+  {
+   "series": "fmj-okazaki-park",
+   "date": "2026-12-29",
+   "status": "confirmed",
+   "checkedAt": "2026-12-30",
+   "note": "10:00〜16:00",
+   "source": "https://www.fmfm-king.com/okazaki12-29-30/"
+  },
   {
    "series": "tmc-chofu-mama-marche",
    "date": "2026-12-28",

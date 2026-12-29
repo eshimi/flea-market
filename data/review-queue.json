@@ -5377,9 +5377,9 @@
   "id": "recycler-jp-schedule",
   "url": "https://www2.recycler.jp/sm/index.php",
   "name": "リサイクル運動市民の会（開催スケジュール）",
-  "detectedAt": "2026-12-29",
+  "detectedAt": "2026-12-30",
   "reason": "changed",
-  "hash": "2df7c1e4a0c032f8",
+  "hash": "9e35e7ad0c5dc96f",
   "status": "pending"
  },
  {
@@ -5800,9 +5800,9 @@
   "id": "recycler-jp",
   "url": "https://www2.recycler.jp/",
   "name": "リサイクル運動市民の会（フリーマーケット情報）",
-  "detectedAt": "2026-12-24",
+  "detectedAt": "2026-12-30",
   "reason": "changed",
-  "hash": "c3d63af70487c302",
+  "hash": "0b6158d922d4c386",
   "status": "pending"
  },
  {
@@ -6151,9 +6151,9 @@
   "id": "bon-dimanche-event-1",
   "url": "https://bon.haleinc.co.jp/event/",
   "name": "Bon Dimanche Market（HALE・イベント開催日程）",
-  "detectedAt": "2026-12-24",
+  "detectedAt": "2026-12-30",
   "reason": "changed",
-  "hash": "92a1b84b30dbde21",
+  "hash": "ec762ec33bcf241e",
   "status": "pending"
  },
  {
@@ -6223,9 +6223,9 @@
   "id": "higashiginza-event-1",
   "url": "https://www.higashiginza-area.com/event/",
   "name": "東銀座エリアマネジメント（イベント情報）",
-  "detectedAt": "2026-12-23",
+  "detectedAt": "2026-12-30",
   "reason": "changed",
-  "hash": "2cfc35dbf3da649c",
+  "hash": "87eaf70e23f0c745",
   "status": "pending"
  },
  {
@@ -7036,6 +7036,24 @@
   "detectedAt": "2026-12-29",
   "reason": "new",
   "hash": "95ccab2d6ad91fac",
+  "status": "pending"
+ },
+ {
+  "id": "tmc-shirakobato",
+  "url": "https://tmc-dx.org/area/shirakobato.html",
+  "name": "タイムマシーンカンパニー しらこばと水上公園フリーマーケット",
+  "detectedAt": "2026-12-30",
+  "reason": "changed",
+  "hash": "7854e7cdb1a19bdf",
+  "status": "pending"
+ },
+ {
+  "id": "tmc-dx-9fdcd2",
+  "url": "https://tmc-dx.org/area/kawagoe.html",
+  "name": "タイムマシーンカンパニー",
+  "detectedAt": "2026-12-30",
+  "reason": "changed",
+  "hash": "41cad03afc4d79c5",
   "status": "pending"
  }
 ]
