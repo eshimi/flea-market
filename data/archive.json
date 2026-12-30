@@ -1,6 +1,29 @@
 {
- "lastDate": "2026-12-29",
+ "lastDate": "2026-12-30",
  "items": [
+  {
+   "series": "fmj-okazaki-park",
+   "date": "2026-12-30",
+   "status": "confirmed",
+   "checkedAt": "2026-12-30",
+   "note": "10:00〜16:00",
+   "source": "https://www.fmfm-king.com/okazaki12-29-30/"
+  },
+  {
+   "series": "fmj-yokkaichi-shimin-park",
+   "date": "2026-12-30",
+   "status": "confirmed",
+   "checkedAt": "2026-12-30",
+   "source": "https://www.fmfm-king.com/yoxtukaichi10-24/"
+  },
+  {
+   "series": "hachinohe-tatehana-ganpeki-asaichi",
+   "date": "2026-12-30",
+   "status": "confirmed",
+   "checkedAt": "2026-12-30",
+   "note": "臨時朝市（公式のトップページに「臨時朝市：12月30日(火)」）",
+   "source": "https://minatonichiyouasaichikai.com/"
+  },
   {
    "series": "fmj-okazaki-park",
    "date": "2026-12-29",
