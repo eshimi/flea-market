@@ -90,7 +90,7 @@
   "changedAt": "2026-12-21"
  },
  "recycler-jp-schedule": {
-  "fetchedAt": "2026-12-31",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "len": 3090,
@@ -116,7 +116,7 @@
   "changedAt": "2026-12-31"
  },
  "nihon-freemarket-kyokai-schedule": {
-  "fetchedAt": "2026-12-31",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "len": 3954,
@@ -151,7 +151,7 @@
   "etag": "W/\"2cc9-663ab6fff3a9e\""
  },
  "antique-market-58fc6b": {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "len": 3345,
@@ -159,7 +159,7 @@
   "changedAt": "2026-12-23"
  },
  "antique-market-a5e2ab": {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "len": 11316,
@@ -446,8 +446,8 @@
   "hash": "4aca6c17bde81e79"
  },
  "frma-4cbdde": {
-  "fetchedAt": "2026-12-29",
-  "httpStatus": 200,
+  "fetchedAt": "2027-01-01",
+  "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Mon, 28 Dec 2026 12:10:00 GMT",
   "len": 8520,
@@ -455,7 +455,7 @@
   "changedAt": "2026-12-29"
  },
  "frma-541914": {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Tue, 23 Jan 2024 03:25:44 GMT",
@@ -463,7 +463,7 @@
   "hash": "56346f781a2665d5"
  },
  "frma-4835f1": {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Mon, 14 Dec 2026 15:16:04 GMT",
@@ -472,7 +472,7 @@
   "changedAt": "2026-12-16"
  },
  "frma-4bd22e": {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Tue, 21 Apr 2026 02:52:28 GMT",
@@ -480,7 +480,7 @@
   "hash": "205bc99b1262dbe0"
  },
  "frma-011d16": {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Mon, 14 Dec 2026 15:20:24 GMT",
@@ -489,7 +489,7 @@
   "changedAt": "2026-12-16"
  },
  "frma-71f34e": {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Fri, 04 Dec 2026 09:41:48 GMT",
@@ -498,7 +498,7 @@
   "changedAt": "2026-12-04"
  },
  "frma-1224d8": {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Sat, 04 Oct 2025 05:46:24 GMT",
@@ -507,7 +507,7 @@
   "changedAt": "2026-11-28"
  },
  "frma-cefcbe": {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Fri, 04 Dec 2026 09:24:27 GMT",
@@ -1362,7 +1362,7 @@
   "changedAt": "2026-12-31"
  },
  "t-i-forum-e350a3": {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "len": 28335,
@@ -1370,15 +1370,15 @@
   "changedAt": "2026-12-26"
  },
  "showakinen-koen-3bf349": {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 16010,
-  "hash": "9505e26d4db9dad4",
-  "changedAt": "2026-12-29"
+  "len": 16439,
+  "hash": "9d000069f594769a",
+  "changedAt": "2027-01-01"
  },
  "showakinen-koen-b793c0": {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "len": 6702,
@@ -2117,7 +2117,7 @@
   "hash": "e216e1d9ba8d2b3d"
  },
  "cpm-gifu-70fa70": {
-  "fetchedAt": "2026-12-29",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "len": 2962,
@@ -2496,15 +2496,15 @@
   "changedAt": "2026-12-30"
  },
  "toji-top": {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "len": 2431,
   "hash": "b1973f6b423afdc8"
  },
  "city-chiba-jp": {
-  "fetchedAt": "2026-12-25",
-  "httpStatus": 200,
+  "fetchedAt": "2027-01-01",
+  "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"5c2d-662414c060bb3\"",
   "lastModified": "Thu, 10 Dec 2026 06:00:48 GMT",
@@ -2512,8 +2512,8 @@
   "hash": "075f238f80e31911"
  },
  "chal-jp": {
-  "fetchedAt": "2026-12-25",
-  "httpStatus": 200,
+  "fetchedAt": "2027-01-01",
+  "httpStatus": 304,
   "failCount": 0,
   "etag": "W/\"67f8d77c-3289\"",
   "lastModified": "Fri, 11 Apr 2025 08:49:00 GMT",
@@ -2521,54 +2521,57 @@
   "hash": "3125031fcde35377"
  },
  "recyclekanagawa-com": {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 11247,
-  "hash": "b819f48456749c32"
+  "len": 12934,
+  "hash": "3097f619cb148b8e",
+  "changedAt": "2027-01-01"
  },
  "yamato-kotto-website": {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "len": 2852,
   "hash": "fc6112f6c44183e2"
  },
  "city-urayasu-lg-jp": {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "\"7896-663628d3734d6\"",
-  "lastModified": "Thu, 24 Dec 2026 15:06:27 GMT",
-  "len": 3378,
-  "hash": "0ab0768dfe380b24"
+  "etag": "\"790b-663ef5e8b1b89\"",
+  "lastModified": "Thu, 31 Dec 2026 15:06:34 GMT",
+  "len": 3403,
+  "hash": "337e57063a52a292",
+  "changedAt": "2027-01-01"
  },
  "city-katori-lg-jp": {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "lastModified": "Mon, 16 Nov 2026 15:01:03 GMT",
-  "len": 3101,
+  "len": 3102,
   "hash": "798613fa4ca4d1b8"
  },
  "kawagoe-naritasan-or-jp": {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "len": 2344,
   "hash": "6ba41b56cd7e3aa1"
  },
  "antique-market-net": {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
-  "etag": "W/\"654a6b53d271ae1e558f3fda4f38c8f5\"",
-  "len": 5628,
-  "hash": "43dde48a19aeda3d"
+  "etag": "W/\"f0cc22d874a99cb6d369bf44929b8485\"",
+  "len": 5611,
+  "hash": "9b72cedf5581e5a0",
+  "changedAt": "2027-01-01"
  },
  "city-iruma-saitama-jp": {
-  "fetchedAt": "2026-12-25",
-  "httpStatus": 200,
+  "fetchedAt": "2027-01-01",
+  "httpStatus": 304,
   "failCount": 0,
   "etag": "\"6b1eb328-c6a8\"",
   "lastModified": "Sun, 13 Dec 2026 15:00:56 GMT",
@@ -2576,43 +2579,44 @@
   "hash": "7fae431d88581c0f"
  },
  "heiannominoichi-jp": {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "len": 5592,
   "hash": "8f2cd16908fac368"
  },
  "antique-shimoochiai-com": {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 2205,
-  "hash": "f511340a2b527b56"
+  "len": 2134,
+  "hash": "fcd57272c493b942",
+  "changedAt": "2027-01-01"
  },
  "shonan-tatsunokuchi-com": {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "len": 11489,
   "hash": "50cd7c24c41a413c"
  },
  "kottouichi-com": {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "len": 6500,
   "hash": "fb78fbe75b607216"
  },
  "aoinet-org": {
-  "fetchedAt": "2026-12-25",
-  "httpStatus": 200,
+  "fetchedAt": "2027-01-01",
+  "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Mon, 14 Dec 2026 00:30:12 GMT",
   "len": 2185,
   "hash": "048717717643bf73"
  },
  "hitokoto-or-jp": {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
   "lastModified": "Fri, 02 Dec 2022 14:54:49 GMT",
@@ -2620,11 +2624,12 @@
   "hash": "11b73e60913ace94"
  },
  "oosakijinja-com": {
-  "fetchedAt": "2026-12-25",
+  "fetchedAt": "2027-01-01",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 5326,
-  "hash": "e3c3ddc50575f57d"
+  "len": 5312,
+  "hash": "35a5c992f6e6daea",
+  "changedAt": "2027-01-01"
  },
  "nojimamall-event": {
   "fetchedAt": "2026-12-29",
