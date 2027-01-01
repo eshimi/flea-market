@@ -25,12 +25,12 @@
   "changedAt": "2026-12-28"
  },
  "recycler-jp": {
-  "fetchedAt": "2026-12-30",
+  "fetchedAt": "2027-01-02",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 5376,
-  "hash": "0b6158d922d4c386",
-  "changedAt": "2026-12-30"
+  "len": 5148,
+  "hash": "d20be03a19cf326a",
+  "changedAt": "2027-01-02"
  },
  "tezukuriichi": {
   "fetchedAt": "2026-12-28",
@@ -74,12 +74,12 @@
   "changedAt": "2026-12-28"
  },
  "hyakumanben-tedukuri-ichi": {
-  "fetchedAt": "2026-12-26",
+  "fetchedAt": "2027-01-02",
   "httpStatus": 200,
   "failCount": 0,
-  "len": 12618,
-  "hash": "967d639018925fee",
-  "changedAt": "2026-12-26"
+  "len": 12617,
+  "hash": "79e0dc6194713cea",
+  "changedAt": "2027-01-02"
  },
  "cultune": {
   "fetchedAt": "2026-12-28",
@@ -90,7 +90,7 @@
   "changedAt": "2026-12-21"
  },
  "recycler-jp-schedule": {
-  "fetchedAt": "2027-01-01",
+  "fetchedAt": "2027-01-02",
   "httpStatus": 200,
   "failCount": 0,
   "len": 3090,
@@ -116,12 +116,12 @@
   "changedAt": "2026-12-31"
  },
  "nihon-freemarket-kyokai-schedule": {
-  "fetchedAt": "2027-01-01",
+  "fetchedAt": "2027-01-02",
   "httpStatus": 200,
   "failCount": 0,
   "len": 3954,
-  "hash": "c396504507a68c66",
-  "changedAt": "2026-12-20"
+  "hash": "37f52b689bde04a8",
+  "changedAt": "2027-01-02"
  },
  "garagesale-top": {
   "fetchedAt": "2026-12-31",
@@ -141,8 +141,8 @@
   "hash": "9139cf4e6f081015"
  },
  "tmc-shirakobato": {
-  "fetchedAt": "2026-12-30",
-  "httpStatus": 200,
+  "fetchedAt": "2027-01-02",
+  "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Mon, 28 Dec 2026 06:03:49 GMT",
   "len": 2483,
@@ -1734,8 +1734,8 @@
   "changedAt": "2026-12-28"
  },
  "tmc-dx-9fdcd2": {
-  "fetchedAt": "2026-12-30",
-  "httpStatus": 200,
+  "fetchedAt": "2027-01-02",
+  "httpStatus": 304,
   "failCount": 0,
   "lastModified": "Mon, 28 Dec 2026 06:03:49 GMT",
   "len": 2843,
@@ -2293,10 +2293,10 @@
   "changedAt": "2026-12-31"
  },
  "nagano-cvb-a86a0d": {
-  "fetchedAt": "2026-12-30",
+  "fetchedAt": "2027-01-02",
   "httpStatus": 200,
   "failCount": 0,
-  "lastModified": "Tue, 29 Dec 2026 17:06:03 GMT",
+  "lastModified": "Fri, 01 Jan 2027 17:18:25 GMT",
   "len": 7567,
   "hash": "086c4e7786bc7a5f",
   "changedAt": "2026-11-15"
@@ -2480,7 +2480,7 @@
   "changedAt": "2026-11-24"
  },
  "bon-dimanche-event-1": {
-  "fetchedAt": "2026-12-30",
+  "fetchedAt": "2027-01-02",
   "httpStatus": 200,
   "failCount": 0,
   "len": 6656,
